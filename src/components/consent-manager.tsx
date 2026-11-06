@@ -10,20 +10,30 @@ const empty: Consent={analytics:false,marketing:false,preferences:false,savedAt:
 export function readConsent(): Consent | undefined {
   try { const data=JSON.parse(localStorage.getItem(key)??'null'); if(data?.version===1 && typeof data.savedAt==='number' && data.savedAt>0 && Date.now()-data.savedAt<lifetime && ['analytics','marketing','preferences'].every(k=>typeof data[k]==='boolean')) return data } catch {}
 }
-declare global { interface Window { dataLayer?: unknown[]; gtag?: (...args:unknown[])=>void; sgAnalyticsStarted?: boolean } }
-function googleCommand(...args:unknown[]) { window.dataLayer??=[];window.dataLayer.push(args) }
-function googleConsent(consent:Consent) { googleCommand('consent','update',{analytics_storage:consent.analytics?'granted':'denied',ad_storage:consent.marketing?'granted':'denied',ad_user_data:consent.marketing?'granted':'denied',ad_personalization:consent.marketing?'granted':'denied',functionality_storage:consent.preferences?'granted':'denied',personalization_storage:consent.preferences?'granted':'denied',security_storage:'granted'}) }
-function startAnalytics(consent:Consent) {
+declare global { interface Window { dataLayer?: unknown[]; gtag?: (...args:unknown[])=>void; sgAnalyticsStarted?: boolean; sgGoogleConsentInitialized?: boolean } }
+function googleCommand(...args:unknown[]): void
+function googleCommand() {
+  window.dataLayer??=[]
+  // Google dispatches gtag commands from Arguments objects, not ordinary arrays.
+  // eslint-disable-next-line prefer-rest-params -- Required by the Google command parser.
+  window.dataLayer.push(arguments)
+}
+function initializeGoogleConsent() {
   window.gtag = googleCommand
+  if(window.sgGoogleConsentInitialized)return
   googleCommand('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted'})
+  window.sgGoogleConsentInitialized=true
+}
+function googleConsent(consent:Consent) { initializeGoogleConsent();googleCommand('consent','update',{analytics_storage:consent.analytics?'granted':'denied',ad_storage:consent.marketing?'granted':'denied',ad_user_data:consent.marketing?'granted':'denied',ad_personalization:consent.marketing?'granted':'denied',functionality_storage:consent.preferences?'granted':'denied',personalization_storage:consent.preferences?'granted':'denied',security_storage:'granted'}) }
+function startAnalytics(consent:Consent) {
   googleConsent(consent)
   const gtm=/^GTM-[A-Z0-9]+$/.test(analyticsConfig.gtmContainerId)?analyticsConfig.gtmContainerId:''
   const ga=/^G-[A-Z0-9]+$/.test(analyticsConfig.ga4MeasurementId)?analyticsConfig.ga4MeasurementId:''
   if(window.sgAnalyticsStarted)return
   let url=''
-  if(gtm){ if(!consent.analytics || (analyticsConfig.gtmRequiresMarketingConsent&&!consent.marketing))return;googleCommand('js',new Date());window.dataLayer?.push({'gtm.start':Date.now(),event:'gtm.js'});url=`https://www.googletagmanager.com/gtm.js?id=${gtm}` }
+  if(gtm){ if(!consent.analytics || (analyticsConfig.gtmRequiresMarketingConsent&&!consent.marketing))return;window.dataLayer?.push({'gtm.start':Date.now(),event:'gtm.js'});url=`https://www.googletagmanager.com/gtm.js?id=${gtm}` }
   else if(ga&&consent.analytics){window.gtag=googleCommand;googleCommand('js',new Date());googleCommand('config',ga,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:consent.marketing});url=`https://www.googletagmanager.com/gtag/js?id=${ga}`}
-  if(url){const script=document.createElement('script');script.id='sg-google-analytics';script.async=true;script.src=url;document.head.prepend(script);window.sgAnalyticsStarted=true}
+  if(url){const script=document.createElement('script');script.id='sg-google-analytics';script.async=true;script.src=url;script.onerror=()=>{script.remove();window.sgAnalyticsStarted=false};window.sgAnalyticsStarted=true;document.head.prepend(script)}
 }
 function removeOptionalCookies(){ const names=document.cookie.split(';').map(c=>c.trim().split('=')[0]).filter(n=>/^(_ga|_gid|_gat|_gcl|_gac)/.test(n)); const host=location.hostname; const domains=['',host,`.${host}`,`.${host.split('.').slice(-2).join('.')}`]; for(const name of names)for(const domain of domains)document.cookie=`${name}=;Max-Age=0;path=/;${domain?`domain=${domain};`:''}SameSite=Lax` }
 export function ConsentManager({locale}:{locale:Locale}) {
