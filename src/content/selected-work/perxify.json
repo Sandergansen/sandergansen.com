@@ -1,0 +1,330 @@
+{
+  "en": {
+    "slug": "perxify",
+    "title": "Perxify",
+    "summary": "Alvar and I started Perxify in early 2024 as a loyalty platform. We built commerce infrastructure and put it to use in our own book marketplace, Raamatuhai. I led the business direction and fundraising, then helped develop a direct-sales programme for manufacturers. We paused active development in October 2026 after eight months of fundraising without securing financing.",
+    "role": "As co-founder and CEO, I led customer conversations, company direction, the commercial offer, business-model work and fundraising. My co-founder and CTO, Alvar Laigna, led architecture and engineering. We worked with the wider product and commercial team to turn customer needs into working software.",
+    "period": "Early 2024–October 2026 · active development paused",
+    "opening": [
+      "We started Perxify in early 2024 with a fairly simple idea: help brands run loyalty programmes without having to commission their own systems. Once we began building, we found that rewards depended on much more than membership tiers and discounts. We needed product data, customer accounts, orders, payments and delivery to work together. The project grew into commerce infrastructure, which we later used in Raamatuhai, our own book marketplace.",
+      "I spent much of that time working out which customer needs we could serve and how we would pay for the work. We first approached investors in September 2024. They wanted us to return with two clients, so we pursued customers. When the last large prospect cancelled because of limited funds in spring 2025, we began building Raamatuhai. Its launch gave us a working application, but fundraising from January 2026 brought no financing. By October, after bootstrapping since 2024, we had to pause active development. We could not commit to customers without external funding to cover at least six months of operations."
+    ],
+    "achievements": [
+      {
+        "value": "API-first core",
+        "label": "Commerce infrastructure we could use across applications",
+        "qualification": "We built catalogue, account, order and marketplace capabilities. The storefront could run separately from the underlying systems through APIs, and we used that infrastructure in our own book marketplace."
+      },
+      {
+        "value": "December 2025",
+        "label": "Our infrastructure was handling live commerce",
+        "qualification": "By the launch of BooksShark, we were using AI catalogue enrichment, deduplication and exception handling, Stripe Connected Accounts checkout, multi-party settlement and DPD shipping handoff. These were live operations in our own marketplace; the manufacturer programme was still ahead of us."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Early 2024",
+        "title": "Starting Perxify",
+        "description": "Alvar and I began developing the loyalty-platform idea. We introduced it publicly in May and opened a landing page for interested brands and supporters."
+      },
+      {
+        "date": "June–August 2024",
+        "title": "Rebuilding after the missed launch",
+        "description": "We expected to release an early version in June by connecting existing tools. The integrations did not work as we had assumed, and by August we were rebuilding."
+      },
+      {
+        "date": "September 2024",
+        "title": "A mobile demo and the first fundraising attempt",
+        "description": "We had a working loyalty demo on mobile devices and began fundraising. Investors asked us to return once we had two clients, so we concentrated on finding customers."
+      },
+      {
+        "date": "Early 2025",
+        "title": "Broadening the product beyond loyalty",
+        "description": "Marketplace demonstrations in January and February showed how our software could support physical-goods resale. We began treating loyalty as one part of a broader commerce system."
+      },
+      {
+        "date": "Spring 2025",
+        "title": "Beginning Raamatuhai",
+        "description": "The last large customer prospect cancelled because of limited funds. We began building our own book marketplace, Raamatuhai, also known as BooksShark, on Perxify infrastructure."
+      },
+      {
+        "date": "By December 2025",
+        "title": "Taking the infrastructure into live commerce",
+        "description": "With the launch of BooksShark, our own infrastructure was handling AI catalogue enrichment, deduplication and exceptions alongside Stripe Connected Accounts and DPD. We could test the software through actual listings, purchases and deliveries."
+      },
+      {
+        "date": "January 2026",
+        "title": "Fundraising and a complete commerce offer",
+        "description": "We resumed fundraising with a €1.0 million target, a €1.2 million hard cap and a €4.0 million pre-money valuation. Those terms stayed unchanged throughout 2026. We also launched our sales plan, approaching customers with a complete e-commerce store, marketplace or loyalty programme built on our stack."
+      },
+      {
+        "date": "May 2026",
+        "title": "Selling the stack through APIs",
+        "description": "We refocused the commercial offer on API access to our stack, rather than selling the full application package. Over the summer, we worked on clarifying the offer and the customer we could serve."
+      },
+      {
+        "date": "Late August 2026",
+        "title": "Choosing the first manufacturer offer",
+        "description": "We agreed to begin with Codex, Stock, Insights and Hugo, plus a storefront for manufacturers. The planned programme combined that software with six months of sales work. We targeted the first manufacturer launch in October, but did not secure the funding needed to deliver it."
+      },
+      {
+        "date": "October 2026",
+        "title": "Pausing active development",
+        "description": "Eight months of fundraising had brought no financing. One of three potential funding leads cancelled, another lost funds through bad investments, and the third postponed until 2027. We had been bootstrapping since 2024 and could not commit to customers without a funded runway of at least six months. Perxify still exists, but further development depends on funding."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "The original idea",
+        "paragraphs": [
+          "After NFT Tallinn in 2023, brands kept asking me how to launch membership and reward programmes like the ones they had seen from airBaltic and MetaBrewSociety. I researched providers and made introductions. Some brands came back when a provider changed direction or the solution did not fit. There was enough repeated interest for Alvar and me to start working on our own platform.",
+          "We wanted a brand to be able to set up membership tiers, reward rules and customer accounts from a dashboard. Transferable rewards were part of the idea, but customers should be able to use them without learning about wallets or blockchain. As we worked through the purchases behind those rewards, the catalogue, payment and delivery requirements became a much larger part of the product.",
+          "In January 2026, we approached customers with a complete e-commerce store, marketplace or loyalty programme built on our stack. In May, we refocused on selling the stack through APIs. Over the summer, we clarified the offer; by late August, we had agreed to start with Codex, Stock, Insights and Hugo, plus a storefront for manufacturers. We planned to combine the software with the initial sales work and earn through transactions. We did not launch that manufacturer programme."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Building and running the system",
+        "paragraphs": [
+          "At first, we thought we could connect existing tools and have an early version ready within a month or two. That was optimistic. The expected June 2024 launch slipped, and by August we were rebuilding. I worked on customer needs, the offer and priorities, while Alvar and the engineers led architecture and development. Each change also meant explaining a different product to prospective customers.",
+          "We built catalogue and order management, customer profiles, automations and marketplace functions. Products could have variants with their own prices. We supported vouchers with ownership histories, barcode-assisted listings, offers grouped across sellers, wishlists and multi-cart orders. API access allowed the storefront to run separately from these systems. Enterprise payment and delivery requirements still needed substantial work in 2025.",
+          "Raamatuhai gave us somewhere to put the infrastructure to use ourselves. We began it in spring 2025 and had launched BooksShark by December. The marketplace supported photo-assisted listings, price suggestions, checkout, shipping handoff, payouts and returns. AI catalogue enrichment, deduplication and exception handling were already in live use alongside Stripe Connected Accounts and DPD. We also developed buyer assistance based on product data, with questions passed to a person when needed, and reporting from structured commerce data.",
+          "For manufacturers, we organised catalogue data in Codex, availability in Stock, buyer questions in Hugo and reporting in Insights, brought together in the Perxify Dashboard. We planned a reusable storefront and six months of search, content, campaign and sales work, followed by a handover to the customer's team. We still needed to complete the standard manufacturer configuration and end-to-end integrations. A self-service Cloud offer and further modules remained on the roadmap."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "The work I am pleased with",
+        "paragraphs": [
+          "Seeing people list, buy and receive books through software we had built was the most satisfying part for me. Running Raamatuhai let us see how catalogue data, payments and delivery behaved together in everyday use. All marketplace workflows were automated except withdrawals.",
+          "We also found a more specific customer for the wider infrastructure. The manufacturer programme was designed for a business with proven products, an existing direct-sales channel, usable product data and a team that could take over its operations. I helped define that offer and the responsibilities around it. We planned to configure a shared system, which gave us a clearer scope than the broad enterprise discussions we had started with."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Scope, pricing and funding",
+        "paragraphs": [
+          "I defended the expanding scope because requests came from customers. Many of those requests made sense, but we still had to decide what a small team could finish. We spent too long treating customer interest as a reason to keep adding work. In the manufacturer programme, we finally set firmer limits around standard configuration and excluded bespoke design and new launch-time integrations. I would have made those decisions earlier.",
+          "Our pricing work exposed another constraint. We proposed no monthly platform fee and planned to agree twelve historical monthly direct-sales figures, so each future month's sales could be compared with the corresponding historical month. We would take a share of baseline sales and progressively lower shares of growth, collected at the transaction. The model reduced the customer's upfront commitment, but left us financing the implementation and six months of commercial work before the resulting income arrived.",
+          "We set the 2026 fundraising terms in January: a €1.0 million target, a €1.2 million hard cap and a €4.0 million pre-money valuation. Those terms never changed. We updated the sales plan as we learned more about the customers and the offer. Our manufacturer programme later targeted a first launch in October and 18–20 live customers generating €180,000–€200,000 in monthly recurring fees by August 2027. These were targets for a funded programme, not results we had achieved.",
+          "We had resumed fundraising in January 2026, and eight months of work produced no financing. Of three potential leads, one cancelled, one lost funds through bad investments and one delayed until 2027. I had been too patient with discussions that kept giving us reasons to wait. After bootstrapping since 2024, we paused active development in October. We needed external funding for at least six months of operations before we could responsibly commit to customers."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Lessons I have kept",
+        "paragraphs": [
+          "I now give more weight to the work a customer would depend on after launch. With Perxify, a product request often led into catalogue quality, payment rules or delivery exceptions that were easy to underestimate in a demo. Running Raamatuhai made those dependencies much easier to see. I would test a complete purchase and its exceptions earlier, before agreeing to more features.",
+          "I would also put an earlier limit on how long we could keep building while waiting for investment. The manufacturer programme combined implementation, ongoing software operations and six months of sales work. We needed enough cash to cover those commitments even if sales took longer than expected. Funding discussions should have had a clearer deadline alongside the product plan."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/reality-of-building-startups",
+        "title": "The Reality of Building: Scope Creep and Strategic Pivots",
+        "why": "My thinking while customer requests were expanding the product beyond our initial plan."
+      },
+      {
+        "href": "/writing/big-pivot-loyalty-to-commerce-cloud",
+        "title": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud",
+        "why": "How we came to treat loyalty as one part of the commerce infrastructure we were building."
+      },
+      {
+        "href": "/writing/enterprise-interest-and-commerce-infrastructure",
+        "title": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up",
+        "why": "Our product decisions and the payment, delivery and sales work still ahead of us in 2025."
+      },
+      {
+        "href": "/writing/business-model-evolution-risk-sharing",
+        "title": "Business Model Evolution: From Upfront Fees to Risk-Sharing Success",
+        "why": "How customer budgets led us to explore transaction-linked pricing."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2025",
+        "title": "My personal review of the year 2025",
+        "why": "Launching Raamatuhai and finding my way back to building, reading and writing."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://perxify.com/blog",
+        "label": "Our Perxify building stories"
+      },
+      {
+        "href": "https://perxify.com/case-studies/booksshark",
+        "label": "Our original BooksShark showcase"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2025-b425718235b4",
+        "label": "My December 2025 retrospective"
+      }
+    ],
+    "evidenceNote": ""
+  },
+  "et": {
+    "slug": "perxify",
+    "title": "Perxify",
+    "summary": "Alustasime Alvariga Perxify arendamist 2024. aasta alguses, et luua lojaalsusplatvorm. Ehitasime kaubandustaristu ja võtsime selle kasutusele oma raamatuturuplatsil Raamatuhai. Mina vedasin ärilist suunda ja rahastuse kaasamist ning aitasin hiljem kujundada tootjatele mõeldud otsemüügiprogrammi. Peatasime aktiivse arenduse 2026. aasta oktoobris, kui kaheksa kuud rahastuse otsimist ei olnud tulemust toonud.",
+    "role": "Kaasasutaja ja tegevjuhina vedasin kliendivestlusi, ettevõtte suunda, pakkumise ja ärimudeli kujundamist ning rahastuse kaasamist. Minu kaasasutaja ja tehnoloogiajuht Alvar Laigna juhtis arhitektuuri ja arendust. Koos laiema toote- ja äritiimiga töötasime selle nimel, et klientide vajadustest saaks toimiv tarkvara.",
+    "period": "2024. aasta algus – oktoober 2026 · aktiivne arendus peatatud",
+    "opening": [
+      "Alustasime Perxifyga 2024. aasta alguses üsna lihtsa ideega: aidata brändidel lojaalsusprogramme käivitada, ilma et igaüks peaks oma süsteemi tellima. Arendades selgus, et preemiate jaoks on vaja palju enamat kui liikmelisuse tasemed ja allahindlused. Tooteandmed, kliendikontod, tellimused, maksed ja tarne pidid koos toimima. Projektist kasvas kaubandustaristu, mida kasutasime hiljem oma raamatuturuplatsil Raamatuhai.",
+      "Suur osa minu tööst oli välja selgitada, milliseid kliendivajadusi suudame lahendada ja kuidas seda tööd rahastada. Pöördusime investorite poole esimest korda 2024. aasta septembris. Nad palusid tagasi tulla kahe kliendiga, nii et keskendusime klientide leidmisele. Kui viimane suur potentsiaalne klient 2025. aasta kevadel rahapuuduse tõttu loobus, hakkasime ehitama Raamatuhai. Selle käivitamine andis meile töötava rakenduse, kuid 2026. aasta jaanuaris uuesti alanud rahastuse otsimine ei toonud investeeringut. Oktoobriks pidime aktiivse arenduse peatama. Olime 2024. aastast saadik oma jõududega tegutsenud ega saanud klientidele kohustusi võtta, kui välisrahastus ei katnud vähemalt kuue kuu tegevust."
+    ],
+    "achievements": [
+      {
+        "value": "API-põhine tuum",
+        "label": "Eri rakendustes kasutatav kaubandustaristu",
+        "qualification": "Ehitasime kataloogi, kontode, tellimuste ja turuplatsi funktsioonid. Pood sai API-de kaudu alussüsteemidest eraldi töötada ning võtsime selle taristu kasutusele oma raamatuturuplatsil."
+      },
+      {
+        "value": "Detsember 2025",
+        "label": "Meie taristu teenindas päris tehinguid",
+        "qualification": "BooksSharki käivitamise ajaks kasutasime AI-põhist kataloogi rikastamist, topeltkirjete eemaldamist ja erandite käsitlemist, Stripe Connected Accountsi makseid, raha jagamist osapoolte vahel ning DPD tarnet. Need toimisid meie enda turuplatsil; tootjate programm oli alles ees."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024. aasta algus",
+        "title": "Perxifyga alustamine",
+        "description": "Hakkasime Alvariga lojaalsusplatvormi ideed arendama. Mais tutvustasime seda avalikult ning avasime huvitatud brändidele ja toetajatele maandumislehe."
+      },
+      {
+        "date": "Juuni–august 2024",
+        "title": "Uuesti ehitamine pärast käivituse venimist",
+        "description": "Lootsime olemasolevaid tööriistu ühendades esimese versiooni juunis välja tuua. Integratsioonid ei toiminud nii, nagu olime eeldanud, ja augustiks ehitasime uuesti."
+      },
+      {
+        "date": "September 2024",
+        "title": "Mobiilidemo ja esimene rahastuse otsimine",
+        "description": "Meil oli mobiilis töötav lojaalsusdemo ja alustasime rahastuse kaasamist. Investorid palusid tagasi tulla siis, kui meil on kaks klienti, nii et keskendusime klientide leidmisele."
+      },
+      {
+        "date": "2025. aasta algus",
+        "title": "Toote laiendamine lojaalsusest kaugemale",
+        "description": "Jaanuari ja veebruari turuplatsidemod näitasid, kuidas meie tarkvara saab toetada füüsiliste kaupade edasimüüki. Hakkasime käsitlema lojaalsust ühe osana laiemast kaubandussüsteemist."
+      },
+      {
+        "date": "Kevad 2025",
+        "title": "Raamatuhai arendamise algus",
+        "description": "Viimane suur potentsiaalne klient loobus rahapuuduse tõttu. Hakkasime Perxify taristule ehitama oma raamatuturuplatsi Raamatuhai, mida nimetasime ka BooksSharkiks."
+      },
+      {
+        "date": "2025. aasta detsembriks",
+        "title": "Taristu kasutuselevõtt päris tehingutes",
+        "description": "BooksSharki käivitamisega olid meie taristul päris kasutuses AI-põhine kataloogi rikastamine, topeltkirjete eemaldamine ja erandite käsitlemine koos Stripe Connected Accountsi ning DPD-ga. Saime tarkvara katsetada tegelike kuulutuste, ostude ja tarnete kaudu."
+      },
+      {
+        "date": "Jaanuar 2026",
+        "title": "Rahastuse otsimine ja terviklik kaubanduspakkumine",
+        "description": "Alustasime uuesti rahastuse kaasamist: eesmärk oli 1,0 miljonit eurot, ülempiir 1,2 miljonit ja investeeringueelne väärtus 4,0 miljonit eurot. Need tingimused jäid kogu 2026. aastaks samaks. Käivitasime ka müügiplaani ning pakkusime klientidele meie taristule ehitatud terviklikku e-poodi, turuplatsi või lojaalsusprogrammi."
+      },
+      {
+        "date": "Mai 2026",
+        "title": "Taristu müük API-de kaudu",
+        "description": "Keskendusime tervikrakenduse pakkumise asemel oma taristu müümisele API-de kaudu. Suve jooksul täpsustasime pakkumist ja seda, millist klienti suudame kõige paremini teenindada."
+      },
+      {
+        "date": "Augusti lõpp 2026",
+        "title": "Esimese tootjapakkumise valik",
+        "description": "Leppisime kokku, et alustame tootjatele Codexi, Stocki, Insightsi ja Hugo ning e-poe pakkumisest. Kavandatud programm ühendas tarkvara kuue kuu müügitööga. Sihtisime esimese tootja käivitust oktoobris, kuid ei saanud selle teostamiseks vajalikku rahastust."
+      },
+      {
+        "date": "Oktoober 2026",
+        "title": "Aktiivse arenduse peatamine",
+        "description": "Kaheksa kuud rahastuse otsimist ei olnud investeeringut toonud. Kolmest võimalikust rahastajast üks loobus, teine kaotas raha halbade investeeringutega ja kolmas lükkas otsuse 2027. aastasse. Olime 2024. aastast saadik oma jõududega tegutsenud ega saanud klientidele kohustusi võtta ilma vähemalt kuue kuu tegevust katva rahastuseta. Perxify on endiselt olemas, kuid edasine arendus sõltub rahastusest."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Esialgne idee",
+        "paragraphs": [
+          "Pärast NFT Tallinnat 2023. aastal küsisid brändid minult korduvalt, kuidas käivitada liikmelisuse ja preemiate programme nagu airBalticul või MetaBrewSocietyl. Uurisin teenusepakkujaid ja viisin inimesi kokku. Mõni bränd tuli tagasi, kui pakkuja muutis suunda või lahendus ei sobinud. Huvi oli piisavalt korduv, et hakkasime Alvariga oma platvormi arendama.",
+          "Tahtsime, et bränd saaks haldusvaates seadistada liikmelisuse tasemeid, preemiareegleid ja kliendikontosid. Edasiantavad preemiad olid osa ideest, kuid kliendid pidid saama neid kasutada ilma rahakottide või plokiahela kohta õppimata. Preemiate taga olevaid oste läbi mõeldes kasvasid kataloogi, maksete ja tarne nõuded palju suuremaks osaks tootest.",
+          "2026. aasta jaanuaris pakkusime klientidele meie taristule ehitatud terviklikku e-poodi, turuplatsi või lojaalsusprogrammi. Mais keskendusime taristu müümisele API-de kaudu. Suve jooksul täpsustasime pakkumist ning augusti lõpuks leppisime kokku, et alustame tootjatele Codexi, Stocki, Insightsi ja Hugo ning e-poe pakkumisest. Plaanisime ühendada tarkvara esialgse müügitööga ja teenida tehingutelt. Seda tootjate programmi me ei käivitanud."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Süsteemi ehitamine ja kasutamine",
+        "paragraphs": [
+          "Esialgu arvasime, et ühendame olemasolevad tööriistad ja esimene versioon valmib kuu või kahega. See oli optimistlik. Oodatud 2024. aasta juunikuu käivitus nihkus ning augustiks ehitasime uuesti. Mina töötasin kliendivajaduste, pakkumise ja prioriteetidega, Alvar ning arendajad juhtisid arhitektuuri ja teostust. Iga muudatuse järel tuli ka potentsiaalsetele klientidele teistsugust toodet selgitada.",
+          "Ehitasime kataloogi- ja tellimushalduse, kliendiprofiilid, automaatika ning turuplatsi funktsioonid. Toodetel said olla eraldi hindadega variandid. Toetasime jälgitava omanikulooga vautšereid, triipkoodi abil kuulutuste lisamist, eri müüjate pakkumiste koondamist, soovinimekirju ning mitme ostukorvi tellimusi. API-de kaudu sai pood nendest süsteemidest eraldi töötada. Suurklientide makse- ja tarnenõuetega oli 2025. aastal veel palju tööd.",
+          "Raamatuhai andis meile võimaluse taristut ise kasutada. Alustasime sellega 2025. aasta kevadel ja detsembriks olime BooksSharki käivitanud. Turuplats toetas foto abil kuulutuste lisamist, hinnasoovitusi, ostu vormistamist, tarnet, väljamakseid ja tagastusi. AI-põhine kataloogi rikastamine, topeltkirjete eemaldamine ja erandite käsitlemine olid koos Stripe Connected Accountsi ning DPD-ga juba päris kasutuses. Arendasime ka tooteandmetel põhinevat ostuabi, mis suunas vajadusel küsimused inimesele, ning struktureeritud kaubandusandmetel põhinevat aruandlust.",
+          "Tootjate jaoks koondasime kataloogiandmed Codexisse, saadavuse Stocki, ostjate küsimused Hugosse ja aruandluse Insightsi. Need ühendasime Perxify haldusvaates. Plaanisime korduskasutatavat poodi ning kuut kuud otsingunähtavuse, sisu, kampaaniate ja müügiga seotud tööd, mille järel annaksime tegevuse üle kliendi tiimile. Tootjate standardne seadistus ja terviklikud integratsioonid vajasid veel lõpetamist. Iseteeninduslik Cloud ja lisamoodulid jäid arendusplaani."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Töö, millega olen rahul",
+        "paragraphs": [
+          "Kõige rohkem rõõmustas mind see, kui inimesed meie ehitatud tarkvara kaudu raamatuid müüki panid, ostsid ja kätte said. Raamatuhai käitamine näitas, kuidas kataloogiandmed, maksed ja tarne igapäevases kasutuses koos toimivad. Kõik turuplatsi töövood peale väljamaksete olid automatiseeritud.",
+          "Leidsime ka laiemale taristule täpsema kliendi. Tootjate programm oli mõeldud ettevõttele, millel on toimivad tooted, olemasolev otsemüügikanal, kasutatavad tooteandmed ja tiim, kes saab tegevuse üle võtta. Aitasin seda pakkumist ja vastutuse jaotust paika panna. Plaanisime seadistada ühist süsteemi, mis piiritles töö palju selgemalt kui algsed laiad suurkliendivestlused."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Töömaht, hinnastus ja rahastus",
+        "paragraphs": [
+          "Kaitsesin kasvavat töömahtu, sest soovid tulid klientidelt. Paljud neist olid mõistlikud, kuid pidime ikkagi otsustama, mida väike tiim suudab valmis teha. Käsitlesime klientide huvi liiga kaua põhjusena tööd juurde võtta. Tootjate programmis seadsime lõpuks standardsele seadistusele kindlamad piirid ning jätsime eridisaini ja uued käivitusaegsed integratsioonid välja. Oleksin need otsused varem teinud.",
+          "Hinnastusega töötades tuli välja teine piirang. Pakkusime mudelit ilma igakuise platvormitasuta ja plaanisime kokku leppida kaksteist varasemat otsemüügi kuunäitajat, et võrrelda iga tulevast kuud vastava varasema kuuga. Võtaksime tehingult osa baasmüügist ning astmeliselt väheneva osa kasvust. Mudel vähendas kliendi esialgset rahalist kohustust, kuid meil tuli rahastada juurutus ja kuus kuud müügitööd enne, kui sellest tulu tekib.",
+          "Panime 2026. aasta rahastustingimused paika jaanuaris: eesmärk oli 1,0 miljonit eurot, ülempiir 1,2 miljonit eurot ja investeeringueelne väärtus 4,0 miljonit eurot. Need tingimused ei muutunud. Uuendasime müügiplaani, kui klientidest ja pakkumisest rohkem teada saime. Tootjate programmis sihtisime hiljem esimest käivitust oktoobriks ning 2027. aasta augustiks 18–20 tegutsevat klienti, kes tooksid 180 000–200 000 eurot igakuiseid korduvaid tehingutasusid. Need olid rahastatud programmi eesmärgid, mitte saavutatud tulemused.",
+          "Olime rahastuse otsimist 2026. aasta jaanuaris uuesti alustanud ja kaheksa kuud tööd ei toonud investeeringut. Kolmest võimalikust rahastajast üks loobus, teine kaotas raha halbade investeeringutega ja kolmas lükkas otsuse 2027. aastasse. Olin liiga kannatlik vestlustega, mis andsid aina põhjust veel oodata. Pärast 2024. aastast saadik oma jõududega tegutsemist peatasime oktoobris aktiivse arenduse. Enne klientidele kohustuste võtmist vajasime välisrahastust, mis kataks vähemalt kuue kuu tegevuse."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Õppetunnid, mille olen kaasa võtnud",
+        "paragraphs": [
+          "Pööran nüüd rohkem tähelepanu tööle, millest klient pärast käivitamist sõltuks. Perxifys viis üks tootesoov tihti kataloogi kvaliteedi, maksereeglite või tarne eranditeni, mida oli demo põhjal lihtne alahinnata. Raamatuhai käitamine tegi need seosed palju nähtavamaks. Katsetaksin tervet ostuteekonda ja selle erandeid varem, enne järgmiste funktsioonide lisamises kokku leppimist.",
+          "Seaksin ka varem piiri sellele, kui kaua saame investeeringut oodates arendust jätkata. Tootjate programm ühendas juurutuse, tarkvara igapäevase käitamise ja kuus kuud müügitööd. Meil oli vaja piisavalt raha nende kohustuste täitmiseks ka siis, kui müük kasvab oodatust aeglasemalt. Rahastuskõnelustel oleks pidanud tooteplaani kõrval olema selgem tähtaeg."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/reality-of-building-startups",
+        "title": "The Reality of Building: Scope Creep and Strategic Pivots",
+        "why": "Minu toonased mõtted, kui klientide soovid laiendasid toodet esialgsest plaanist kaugemale."
+      },
+      {
+        "href": "/writing/big-pivot-loyalty-to-commerce-cloud",
+        "title": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud",
+        "why": "Kuidas hakkasime lojaalsust käsitlema ühe osana kaubandustaristust, mida ehitasime."
+      },
+      {
+        "href": "/writing/enterprise-interest-and-commerce-infrastructure",
+        "title": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up",
+        "why": "Meie tooteotsused ning 2025. aastal veel ees olnud makse-, tarne- ja müügitöö."
+      },
+      {
+        "href": "/writing/business-model-evolution-risk-sharing",
+        "title": "Business Model Evolution: From Upfront Fees to Risk-Sharing Success",
+        "why": "Kuidas klientide eelarved suunasid meid uurima tehingutega seotud hinnastust."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2025",
+        "title": "My personal review of the year 2025",
+        "why": "Raamatuhai käivitamine ning ehitamise, lugemise ja kirjutamise juurde naasmine."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://perxify.com/blog",
+        "label": "Meie Perxify ehitamise lood"
+      },
+      {
+        "href": "https://perxify.com/case-studies/booksshark",
+        "label": "Meie algne BooksSharki näidiskeskkond"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2025-b425718235b4",
+        "label": "Minu tagasivaade 2025. aasta detsembrist"
+      }
+    ],
+    "evidenceNote": ""
+  }
+}

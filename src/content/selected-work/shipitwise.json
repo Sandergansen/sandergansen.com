@@ -1,0 +1,364 @@
+{
+  "en": {
+    "slug": "shipitwise",
+    "title": "Shipitwise → Speys",
+    "summary": "I joined Shipitwise as an adviser and later became CMO, working on marketing, fundraising and partnerships. We handled more than 5,000 shipments and built software to combine different carriers in one order. Making that service pay for itself proved much harder.",
+    "role": "I started as an adviser, took over marketing and later stepped back from the day-to-day role. I returned to help with the Speys merger and continued as CMO, working on marketing and investor relations.",
+    "period": "2015–2019 · my Shipitwise journey; 2019–2021 · my Speys involvement",
+    "opening": [
+      "Shipping a large or awkward item meant finding someone to pack it, comparing carrier quotes and coordinating delivery. We wanted customers to arrange all of that through one service, even when several transport companies were needed to complete the order.",
+      "Over four years, we raised around €550,000 and handled more than 5,000 shipments. I worked on marketing, fundraising and partnerships, then returned to help with the Speys merger. Our team built useful logistics software, but we never made the original business sustainable."
+    ],
+    "achievements": [
+      {
+        "value": "€550k",
+        "label": "raised across the four years",
+        "qualification": "By July 2019, we had raised around €550,000 through accelerator funding, crowdfunding, private investment and a convertible bridge."
+      },
+      {
+        "value": "5,000+",
+        "label": "shipments handled through Shipitwise",
+        "qualification": "Our total over the four years to July 2019, including the period after I left the day-to-day role."
+      },
+      {
+        "value": "12 partners",
+        "label": "in our affiliate network by April 2017",
+        "qualification": "We also had 29 automated routes and integrations on Nordica's and airBaltic's websites. We still had to help partners turn those integrations into orders."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2015",
+        "title": "Our first customer",
+        "description": "At Garage48 Tourism Pärnu, we tested how we worked together and found a customer who needed a motorcycle shipped from Germany to Estonia. I initially helped as an adviser."
+      },
+      {
+        "date": "January 2016",
+        "title": "Joining Startup Wise Guys",
+        "description": "We joined the accelerator and received €30,000 in funding. I took over marketing during the programme and joined Shipitwise full-time after it ended."
+      },
+      {
+        "date": "July–November 2016",
+        "title": "Our first two Funderbeam campaigns",
+        "description": "We received €176,200 in the first campaign and €181,196.60 in the second. By the end of November, our service was integrated into Nordica's website and we had 13 full-time employees."
+      },
+      {
+        "date": "December 2016",
+        "title": "A strong month for shipments",
+        "description": "We delivered 143 shipments, with €52,000 in shipping value (GMV) and €9,597 in revenue after logistics partner costs. We had seven instant-pricing routes and two integrated distribution partners."
+      },
+      {
+        "date": "March 2017",
+        "title": "Leaving the day-to-day role",
+        "description": "I stepped away while remaining available for advice and fundraising support. We had agreed to focus on existing markets and customers ready to buy."
+      },
+      {
+        "date": "April–August 2017",
+        "title": "More distribution partners and bridge funding",
+        "description": "By April, the airBaltic website integration and our affiliate portal were live. In July, we launched on the Travelport Marketplace. We received €25,000 in private investment during spring and raised a €107,000 convertible bridge in August."
+      },
+      {
+        "date": "July–October 2019",
+        "title": "Halting Shipitwise and planning the merger",
+        "description": "We announced the halt in July and the planned transfer of our assets, people and customer contracts into Speys in October. I returned to help with the merger, which we subsequently completed."
+      },
+      {
+        "date": "2020–spring 2021",
+        "title": "My work at Speys",
+        "description": "I continued as CMO, working on marketing and investor relations. The wider Speys business moved 12,437 shipments in 2020. I moved on in spring 2021, around the time my father left the company."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Making awkward shipments easier",
+        "paragraphs": [
+          "My father and the other founders knew international shipping from their own businesses. A wooden horse we could not bring home from London gave us a very familiar problem to solve: an item that did not fit the standard parcel process, with packaging and transport too difficult to arrange separately.",
+          "We wanted the customer to request the whole service in one place. We would use existing providers for collection, packaging, transit and delivery, combining their services around each order rather than running our own fleet.",
+          "Our choice of customer changed repeatedly. We started with individuals, moved towards businesses outsourcing their logistics, returned to travellers through airlines and travel agencies, and eventually offered software to carriers. I understood the frustration early on. It took me much longer to understand which customers would buy often enough to sustain the business."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "From a web form to logistics software",
+        "paragraphs": [
+          "We served our first thirty customers through a website form. Anna helped build the logistics network while our designers and engineers developed the software. I helped get us into Startup Wise Guys, took over marketing and worked on explaining the service to customers and investors, including through our Funderbeam campaigns.",
+          "The first fundraising campaign involved over 100 investor meetings, preparing offers and following up with people who had expressed interest. We reached €221,000 in investment indications and closed €176,200 in cash from 135 backers. I learned to track interest, accepted offers and money in the bank separately. In November 2016, we closed a second Funderbeam campaign for €181,196.60.",
+          "Our next product was still mainly a better data-input form. It collected what our operators needed before calling the customer; for its first six months, it did not produce automatic prices. We then added instant pricing for defined items and routes. By December 2016, we had seven such routes, and in January 2017 we added leisure-equipment routes between Latvia, Lithuania and Western Europe.",
+          "Our engineers had to turn carriers' Excel and PDF price lists into usable pricing logic. They built a tool that combined providers into a shipping chain, initially for our own quotes. In March 2017, we completed API 2.0, allowing other systems to create a shipment, request a price and retrieve shipment data. I worked on explaining that capability to potential customers and partners.",
+          "We added credit-card payments, automatic invoicing through an accounting integration and an affiliate portal where partners could see traffic, orders and revenue. At the end of November 2016, our 13 full-time employees covered engineering, logistics, support, sales and marketing. I helped onboard our first three international teammates. As the team grew, keeping our work focused on the same customer became increasingly important."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Shipments, funding and distribution",
+        "paragraphs": [
+          "Across the four years to July 2019, we raised around €550,000 and handled more than 5,000 shipments. Those totals include the period after I left the operating role. Alongside the accelerator and crowdfunding money, we received €25,000 in private investment during spring 2017 and a €107,000 convertible bridge that August. The funding gave us time to build and test while we looked for a sustainable business model.",
+          "In December 2016, our 143 shipments represented €52,000 in shipping value. We called this GMV: the full price charged to the customer, including the amount owed to logistics providers. After those provider costs, our revenue was €9,597. For 2016 as a whole, GMV was around €194,000 and revenue after provider costs was around €31,000. Salaries and other operating costs still had to come out of that €31,000.",
+          "Our service was on Nordica's website by November 2016, and shipments started coming through that channel in February 2017. We completed FedEx pricing integration in March. By April, our white-label solution was ready on airBaltic's website. In July, we went live on the Travelport Marketplace, where agencies could download our plugin; the first had already done so. Each integration gave us access to customers, but getting partners to actively sell the service took further work.",
+          "Our internal quoting tool let us prepare a global quote in a minute or less. After we halted Shipitwise, the software, people and customer contracts became part of Speys in 2019. I returned to help with that merger and continued with marketing and investor relations. The wider Speys business moved 12,437 shipments in 2020; that figure covers the whole company, rather than Shipitwise alone."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "The limits of our business model",
+        "paragraphs": [
+          "A manually coordinated shipment showed that someone needed our service and was willing to pay. We still had to find out whether we could fulfil it profitably and whether that customer would return. We had expected to reach 300 shipments a day by the end of the accelerator. We fell well short, and I had to rethink what would make the model repeatable.",
+          "In March 2017, we handled 42 shipments with €15,371.11 in customer payments and €2,745.25 retained after logistics costs. In April, customer payments rose to €56,573.35, but we handled only 21 shipments and retained €4,541.08, about 8% of those payments. Larger orders increased the total shipping value while leaving us with thin margins. Our ambition was a 30% shipment margin, which we had not consistently achieved.",
+          "We expected airlines and travel agencies to lower acquisition costs because they already had a relationship with the traveller. We still needed to train their teams, provide marketing material and help them explain the service. By April, we had 12 affiliate partners and 29 automated routes, while shipment volume had fallen. I learned to pay more attention to partners bringing in paid orders than to the number of signed agreements.",
+          "With 13 people on the team, payment timing mattered a lot. At the start of November 2016, we had almost no cash available and more than €30,000 in customer invoices awaiting payment under their agreed terms. Our monthly cash burn was around €30,000. I learned to look at when money would arrive alongside sales figures, especially when discussing hiring and further development.",
+          "Calculating a quote was only part of the technical challenge. We also depended on valid partner data and on those partners being able to use our software in their daily work. Some could provide usable price lists but struggled to complete an integration. I think we underestimated that coordination and made it harder by repeatedly changing buyers. At Speys, I also learned to look beyond the strategic reasons for a merger and understand how decisions and delivery would work afterwards."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Lessons I have kept",
+        "paragraphs": [
+          "I now spend more time understanding who pays for a service and who has to deliver it. At Shipitwise, the customer, distribution partner and carrier could all want different things. I need to understand those differences before assuming that a useful product will become a workable business.",
+          "When I look at a quoting process, I want to follow it through to a paid and completed order. I check who maintains the prices, how exceptions are handled and how much manual work remains. Our tool could produce a quote in a minute; the cost of fulfilling the shipment still determined whether the order was worthwhile.",
+          "I also keep fundraising plans separate from available cash. Our first Funderbeam campaign made that lesson concrete: €221,000 in indications became €176,200 received. I use the amount received when thinking about what a team can afford to commit to."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/garage48-success-stories-shipitwise",
+        "title": "Garage48 Success Stories - Shipitwise",
+        "why": "I explain how we formed the early team, found our first customer and moved towards a business service."
+      },
+      {
+        "href": "/writing/after-2-incredible-years-at-shipitwise-its-time-for-me-to-move-on",
+        "title": "After 2 incredible years at Shipitwise it’s time for me to move on",
+        "why": "I look back on my role, fundraising work and decision to leave the operating role in 2017."
+      },
+      {
+        "href": "/writing/goodbye-for-now-shipitwise-is-shutting-down",
+        "title": "Goodbye for Now: Shipitwise is Shutting Down",
+        "why": "I describe what we built, our four-year results and why we decided to halt operations."
+      },
+      {
+        "href": "/writing/fundraising-couldnt-be-easier",
+        "title": "Fundraising couldn’t be easier",
+        "why": "I share our first campaign, the follow-up work and the difference between investor interest and cash received."
+      },
+      {
+        "href": "/writing/speys-and-shipitwise-announced-the-planned-merger-of-their-business-operations",
+        "title": "Speys and Shipitwise Announced the Planned Merger of Their Business Operations",
+        "why": "We announce our October 2019 plan to bring the assets, people and customer contracts into Speys."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2021",
+        "title": "My personal review of the year 2021",
+        "why": "I revisit my return for the merger, subsequent fundraising work and decision to move on."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://medium.com/sander-gansen/garage48-success-stories-shipitwise-eb9916dd0289",
+        "label": "How we started · March 2016"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/after-2-incredible-years-at-shipitwise-im-moving-on-to-something-else-36ac9d41f491",
+        "label": "Why I moved on · March 2017"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/goodbye-for-now-shipitwise-is-shutting-down-4d7305f0a952",
+        "label": "Why we halted operations · July 2019"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/fundraising-couldnt-be-easier-2cbc4a257f78",
+        "label": "How we raised our first Funderbeam round · August 2016"
+      },
+      {
+        "href": "https://medium.com/shipitwise/speys-and-shipitwise-announced-the-planned-merger-of-their-business-operations-cc7ad14a4cc6",
+        "label": "Our planned merger · October 2019"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2021-4e258ef2433d",
+        "label": "My later Speys involvement · December 2021"
+      }
+    ],
+    "evidenceNote": ""
+  },
+  "et": {
+    "slug": "shipitwise",
+    "title": "Shipitwise → Speys",
+    "summary": "Liitusin Shipitwise’iga nõustajana ja sain hiljem turundusjuhiks, tegeledes ka raha kaasamise ja partnerlussuhetega. Vahendasime üle 5000 saadetise ning ehitasime tarkvara, mis ühendas eri vedajad ühe tellimuse täitmiseks. Palju keerulisemaks osutus teenuse tasuvaks muutmine.",
+    "role": "Alustasin nõustajana, võtsin üle turunduse ja astusin hiljem igapäevatööst kõrvale. Naasin Speysiga ühinemist toetama ning jätkasin turundusjuhina (CMO), tegeledes turunduse ja investorsuhetega.",
+    "period": "2015–2019 · minu teekond Shipitwise’is; 2019–2021 · minu töö Speysiga",
+    "opening": [
+      "Suure või ebatavalise eseme saatmiseks tuli leida pakkija, võrrelda vedajate hinnapakkumisi ja korraldada kohaletoimetamine. Tahtsime, et klient saaks kõik ühest kohast tellida ka siis, kui saadetise kohalejõudmiseks oli vaja mitut transpordiettevõtet.",
+      "Nelja aasta jooksul kaasasime ligikaudu 550 000 eurot ja vahendasime üle 5000 saadetise. Tegelesin turunduse, raha kaasamise ja partnerlussuhetega ning naasin hiljem Speysiga ühinemist toetama. Meie tiim ehitas kasulikku logistikatarkvara, kuid algset äri ei suutnud me jätkusuutlikuks muuta."
+    ],
+    "achievements": [
+      {
+        "value": "550 000 €",
+        "label": "kaasasime nelja aasta jooksul",
+        "qualification": "2019. aasta juuliks olime kiirendi, ühisrahastuse, erainvesteeringute ja konverteeritava sildlaenuga kokku kaasanud ligikaudu 550 000 eurot."
+      },
+      {
+        "value": "5000+",
+        "label": "saadetist vahendasime Shipitwise’i kaudu",
+        "qualification": "Meie nelja aasta tulemus 2019. aasta juuliks, sealhulgas ajal, mil olin igapäevatööst juba kõrvale astunud."
+      },
+      {
+        "value": "12 partnerit",
+        "label": "oli meie müügivõrgustikus 2017. aasta aprilliks",
+        "qualification": "Meil oli ka 29 automatiseeritud marsruuti ning liidestused Nordica ja airBalticu veebilehtedel. Pidime veel aitama partneritel nende kaudu tellimusi saada."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2015",
+        "title": "Meie esimene klient",
+        "description": "Garage48 Tourism Pärnu üritusel proovisime koos töötamist ja leidsime kliendi, kelle mootorratas oli vaja Saksamaalt Eestisse tuua. Aitasin esialgu nõustajana."
+      },
+      {
+        "date": "Jaanuar 2016",
+        "title": "Liitumine Startup Wise Guysiga",
+        "description": "Liitusime kiirendiga ja saime 30 000 eurot rahastust. Võtsin programmi jooksul turunduse üle ning pärast selle lõppu liitusin Shipitwise’iga täiskohaga."
+      },
+      {
+        "date": "Juuli–november 2016",
+        "title": "Meie kaks esimest Funderbeami kampaaniat",
+        "description": "Esimese kampaaniaga laekus meile 176 200 eurot ja teisega 181 196,60 eurot. Novembri lõpuks oli meie teenus liidestatud Nordica veebilehega ning tiimis oli 13 täiskohaga töötajat."
+      },
+      {
+        "date": "Detsember 2016",
+        "title": "Tugev kuu saadetiste arvu poolest",
+        "description": "Toimetasime kohale 143 saadetist kogumaksumusega 52 000 eurot (GMV). Pärast logistikapartnerite kulusid oli meie tulu 9597 eurot. Meil oli seitse automaatse hinnastusega marsruuti ja kaks liidestatud müügipartnerit."
+      },
+      {
+        "date": "Märts 2017",
+        "title": "Igapäevatööst lahkumine",
+        "description": "Astusin kõrvale, kuid jäin nõu ja raha kaasamisega abiks. Olime kokku leppinud, et keskendume olemasolevatele turgudele ja klientidele, kes olid valmis kohe ostma."
+      },
+      {
+        "date": "Aprill–august 2017",
+        "title": "Uued müügipartnerid ja sildrahastus",
+        "description": "Aprilliks olid airBalticu veebiliidestus ja meie partneriportaal kasutusel. Juulis jõudsime Travelport Marketplace’i. Kevadel saime 25 000 eurot erainvesteeringut ning augustis kaasasime 107 000 eurot konverteeritava sildlaenuna."
+      },
+      {
+        "date": "Juuli–oktoober 2019",
+        "title": "Shipitwise’i peatamine ja ühinemisplaan",
+        "description": "Juulis teatasime tegevuse peatamisest ning oktoobris plaanist tuua oma vara, inimesed ja kliendilepingud Speysi. Naasin ühinemist toetama ning viisime selle hiljem lõpule."
+      },
+      {
+        "date": "2020 – kevad 2021",
+        "title": "Minu töö Speysis",
+        "description": "Jätkasin turundusjuhina, tegeledes turunduse ja investorsuhetega. Speysi kogu ettevõttes korraldasime 2020. aastal 12 437 saadetise veo. Liikusin edasi 2021. aasta kevadel, umbes samal ajal kui mu isa ettevõttest lahkus."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Ebatavaliste saadetiste saatmine lihtsamaks",
+        "paragraphs": [
+          "Minu isa ja teised asutajad tundsid rahvusvahelist transporti oma ettevõtete kaudu. Londonist koju toomata jäänud puust hobune andis meile tuttava probleemi, mida lahendada: ese ei sobinud tavapärasesse pakisaatmise protsessi ning pakkimise ja transpordi eraldi korraldamine oli liiga tülikas.",
+          "Tahtsime, et klient saaks kogu teenuse ühest kohast tellida. Kavatsesime kasutada olemasolevaid teenusepakkujaid kauba pealevõtuks, pakkimiseks, veoks ja kohaletoimetamiseks. Oma sõidukipargi asemel ühendaksime nende teenused vastavalt igale tellimusele.",
+          "Meie sihtrühm muutus korduvalt. Alustasime eraisikutest, liikusime ettevõteteni, kes soovisid logistika meile üle anda, pöördusime lennufirmade ja reisibüroode kaudu tagasi reisijate juurde ning pakkusime lõpuks tarkvara vedajatele. Mõistsin seda muret üsna varakult. Palju kauem võttis arusaamine, millised kliendid ostaksid piisavalt sageli, et äri ära tasuks."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Veebivormist logistikatarkvarani",
+        "paragraphs": [
+          "Teenindasime esimest kolmekümmet klienti veebivormi kaudu. Anna aitas luua logistikavõrgustikku ning meie disainerid ja arendajad ehitasid tarkvara. Mina aitasin meid Startup Wise Guysi, võtsin turunduse üle ning selgitasin teenust klientidele ja investoritele, muu hulgas Funderbeami kampaaniates.",
+          "Esimese rahastuskampaania jooksul pidasime üle saja investorikohtumise, koostasime pakkumisi ja võtsime korduvalt ühendust inimestega, kes olid huvi avaldanud. Investeerimishuvi kogunes 221 000 euro eest ning 135 investorilt laekus lõpuks 176 200 eurot. Õppisin eraldi jälgima huvi, vastu võetud pakkumisi ja pangakontole jõudnud raha. Novembris 2016 viisime lõpule teise Funderbeami kampaania, millega saime 181 196,60 eurot.",
+          "Meie järgmine toode oli endiselt peamiselt parem andmesisestusvorm. See kogus vajaliku info enne, kui logistikutel tuli kliendile helistada; esimese kuue kuu jooksul ei andnud see automaatseid hindu. Seejärel lisasime automaatse hinnastuse kindlatele esemetele ja marsruutidele. Detsembriks 2016 oli meil seitse sellist marsruuti ning jaanuaris 2017 lisasime spordi- ja reisivarustuse saatmise Läti, Leedu ja Lääne-Euroopa vahel.",
+          "Meie arendajatel tuli muuta vedajate Exceli ja PDF-i hinnakirjad kasutatavaks hinnastusloogikaks. Nad ehitasid tööriista, mis ühendas eri teenusepakkujad üheks veoahelaks; alguses kasutasime seda oma hinnapakkumiste tegemiseks. Märtsis 2017 valmis API 2.0, mille kaudu said teised süsteemid luua saadetise, küsida hinda ja pärida saadetise andmeid. Mina selgitasin seda võimalust potentsiaalsetele klientidele ja partneritele.",
+          "Lisasime kaardimaksed, automaatse arvete väljastamise raamatupidamisliidestuse kaudu ning partneriportaali, kus sai jälgida liiklust, tellimusi ja tulu. Novembri lõpus 2016 oli meil 13 täiskohaga töötajat arenduse, logistika, klienditoe, müügi ja turunduse peale. Aitasin meie esimesel kolmel välismaisel tiimikaaslasel sisse elada. Tiimi kasvades muutus järjest olulisemaks see, et keskenduksime oma töös samale kliendile."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Saadetised, rahastus ja müügikanalid",
+        "paragraphs": [
+          "Nelja aasta jooksul kuni 2019. aasta juulini kaasasime ligikaudu 550 000 eurot ja vahendasime üle 5000 saadetise. Need arvud hõlmavad ka aega, mil olin igapäevatööst juba kõrvale astunud. Kiirendi ja ühisrahastuse kõrval saime 2017. aasta kevadel 25 000 eurot erainvesteeringut ning augustis 107 000 eurot konverteeritava sildlaenuna. Rahastus andis meile aega ehitada ja katsetada, kuni otsisime jätkusuutlikku ärimudelit.",
+          "Detsembris 2016 oli meie 143 saadetise kogumaksumus 52 000 eurot. Nimetasime seda GMV-ks: kliendilt küsitud täishind, mis sisaldas ka logistikapartneritele makstavat osa. Pärast partnerite kulusid oli meie tulu 9597 eurot. Kogu 2016. aasta GMV oli ligikaudu 194 000 eurot ja tulu pärast partnerite kulusid umbes 31 000 eurot. Sellest 31 000 eurost tuli veel katta palgad ja muud tegevuskulud.",
+          "Meie teenus oli Nordica veebilehel 2016. aasta novembriks ning 2017. aasta veebruaris hakkas sellest kanalist saadetisi tulema. Märtsis lõpetasime FedExi hinnastuse liidestamise. Aprilliks oli meie airBalticu kujundusega lahendus lennufirma veebilehel kasutusvalmis. Juulis jõudsime Travelport Marketplace’i, kust reisibürood said meie pistikprogrammi alla laadida; esimene oli seda juba teinud. Iga liidestus andis ligipääsu klientidele, kuid partnerite aktiivselt müüma saamine nõudis veel tööd.",
+          "Meie sisemine hinnastamistööriist võimaldas koostada üleilmse veo pakkumise minutiga või kiiremini. Pärast Shipitwise’i tegevuse peatamist said tarkvara, inimesed ja kliendilepingud 2019. aastal Speysi osaks. Naasin ühinemist toetama ning jätkasin turunduse ja investorsuhetega. Speysi kogu ettevõttes korraldasime 2020. aastal 12 437 saadetise veo; see arv hõlmab tervet ettevõtet, mitte ainult Shipitwise’i."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Meie ärimudeli piirangud",
+        "paragraphs": [
+          "Käsitsi korraldatud saadetis näitas, et keegi vajab meie teenust ja on valmis selle eest maksma. Pidime veel välja selgitama, kas saame tellimuse kasumlikult täita ja kas klient tuleb tagasi. Lootsime kiirendi lõpuks jõuda 300 saadetiseni päevas. Jäime sellest kaugele ning mul tuli uuesti mõelda, kuidas saaks mudel korduvatel tellimustel toimida.",
+          "Märtsis 2017 vahendasime 42 saadetist, mille eest kliendid maksid 15 371,11 eurot; pärast logistikakulusid jäi meile 2745,25 eurot. Aprillis kasvasid klientide maksed 56 573,35 euroni, aga saadetisi oli ainult 21 ja meile jäi 4541,08 eurot, umbes 8% maksetest. Suuremad tellimused kasvatasid saadetiste kogumaksumust, kuid meie marginaalid jäid väikeseks. Meie eesmärk oli 30% saadetise marginaal, mida me polnud järjepidevalt saavutanud.",
+          "Lootsime, et lennufirmad ja reisibürood vähendavad kliendi leidmise kulu, sest neil oli reisijaga juba suhe olemas. Pidime siiski nende inimesi koolitama, turundusmaterjale andma ja teenuse selgitamisel abiks olema. Aprilliks oli meil 12 müügipartnerit ja 29 automatiseeritud marsruuti, samal ajal kui saadetiste arv oli langenud. Õppisin pöörama rohkem tähelepanu partneritele, kes tõid tasutud tellimusi, kui sõlmitud lepingute arvule.",
+          "Kui tiimis oli 13 inimest, luges raha laekumise aeg palju. Novembri alguses 2016 oli meil vaba raha peaaegu otsas ja üle 30 000 euro kliendiarveid ootas kokkulepitud maksetähtaja järgi laekumist. Meie igakuine rahakulu oli umbes 30 000 eurot. Õppisin müüginumbrite kõrval vaatama ka seda, millal raha päriselt laekub, eriti värbamise ja edasise arenduse üle arutades.",
+          "Hinna arvutamine oli vaid osa tehnilisest ülesandest. Sõltusime ka kehtivatest partneriandmetest ja sellest, kas partnerid suudavad meie tarkvara oma igapäevatöös kasutada. Mõni suutis anda kasutatava hinnakirja, kuid jäi liidestuse lõpuleviimisega hätta. Arvan, et alahindasime selle koostöö korraldamist ning tegime asja sihtrühma korduva muutmisega veel raskemaks. Speysis õppisin ka vaatama kaugemale ühinemise strateegilistest põhjustest ning mõistma, kuidas pärast ühinemist otsuseid tehakse ja tööd korraldatakse."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Õppetunnid, mida olen kaasa võtnud",
+        "paragraphs": [
+          "Kulutan nüüd rohkem aega sellele, et mõista, kes teenuse eest maksab ja kes peab selle osutama. Shipitwise’is võisid klient, müügipartner ja vedaja kõik tahta eri asju. Pean neist erinevustest aru saama, enne kui eeldan, et kasulikust tootest saab toimiv äri.",
+          "Hinnapakkumiste protsessi vaadates tahan jõuda tasutud ja täidetud tellimuseni. Uurin, kes hoiab hindu ajakohasena, kuidas lahendatakse erandeid ja kui palju käsitööd alles jääb. Meie tööriist suutis hinna anda minutiga; tellimuse tasuvuse määras ikkagi saadetise kohaleviimise kulu.",
+          "Hoian ka rahastuse plaane lahus olemasolevast rahast. Esimene Funderbeami kampaania tegi selle õppetunni konkreetseks: 221 000 euro suurusest investeerimishuvist jõudis meile 176 200 eurot. Kui mõtlen, milliseid kohustusi tiim saab endale võtta, lähtun laekunud summast."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/garage48-success-stories-shipitwise",
+        "title": "Garage48 Success Stories - Shipitwise",
+        "why": "Kirjeldan, kuidas moodustasime varase tiimi, leidsime esimese kliendi ja liikusime ettevõtetele mõeldud teenuse poole."
+      },
+      {
+        "href": "/writing/after-2-incredible-years-at-shipitwise-its-time-for-me-to-move-on",
+        "title": "After 2 incredible years at Shipitwise it’s time for me to move on",
+        "why": "Vaatan tagasi oma rollile, raha kaasamisele ja otsusele 2017. aastal igapäevatööst kõrvale astuda."
+      },
+      {
+        "href": "/writing/goodbye-for-now-shipitwise-is-shutting-down",
+        "title": "Goodbye for Now: Shipitwise is Shutting Down",
+        "why": "Kirjeldan, mida ehitasime, millised olid meie nelja aasta tulemused ja miks otsustasime tegevuse peatada."
+      },
+      {
+        "href": "/writing/fundraising-couldnt-be-easier",
+        "title": "Fundraising couldn’t be easier",
+        "why": "Jagan meie esimese kampaania kogemust ning selgitan investorite huvi ja laekunud raha erinevust."
+      },
+      {
+        "href": "/writing/speys-and-shipitwise-announced-the-planned-merger-of-their-business-operations",
+        "title": "Speys and Shipitwise Announced the Planned Merger of Their Business Operations",
+        "why": "Teatame 2019. aasta oktoobris oma plaanist tuua vara, inimesed ja kliendilepingud Speysi."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2021",
+        "title": "My personal review of the year 2021",
+        "why": "Vaatan tagasi oma naasmisele ühinemise ajaks, järgnevale rahastustööle ja edasi liikumise otsusele."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://medium.com/sander-gansen/garage48-success-stories-shipitwise-eb9916dd0289",
+        "label": "Kuidas alustasime · märts 2016"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/after-2-incredible-years-at-shipitwise-im-moving-on-to-something-else-36ac9d41f491",
+        "label": "Miks edasi liikusin · märts 2017"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/goodbye-for-now-shipitwise-is-shutting-down-4d7305f0a952",
+        "label": "Miks tegevuse peatasime · juuli 2019"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/fundraising-couldnt-be-easier-2cbc4a257f78",
+        "label": "Kuidas esimese Funderbeami vooru kaasasime · august 2016"
+      },
+      {
+        "href": "https://medium.com/shipitwise/speys-and-shipitwise-announced-the-planned-merger-of-their-business-operations-cc7ad14a4cc6",
+        "label": "Meie ühinemisplaan · oktoober 2019"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2021-4e258ef2433d",
+        "label": "Minu hilisem töö Speysiga · detsember 2021"
+      }
+    ],
+    "evidenceNote": ""
+  }
+}

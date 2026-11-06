@@ -1,0 +1,3118 @@
+{
+  "en": [
+    {
+      "slug": "my-personal-review-of-the-year-2025",
+      "title": "My personal review of the year 2025",
+      "summary": "A Total Recall happened this year. It was long overdue, and finally, all doors broke loose. And I am delighted with the results!",
+      "date": "2025-12-19",
+      "dateLabel": "19 December 2025",
+      "readingTime": "8 min read",
+      "wordCount": 1499,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2025-b425718235b4",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "crypto-ai-convergence",
+      "title": "AI-Powered Commerce Cloud: The Convergence of Crypto and AI",
+      "summary": "The A16Z State of Crypto report validates Perxify's strategy: integrating wallets for programmable identity, NFTs for perpetual ownership, and AI for intelligence, with BooksShark as the first use case.",
+      "date": "2025-10-27",
+      "dateLabel": "27 October 2025",
+      "readingTime": "9 min read",
+      "wordCount": 1796,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/crypto-ai-convergence-featured.webp",
+      "imageAlt": "AI-Powered Commerce Cloud: The Convergence of Crypto and AI — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/crypto-ai-convergence",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "estonia-retail-innovation-economic-pressure",
+      "title": "When Economic Pressure Sparks Innovation: Lessons from Estonia's Retail Evolution",
+      "summary": "Estonia's VAT increase is creating challenges for retailers but also opening doors for AI-driven solutions and direct-to-consumer strategies across Europe.",
+      "date": "2025-06-28",
+      "dateLabel": "28 June 2025",
+      "readingTime": "8 min read",
+      "wordCount": 1561,
+      "tags": [
+        "policy",
+        "Commerce"
+      ],
+      "image": "/images/writing/estonia-retail-innovation-opportunity.webp",
+      "imageAlt": "When Economic Pressure Sparks Innovation: Lessons from Estonia's Retail Evolution — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/estonia-retail-innovation-economic-pressure",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "commerce-in-the-agentic-web",
+      "title": "Commerce in the Agentic Web: The New Rules for AI-Mediated Value Exchange",
+      "summary": "As AI agents become our primary interface with the web, businesses must balance optimizing for both human attention and AI comprehension, creating a new economic model based on direct value exchange.",
+      "date": "2025-05-26",
+      "dateLabel": "26 May 2025",
+      "readingTime": "15 min read",
+      "wordCount": 2903,
+      "tags": [
+        "commerce",
+        "Commerce"
+      ],
+      "image": "/images/writing/commerce-in-the-agentic-web.webp",
+      "imageAlt": "Commerce in the Agentic Web: The New Rules for AI-Mediated Value Exchange — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/commerce-in-the-agentic-web",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "ai-powered-development-one-hour-website",
+      "title": "AI-Powered Development: Building a Headless Commerce Frontend in One Hour",
+      "summary": "The story of how we went from needing a website to having a live, professional headless commerce frontend in just one hour using AI assistance - and what this means for the future of startup development.",
+      "date": "2025-04-25",
+      "dateLabel": "25 April 2025",
+      "readingTime": "23 min read",
+      "wordCount": 4415,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/ai-powered-development-one-hour-website.webp",
+      "imageAlt": "AI-Powered Development: Building a Headless Commerce Frontend in One Hour — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/ai-powered-development-one-hour-website",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "business-model-evolution-risk-sharing",
+      "title": "Business Model Evolution: From Upfront Fees to Risk-Sharing Success",
+      "summary": "How discovering that brands need modern commerce infrastructure but can't afford upfront investments led us to develop a revolutionary risk-sharing business model based on transaction fees.",
+      "date": "2025-04-17",
+      "dateLabel": "17 April 2025",
+      "readingTime": "13 min read",
+      "wordCount": 2468,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/business-model-evolution-risk-sharing.webp",
+      "imageAlt": "Business Model Evolution: From Upfront Fees to Risk-Sharing Success — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/business-model-evolution-risk-sharing",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "perxify-personal-shopping-experience",
+      "title": "AI Product Recommendation Engine: How Perxify Makes Online Shopping Personal Again",
+      "summary": "Discover how Perxify is reimagining e-commerce by creating a commerce cloud that connects brands and shoppers on a shared infrastructure that learns and adapts, powered by our AI product recommendation engine.",
+      "date": "2025-04-03",
+      "dateLabel": "3 April 2025",
+      "readingTime": "14 min read",
+      "wordCount": 2679,
+      "tags": [
+        "customer-experience",
+        "Commerce"
+      ],
+      "image": "/images/writing/perxify-personal-shopping-experience.webp",
+      "imageAlt": "AI Product Recommendation Engine: How Perxify Makes Online Shopping Personal Again — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/perxify-personal-shopping-experience",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "enterprise-interest-and-commerce-infrastructure",
+      "title": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up",
+      "summary": "How enterprise interest and client validation transformed our understanding of the market opportunity, leading us to rebuild commerce infrastructure from the ground up with an API-first approach.",
+      "date": "2025-03-18",
+      "dateLabel": "18 March 2025",
+      "readingTime": "15 min read",
+      "wordCount": 2806,
+      "tags": [
+        "growth",
+        "Commerce"
+      ],
+      "image": "/images/writing/enterprise-interest-and-commerce-infrastructure.webp",
+      "imageAlt": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/enterprise-interest-and-commerce-infrastructure",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "big-pivot-loyalty-to-commerce-cloud",
+      "title": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud",
+      "summary": "The strategic decision that changed everything - how we realized we had built a headless commerce cloud, not just a loyalty platform, and the benefits of this API-first architecture.",
+      "date": "2025-01-29",
+      "dateLabel": "29 January 2025",
+      "readingTime": "9 min read",
+      "wordCount": 1676,
+      "tags": [
+        "commerce",
+        "Commerce"
+      ],
+      "image": "/images/writing/loyalty-to-commerce-pivot.webp",
+      "imageAlt": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/big-pivot-loyalty-to-commerce-cloud",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "market-context-estonian-ecosystem-2025",
+      "title": "Market Context: The Estonian Startup Ecosystem in 2025",
+      "summary": "An analysis of the Estonian startup ecosystem in 2025 and how local market dynamics influenced our global platform strategy.",
+      "date": "2025-01-09",
+      "dateLabel": "9 January 2025",
+      "readingTime": "13 min read",
+      "wordCount": 2451,
+      "tags": [
+        "policy",
+        "Commerce"
+      ],
+      "image": "/images/writing/estonian-startup-ecosystem-2025.webp",
+      "imageAlt": "Market Context: The Estonian Startup Ecosystem in 2025 — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/market-context-estonian-ecosystem-2025",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "demo-to-reality-first-marketplace",
+      "title": "From Demo to Reality: Building a Headless Multi-Vendor Marketplace",
+      "summary": "The journey from proof-of-concept to first marketplace product, including the technical challenges and business insights we discovered while building a headless multi-vendor solution.",
+      "date": "2025-01-06",
+      "dateLabel": "6 January 2025",
+      "readingTime": "12 min read",
+      "wordCount": 2273,
+      "tags": [
+        "commerce",
+        "Commerce"
+      ],
+      "image": "/images/writing/demo-to-reality-first-marketplace.webp",
+      "imageAlt": "From Demo to Reality: Building a Headless Multi-Vendor Marketplace — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/demo-to-reality-first-marketplace",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "2024-year-end-reflections",
+      "title": "2024 Reflections: A Year of Building Perxify",
+      "summary": "A comprehensive look back at 2024 - the challenges overcome, lessons learned, and foundation built for the future of Perxify.",
+      "date": "2024-12-28",
+      "dateLabel": "28 December 2024",
+      "readingTime": "11 min read",
+      "wordCount": 2009,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/2024-year-end-reflections.webp",
+      "imageAlt": "2024 Reflections: A Year of Building Perxify — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/2024-year-end-reflections",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2024",
+      "title": "My personal review of the year 2024",
+      "summary": "New Beginnings continued to be the theme for this year as we continued building the global Banana community and collecting more experiences to look back on in years to come.",
+      "date": "2024-12-28",
+      "dateLabel": "28 December 2024",
+      "readingTime": "17 min read",
+      "wordCount": 3250,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2024-0fac55206854",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "momentum-growth-enterprise-interest",
+      "title": "Momentum and Growth: Enterprise Interest in Headless Commerce Platforms",
+      "summary": "How enterprise interest validated our platform approach and drove rapid maturation of our technology and business model, focusing on the demand for headless commerce solutions.",
+      "date": "2024-11-19",
+      "dateLabel": "19 November 2024",
+      "readingTime": "12 min read",
+      "wordCount": 2261,
+      "tags": [
+        "growth",
+        "Commerce"
+      ],
+      "image": "/images/writing/momentum-growth-enterprise-interest.webp",
+      "imageAlt": "Momentum and Growth: Enterprise Interest in Headless Commerce Platforms — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/momentum-growth-enterprise-interest",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "reality-of-building-startups",
+      "title": "The Reality of Building: Scope Creep and Strategic Pivots",
+      "summary": "The honest story of how scope creep nearly derailed our development and how we learned to embrace it as market validation rather than fight it.",
+      "date": "2024-10-30",
+      "dateLabel": "30 October 2024",
+      "readingTime": "12 min read",
+      "wordCount": 2371,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/reality-of-building-startups.webp",
+      "imageAlt": "The Reality of Building: Scope Creep and Strategic Pivots — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/reality-of-building-startups",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "philosophy-behind-perxify",
+      "title": "The Philosophy Behind Perxify: Rethinking Brand-Consumer Relationships",
+      "summary": "The core philosophy that drives Perxify - moving beyond transactional relationships to create genuine partnerships between brands and customers.",
+      "date": "2024-10-10",
+      "dateLabel": "10 October 2024",
+      "readingTime": "11 min read",
+      "wordCount": 2198,
+      "tags": [
+        "customer-experience",
+        "Commerce"
+      ],
+      "image": "/images/writing/philosophy-behind-perxify.webp",
+      "imageAlt": "The Philosophy Behind Perxify: Rethinking Brand-Consumer Relationships — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/philosophy-behind-perxify",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "concept-to-platform-evolution-2024",
+      "title": "From Concept to Platform: Perxify's Evolution Through 2024",
+      "summary": "How Perxify evolved from a simple loyalty program idea into a comprehensive commerce platform throughout 2024.",
+      "date": "2024-09-16",
+      "dateLabel": "16 September 2024",
+      "readingTime": "12 min read",
+      "wordCount": 2311,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/concept-to-platform-evolution-2024.webp",
+      "imageAlt": "From Concept to Platform: Perxify's Evolution Through 2024 — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/concept-to-platform-evolution-2024",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "technical-reality-web3-challenges",
+      "title": "The Technical Reality: Web3 Building Challenges",
+      "summary": "The honest truth about building on blockchain technology - from integration complexities to user experience challenges and everything in between.",
+      "date": "2024-07-07",
+      "dateLabel": "7 July 2024",
+      "readingTime": "11 min read",
+      "wordCount": 2113,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/technical-reality-web3-challenges.webp",
+      "imageAlt": "The Technical Reality: Web3 Building Challenges — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/technical-reality-web3-challenges",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "building-in-public-early-days",
+      "title": "Building in Public: The Early Days of Perxify",
+      "summary": "A look back at the initial decision to build Perxify in the open, sharing our progress, challenges, and lessons learned with the community.",
+      "date": "2024-06-08",
+      "dateLabel": "8 June 2024",
+      "readingTime": "7 min read",
+      "wordCount": 1397,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/building-in-public-early-days.webp",
+      "imageAlt": "Building in Public: The Early Days of Perxify — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/building-in-public-early-days",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "looking-back-and-thinking-forward-analysing-our-planned-journey-for-alder-solutions",
+      "title": "Looking back and thinking forward, analysing our planned journey for Alder Solutions",
+      "summary": "Three hours in the air, with no access to the internet or other disturbances, was a fantastic time. It allowed me to catch up on long-form reading and have much-needed moments of reflection.",
+      "date": "2024-06-03",
+      "dateLabel": "3 June 2024",
+      "readingTime": "6 min read",
+      "wordCount": 1059,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/looking-back-and-thinking-forward-analysing-our-planned-journey-for-alder-solutions-2375d55f0188",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "fifteen-years-journey-perxify",
+      "title": "Fifteen Years in the Making: The Journey to Building Perxify",
+      "summary": "A personal reflection on the entrepreneurial journey that led to Perxify - from early ecommerce ventures to finding the right problem to solve.",
+      "date": "2024-05-29",
+      "dateLabel": "29 May 2024",
+      "readingTime": "8 min read",
+      "wordCount": 1507,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/entrepreneurial-journey-reflection.webp",
+      "imageAlt": "Fifteen Years in the Making: The Journey to Building Perxify — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/fifteen-years-journey-perxify",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2023",
+      "title": "My personal review of the year 2023",
+      "summary": "This year started with a downward cycle, but by the end, its course changed again with the help of some new Internet frens, and I managed to travel a lot, this time also with Lele.",
+      "date": "2023-12-28",
+      "dateLabel": "28 December 2023",
+      "readingTime": "13 min read",
+      "wordCount": 2509,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2023-8011027b01f2",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2022",
+      "title": "My personal review of the year 2022",
+      "summary": "This year has been all about getting more involved with the web3 community and continuing to build new products while growing the family and buying our first home.",
+      "date": "2022-12-29",
+      "dateLabel": "29 December 2022",
+      "readingTime": "10 min read",
+      "wordCount": 1809,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2022-35bd0ee25397",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "separating-blockchain-hype-from-reality",
+      "title": "Separating blockchain hype from reality",
+      "summary": "In this article from the Supplain blog, we chat with Web3 entrepreneur and Supplain CEO Sander Gansen to lay out what blockchain is, what it’s suitable for, and whether he can separate the blockchain hype from reality.",
+      "date": "2022-09-19",
+      "dateLabel": "19 September 2022",
+      "readingTime": "6 min read",
+      "wordCount": 1149,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "nft-tallinn-set-a-new-standard-for-nft-conferences",
+      "title": "NFT Tallinn set a new standard for NFT conferences",
+      "summary": "The first edition of NFT Tallinn was a huge success!",
+      "date": "2022-04-27",
+      "dateLabel": "27 April 2022",
+      "readingTime": "4 min read",
+      "wordCount": 780,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "nft-tallinn-will-be-the-most-long-awaited-nft-event-of-2022",
+      "title": "NFT Tallinn will be the most long-awaited NFT event of 2022",
+      "summary": "The most NFT-minded business day - NFT Tallinn, will be a one-of-a-kind spring event on 6th April 2022 at Kultuurikatel. On this day only, Tallinn will be buzzing with over 500+ attendees and world-class experts, speakers, international founders, investors, public servants, and most importantly - Ap",
+      "date": "2022-03-11",
+      "dateLabel": "11 March 2022",
+      "readingTime": "4 min read",
+      "wordCount": 657,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2021",
+      "title": "My personal review of the year 2021",
+      "summary": "This has been a super educative, constantly accelerating year, preparing me for the supersonic speeds and evermore fun.",
+      "date": "2021-12-28",
+      "dateLabel": "28 December 2021",
+      "readingTime": "10 min read",
+      "wordCount": 1952,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2021-4e258ef2433d",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-far-does-world-of-freight-go",
+      "title": "How Far Does World of Freight Go?",
+      "summary": "To infinity and beyond!",
+      "date": "2021-11-22",
+      "dateLabel": "22 November 2021",
+      "readingTime": "7 min read",
+      "wordCount": 1213,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "fixing-supply-chains-w-supplain",
+      "title": "Fixing supply chains w/ Supplain",
+      "summary": "Let’s connect the entire supply chain on a transparent protocol",
+      "date": "2021-09-20",
+      "dateLabel": "20 September 2021",
+      "readingTime": "8 min read",
+      "wordCount": 1502,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-story-behind-world-of-freight",
+      "title": "The Story Behind World of Freight",
+      "summary": "Trucks, Trains, Ships, Planes, Rockets, Spaceships…",
+      "date": "2021-09-08",
+      "dateLabel": "8 September 2021",
+      "readingTime": "6 min read",
+      "wordCount": 1184,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "guide-for-fixing-linkedin-profiles",
+      "title": "Guide for Fixing LinkedIn Profiles",
+      "summary": "You only have one first chance to make one first impression that lasts a lifetime.",
+      "date": "2021-08-13",
+      "dateLabel": "13 August 2021",
+      "readingTime": "7 min read",
+      "wordCount": 1224,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/guide-for-fixing-linkedin-profiles-2cd374589009",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "want-to-really-grow-in-b2b-you-need-to-embrace-digital-sales",
+      "title": "Want to really grow in B2B? You need to embrace digital sales.",
+      "summary": "The best thing about 2020 was that we stopped wasting time and money on always insisting on doing in-person sales meetings. However, this led to most bringing in much fewer leads.",
+      "date": "2021-07-16",
+      "dateLabel": "16 July 2021",
+      "readingTime": "13 min read",
+      "wordCount": 2453,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/want-to-really-grow-in-b2b-you-need-to-embrace-digital-sales-98ce46ea9c08",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-attract-talents-in-the-changing-times",
+      "title": "How to attract talents in the changing times?",
+      "summary": "With many of our clients having trouble finding great hires lately, I started thinking a little about the whole Employer Branding question.",
+      "date": "2021-07-15",
+      "dateLabel": "15 July 2021",
+      "readingTime": "7 min read",
+      "wordCount": 1266,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/how-to-attract-talents-in-the-changing-times-8f6a34a3bb64",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "what-i-learned-while-building-a-semantic-search-engine",
+      "title": "What I learned while building a semantic search engine?",
+      "summary": "In 2020, we started to build a semantic search engine with a team of four developers.",
+      "date": "2021-03-28",
+      "dateLabel": "28 March 2021",
+      "readingTime": "6 min read",
+      "wordCount": 1170,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/what-i-learned-while-building-a-semantic-search-engine-e51415241a50",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "what-type-of-applied-ai-product-should-be-built",
+      "title": "What type of applied AI product should be built?",
+      "summary": "While building a semantic search engine, I understood that there are no narrow AI standalone products. Instead, AI is always a tool to do something.",
+      "date": "2021-03-28",
+      "dateLabel": "28 March 2021",
+      "readingTime": "8 min read",
+      "wordCount": 1424,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/what-type-of-applied-ai-product-should-be-built-de3b1ae9daa8",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2020",
+      "title": "My personal review of the year 2020",
+      "summary": "This year has been perfect for recharging one’s batteries and preparing for the future. Although there have been some stressful moments, then the overall outcome is great.",
+      "date": "2020-12-16",
+      "dateLabel": "16 December 2020",
+      "readingTime": "5 min read",
+      "wordCount": 844,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2020-585aa9c7fe56",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "are-you-wasting-too-much-time-on-knowledge-management",
+      "title": "Are You Wasting Too Much Time On Knowledge Management?",
+      "summary": "Over the years, I have wasted hundreds of hours on knowledge management - be it texts, images or various types of data.",
+      "date": "2020-10-14",
+      "dateLabel": "14 October 2020",
+      "readingTime": "8 min read",
+      "wordCount": 1421,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/kiriai/are-you-wasting-too-much-time-on-knowledge-management-7d4fb545f4b8",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2019",
+      "title": "My personal review of the year 2019",
+      "summary": "This year has been a true S-curve for me. It started with a crash, followed by true happiness and excitement for the future.",
+      "date": "2019-12-18",
+      "dateLabel": "18 December 2019",
+      "readingTime": "5 min read",
+      "wordCount": 857,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2019-3faedfa6bbbb",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "speys-and-shipitwise-announced-the-planned-merger-of-their-business-operations",
+      "title": "Speys and Shipitwise Announced the Planned Merger of Their Business Operations",
+      "summary": "Speys and Shipitwise have announced today the planned merger of their business operations to offer digital logistics solutions to enable manufacturers and retailers outsource their logistics operations to virtual teams and automated tools. Speys will acquire the Shipitwise assets, people and custome",
+      "date": "2019-10-18",
+      "dateLabel": "18 October 2019",
+      "readingTime": "2 min read",
+      "wordCount": 320,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "10-opportunities-emerged-after-shutting-down-shipitwise",
+      "title": "10+ Opportunities Emerged After Shutting Down Shipitwise",
+      "summary": "The game is not over until it is over.",
+      "date": "2019-07-18",
+      "dateLabel": "18 July 2019",
+      "readingTime": "5 min read",
+      "wordCount": 806,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/shipitwise/10-opportunities-emerged-after-shutting-down-shipitwise-738970d55a53",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "goodbye-for-now-shipitwise-is-shutting-down",
+      "title": "Goodbye for Now: Shipitwise is Shutting Down",
+      "summary": "What can you learn from the death of our shipping startup?",
+      "date": "2019-07-04",
+      "dateLabel": "4 July 2019",
+      "readingTime": "6 min read",
+      "wordCount": 1067,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-better-your-product-is-the-better-your-marketing-will-be",
+      "title": "The Better Your Product Is, The Better Your Marketing Will Be",
+      "summary": "Sander’s Book Club: The Perennial Seller by Ryan Holiday.",
+      "date": "2019-03-25",
+      "dateLabel": "25 March 2019",
+      "readingTime": "5 min read",
+      "wordCount": 913,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/the-better-your-product-is-the-better-your-marketing-will-be-2cb9a8886e37",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-do-better-marketing-outsource-vs-in-house",
+      "title": "How To Do Better Marketing: Outsource vs In-house",
+      "summary": "Does it make sense to assemble a perfect marketing team or should we let an agency do it for us?",
+      "date": "2019-03-21",
+      "dateLabel": "21 March 2019",
+      "readingTime": "5 min read",
+      "wordCount": 869,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/how-to-do-better-marketing-outsource-vs-in-house-5b1827cdc499",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "one-simple-thing-that-will-make-growth-predictable",
+      "title": "One Simple Thing That Will Make Growth Predictable",
+      "summary": "Set a marketing strategy before execution.",
+      "date": "2019-03-19",
+      "dateLabel": "19 March 2019",
+      "readingTime": "4 min read",
+      "wordCount": 783,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/one-simple-thing-that-will-make-growth-predictable-396a5814998e",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-get-sponsors-for-an-event",
+      "title": "How To Get Sponsors For An Event?",
+      "summary": "Raising money to hold an event is hard work - let me share some tips on how to make the process easier…",
+      "date": "2019-03-11",
+      "dateLabel": "11 March 2019",
+      "readingTime": "14 min read",
+      "wordCount": 2702,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "all-news-is-fake-news-that-is-their-business-model",
+      "title": "All News Is Fake News - That Is Their Business Model",
+      "summary": "Sander’s Book Club: Trust Me, I’m Lying by Ryan Holiday",
+      "date": "2019-03-09",
+      "dateLabel": "9 March 2019",
+      "readingTime": "7 min read",
+      "wordCount": 1372,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-plan-for-our-agency-is-set",
+      "title": "The Plan for Our Agency is Set!",
+      "summary": "Lele and I have finally worked out the services that we will be offering through our new company.",
+      "date": "2019-02-28",
+      "dateLabel": "28 February 2019",
+      "readingTime": "2 min read",
+      "wordCount": 374,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "setting-meaningful-goals-for-ourselves",
+      "title": "Setting Meaningful Goals for Ourselves",
+      "summary": "Knowing your why is crucial for generating awesome results.",
+      "date": "2019-02-25",
+      "dateLabel": "25 February 2019",
+      "readingTime": "4 min read",
+      "wordCount": 739,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "marketing-case-study-choosing-the-traction-channels-to-test-at-palazzo-interiors",
+      "title": "Marketing Case Study: Choosing the Traction Channels to Test at Palazzo Interiors",
+      "summary": "How we used the Bullseye Framework presented in the book Traction by Gabriel Weinberg and Justin Mares to build a new marketing strategy for our family’s business.",
+      "date": "2019-02-13",
+      "dateLabel": "13 February 2019",
+      "readingTime": "7 min read",
+      "wordCount": 1363,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "sanders-book-club-the-22-immutable-laws-of-marketing",
+      "title": "Sander’s Book Club: The 22 Immutable Laws of Marketing",
+      "summary": "This book from 1993 should still be a must-read for every marketer, manager and founder.",
+      "date": "2019-02-12",
+      "dateLabel": "12 February 2019",
+      "readingTime": "5 min read",
+      "wordCount": 885,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "were-setting-up-a-boutique-agency-for-emerging-tech-companies",
+      "title": "We’re setting up a boutique agency for emerging tech companies!",
+      "summary": "Ever since December, I’ve taken some time off to think and make future plans. Let me reveal some of them now…",
+      "date": "2019-02-11",
+      "dateLabel": "11 February 2019",
+      "readingTime": "3 min read",
+      "wordCount": 475,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines",
+      "title": "After 2 incredible years of growing Robotex, I’m moving to the sidelines",
+      "summary": "It’s time to take an advisory role at Robotex and focus more on automation and other types of emerging technologies.",
+      "date": "2019-01-09",
+      "dateLabel": "9 January 2019",
+      "readingTime": "7 min read",
+      "wordCount": 1337,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "plans-for-the-next-25-years",
+      "title": "Plans for the next 25 years…",
+      "summary": "The first quarter of the first century of my lift has been successfully completed. What’s about to come next?",
+      "date": "2018-12-19",
+      "dateLabel": "19 December 2018",
+      "readingTime": "4 min read",
+      "wordCount": 608,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2018",
+      "title": "My personal review of the year 2018",
+      "summary": "This has been the most exciting year of my life, so far. This, here, is going to be my personal review of what I experienced, achieved, learned, lost and won.",
+      "date": "2018-12-12",
+      "dateLabel": "12 December 2018",
+      "readingTime": "7 min read",
+      "wordCount": 1320,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-only-way-to-spread-your-story-is-to-tell-it-to-everyone-anywhere",
+      "title": "The Only Way to Spread Your Story is to Tell It to Everyone, Anywhere",
+      "summary": "Thoughts on why it makes sense to republish content 10 times, and travel to 25 countries per year.",
+      "date": "2018-09-05",
+      "dateLabel": "5 September 2018",
+      "readingTime": "4 min read",
+      "wordCount": 731,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bringing-startup-mindset-closer-to-government-and-4-year-olds",
+      "title": "Bringing Startup Mindset Closer to Government (and 4-Year-Olds)",
+      "summary": "The speech delivered by me at Tallinn e-Governance Conference.",
+      "date": "2018-05-31",
+      "dateLabel": "31 May 2018",
+      "readingTime": "4 min read",
+      "wordCount": 777,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "generating-the-next-50000-robotics-startups-by-bringing-4-year-olds-to-tech-events",
+      "title": "Generating the next 50000 robotics startups by bringing 4-year-olds to tech events.",
+      "summary": "The speech delivered by me at Venture Day Minsk 2018.",
+      "date": "2018-05-17",
+      "dateLabel": "17 May 2018",
+      "readingTime": "10 min read",
+      "wordCount": 1885,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-run-a-successful-crowdfunding-campaign",
+      "title": "How to run a successful crowdfunding campaign?",
+      "summary": "A list of tips I gave to a friend based on my experience so far…",
+      "date": "2018-05-06",
+      "dateLabel": "6 May 2018",
+      "readingTime": "3 min read",
+      "wordCount": 594,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "please-stop-focusing-on-the-stupid-software-solutions",
+      "title": "Please, stop focusing on the stupid software solutions!",
+      "summary": "How investors greed has led us to focus too much on problems that do not matter…",
+      "date": "2018-05-01",
+      "dateLabel": "1 May 2018",
+      "readingTime": "3 min read",
+      "wordCount": 541,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "its-late-to-start-your-first-business-in-the-20s",
+      "title": "It’s late to start your first business in the 20s",
+      "summary": "Steve Jobs started Apple when he was 21.",
+      "date": "2018-04-17",
+      "dateLabel": "17 April 2018",
+      "readingTime": "6 min read",
+      "wordCount": 1016,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "who-wouldnt-love-a-world-tour",
+      "title": "Who wouldn’t love a world tour?",
+      "summary": "About to spend my next seven months visiting at least fourteen destinations on five continents. Join me!",
+      "date": "2017-05-10",
+      "dateLabel": "10 May 2017",
+      "readingTime": "3 min read",
+      "wordCount": 440,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "why-is-finding-great-marketers-so-fucking-hard",
+      "title": "Why is finding great marketers so fucking hard?",
+      "summary": "It seems like all starting companies struggle with hiring decent marketers. That’s my observation after chatting with over twenty of such.",
+      "date": "2017-04-24",
+      "dateLabel": "24 April 2017",
+      "readingTime": "3 min read",
+      "wordCount": 475,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-best-elements-about-working-with-my-father",
+      "title": "The Best Elements About Working With My Father.",
+      "summary": "Things I discovered when helping my dad blend in the startup world for anyone that thinks of starting up a business with their father.",
+      "date": "2017-04-17",
+      "dateLabel": "17 April 2017",
+      "readingTime": "4 min read",
+      "wordCount": 742,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "is-it-in-your-heart-or-in-your-head",
+      "title": "Is it in your heart or in your head?",
+      "summary": "That’s the question all of us should ask before diving into new waters.",
+      "date": "2017-04-05",
+      "dateLabel": "5 April 2017",
+      "readingTime": "3 min read",
+      "wordCount": 460,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "after-2-incredible-years-at-shipitwise-its-time-for-me-to-move-on",
+      "title": "After 2 incredible years at Shipitwise it’s time for me to move on",
+      "summary": "I remember Aleksander returning to home on February 17th 2015, informing us he’d decided to pursue the idea behind Shipitwise together with Anna, Olari and Ragmar. For the rest of the night we shared some ideas on it and I promised to help when possible.",
+      "date": "2017-03-23",
+      "dateLabel": "23 March 2017",
+      "readingTime": "4 min read",
+      "wordCount": 795,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "it-only-takes-three-people-to-build-a-startup",
+      "title": "It only takes three people to build a startup",
+      "summary": "There’s this notion that building a successful startup means hiring tens if not hundreds of people.",
+      "date": "2017-03-14",
+      "dateLabel": "14 March 2017",
+      "readingTime": "4 min read",
+      "wordCount": 761,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "marketing-youre-doing-it-wrong",
+      "title": "Marketing - You’re Doing It Wrong.!?",
+      "summary": "For fuck’s sake! It’s 2017 and most people are still relying on principles of marketing that are long dead.",
+      "date": "2017-03-09",
+      "dateLabel": "9 March 2017",
+      "readingTime": "5 min read",
+      "wordCount": 922,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "lets-take-a-minute-to-notice-the-elephant-in-the-room",
+      "title": "Let’s take a minute to notice the elephant in the room.",
+      "summary": "Last week I wrote about startups being just like “Pirate ships”.",
+      "date": "2017-02-09",
+      "dateLabel": "9 February 2017",
+      "readingTime": "5 min read",
+      "wordCount": 848,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "startups-are-just-like-pirate-ships",
+      "title": "STARTUPS ARE JUST LIKE ‘PIRATE SHIPS’",
+      "summary": "And there can only be one captain.",
+      "date": "2017-02-03",
+      "dateLabel": "3 February 2017",
+      "readingTime": "3 min read",
+      "wordCount": 418,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "no-sharing-economy",
+      "title": "No Sharing Economy",
+      "summary": "Sharing Economy. Also known as shareconomy, collaborative consumption, peer economy or access economy. Is it a dream yet to fulfill or an inflated bubble yet to burst?",
+      "date": "2016-09-27",
+      "dateLabel": "27 September 2016",
+      "readingTime": "6 min read",
+      "wordCount": 1064,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "everything-store-transforming-markets-one-by-one",
+      "title": "Everything Store: Transforming Markets One by One",
+      "summary": "The Everything Store: Jeff Bezos and the Age of Amazon tells a very readable story of how one global giant transformed retail.",
+      "date": "2016-09-21",
+      "dateLabel": "21 September 2016",
+      "readingTime": "5 min read",
+      "wordCount": 980,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "customer-service-make-it-everyones-priority",
+      "title": "Customer Service: Make it everyone’s priority",
+      "summary": "Delivering Happiness: A path to profits, passion, and purpose is a must read for any self-respecting entrepreneur. In this fast-paced and down-to-earth book, Zappos CEO Tony Hsieh shares how a very different kind of corporate culture is a powerful model for achieving success. And why customer servic",
+      "date": "2016-08-19",
+      "dateLabel": "19 August 2016",
+      "readingTime": "5 min read",
+      "wordCount": 912,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "first-rule-of-entrepreneurship-there-are-no-rules",
+      "title": "First rule of entrepreneurship: There are no rules!",
+      "summary": "The Hard Thing About Hard Things must be one of the best books I’ve read in a long time. It’s Horowitz’s way of laying out everything he believes to be true in entrepreneurship. He’s not attempting to provide anyone with recipes for challenges. There’s no shit sandwiching! He’s simply uncovering the",
+      "date": "2016-08-10",
+      "dateLabel": "10 August 2016",
+      "readingTime": "5 min read",
+      "wordCount": 842,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "fundraising-couldnt-be-easier",
+      "title": "Fundraising couldn’t be easier",
+      "summary": "Fundraising isn’t hard. At least not hard like impossible.",
+      "date": "2016-08-04",
+      "dateLabel": "4 August 2016",
+      "readingTime": "6 min read",
+      "wordCount": 1071,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "a-startup-wise-guys-portfolio-company-shipitwise-hits-the-2-5-million-euro-valuation",
+      "title": "A Startup Wise Guys portfolio company Shipitwise hits the 2.5 million euro valuation",
+      "summary": "Hassle-free shipping solution startup Shipitwise (Estonia) has successfully closed its Funderbeam campaign, increasing its valuation to 2.5 million euro, only 3 months after graduation from B2B accelerator Startup Wise Guys (SWG) 6th batch last April. Thus Shipitwise joins the club of Vitalfields, I",
+      "date": "2016-07-22",
+      "dateLabel": "22 July 2016",
+      "readingTime": "3 min read",
+      "wordCount": 463,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "why-did-i-drop-out-of-university",
+      "title": "Why did I drop out of university?",
+      "summary": "In less than a month, most of my coursemates will become university graduates. But not me. I decided to drop out.",
+      "date": "2016-05-22",
+      "dateLabel": "22 May 2016",
+      "readingTime": "5 min read",
+      "wordCount": 967,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "estonian-startup-shipitwise-brings-international-shipping-to-21st-century",
+      "title": "Estonian startup, Shipitwise brings international shipping to 21st century",
+      "summary": "Estonian startup Shipitwise’s the new example of sharing economy in Estonia. The company’s about to launch a service that’ll break the ancient chain of logistics and will make international shipping an automatic cloud service. Meanwhile, they’re about to raise money on a new startup marketplace, Fun",
+      "date": "2016-04-20",
+      "dateLabel": "20 April 2016",
+      "readingTime": "3 min read",
+      "wordCount": 536,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "garage48-success-stories-shipitwise",
+      "title": "Garage48 Success Stories - Shipitwise",
+      "summary": "Shipitwise is here to change the way people experience logistics.",
+      "date": "2016-03-16",
+      "dateLabel": "16 March 2016",
+      "readingTime": "5 min read",
+      "wordCount": 884,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "estonia-or-silicon-valley-whats-the-difference",
+      "title": "Estonia or Silicon Valley - What’s The Difference?",
+      "summary": "Two months ago, I returned from my 6-week long trip from Estonia to Silicon Valley, where I attended Draper University and peeked into some unicorns (e.g. Uber, Airbnb & Tesla). Coming back, it really opened my eyes towards the pros and cons of both Estonia and Silicon Valley.",
+      "date": "2015-10-27",
+      "dateLabel": "27 October 2015",
+      "readingTime": "5 min read",
+      "wordCount": 863,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "quiktract-the-startup-that-never-was",
+      "title": "QuikTract - The Startup That Never Was",
+      "summary": "Last February we put together a team of three developers and one business/marketing/law person with an idea. Sounds wonderful, as almost all of the founders of QuikTract had a technical background. But what happened? And did we learn anything?",
+      "date": "2015-10-07",
+      "dateLabel": "7 October 2015",
+      "readingTime": "6 min read",
+      "wordCount": 1059,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/baby-scarlett-amelia-gansen-is-now-three-months-old-8f3975aef713",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    }
+  ],
+  "et": [
+    {
+      "slug": "my-personal-review-of-the-year-2025",
+      "title": "My personal review of the year 2025",
+      "summary": "A Total Recall happened this year. It was long overdue, and finally, all doors broke loose. And I am delighted with the results!",
+      "date": "2025-12-19",
+      "dateLabel": "19. detsember 2025",
+      "readingTime": "8 min lugemist",
+      "wordCount": 1499,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2025-b425718235b4",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "crypto-ai-convergence",
+      "title": "AI-Powered Commerce Cloud: The Convergence of Crypto and AI",
+      "summary": "The A16Z State of Crypto report validates Perxify's strategy: integrating wallets for programmable identity, NFTs for perpetual ownership, and AI for intelligence, with BooksShark as the first use case.",
+      "date": "2025-10-27",
+      "dateLabel": "27. oktoober 2025",
+      "readingTime": "9 min lugemist",
+      "wordCount": 1796,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/crypto-ai-convergence-featured.webp",
+      "imageAlt": "AI-Powered Commerce Cloud: The Convergence of Crypto and AI — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/crypto-ai-convergence",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "estonia-retail-innovation-economic-pressure",
+      "title": "When Economic Pressure Sparks Innovation: Lessons from Estonia's Retail Evolution",
+      "summary": "Estonia's VAT increase is creating challenges for retailers but also opening doors for AI-driven solutions and direct-to-consumer strategies across Europe.",
+      "date": "2025-06-28",
+      "dateLabel": "28. juuni 2025",
+      "readingTime": "8 min lugemist",
+      "wordCount": 1561,
+      "tags": [
+        "policy",
+        "Commerce"
+      ],
+      "image": "/images/writing/estonia-retail-innovation-opportunity.webp",
+      "imageAlt": "When Economic Pressure Sparks Innovation: Lessons from Estonia's Retail Evolution — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/estonia-retail-innovation-economic-pressure",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "commerce-in-the-agentic-web",
+      "title": "Commerce in the Agentic Web: The New Rules for AI-Mediated Value Exchange",
+      "summary": "As AI agents become our primary interface with the web, businesses must balance optimizing for both human attention and AI comprehension, creating a new economic model based on direct value exchange.",
+      "date": "2025-05-26",
+      "dateLabel": "26. mai 2025",
+      "readingTime": "15 min lugemist",
+      "wordCount": 2903,
+      "tags": [
+        "commerce",
+        "Commerce"
+      ],
+      "image": "/images/writing/commerce-in-the-agentic-web.webp",
+      "imageAlt": "Commerce in the Agentic Web: The New Rules for AI-Mediated Value Exchange — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/commerce-in-the-agentic-web",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "ai-powered-development-one-hour-website",
+      "title": "AI-Powered Development: Building a Headless Commerce Frontend in One Hour",
+      "summary": "The story of how we went from needing a website to having a live, professional headless commerce frontend in just one hour using AI assistance - and what this means for the future of startup development.",
+      "date": "2025-04-25",
+      "dateLabel": "25. aprill 2025",
+      "readingTime": "23 min lugemist",
+      "wordCount": 4415,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/ai-powered-development-one-hour-website.webp",
+      "imageAlt": "AI-Powered Development: Building a Headless Commerce Frontend in One Hour — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/ai-powered-development-one-hour-website",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "business-model-evolution-risk-sharing",
+      "title": "Business Model Evolution: From Upfront Fees to Risk-Sharing Success",
+      "summary": "How discovering that brands need modern commerce infrastructure but can't afford upfront investments led us to develop a revolutionary risk-sharing business model based on transaction fees.",
+      "date": "2025-04-17",
+      "dateLabel": "17. aprill 2025",
+      "readingTime": "13 min lugemist",
+      "wordCount": 2468,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/business-model-evolution-risk-sharing.webp",
+      "imageAlt": "Business Model Evolution: From Upfront Fees to Risk-Sharing Success — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/business-model-evolution-risk-sharing",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "perxify-personal-shopping-experience",
+      "title": "AI Product Recommendation Engine: How Perxify Makes Online Shopping Personal Again",
+      "summary": "Discover how Perxify is reimagining e-commerce by creating a commerce cloud that connects brands and shoppers on a shared infrastructure that learns and adapts, powered by our AI product recommendation engine.",
+      "date": "2025-04-03",
+      "dateLabel": "3. aprill 2025",
+      "readingTime": "14 min lugemist",
+      "wordCount": 2679,
+      "tags": [
+        "customer-experience",
+        "Commerce"
+      ],
+      "image": "/images/writing/perxify-personal-shopping-experience.webp",
+      "imageAlt": "AI Product Recommendation Engine: How Perxify Makes Online Shopping Personal Again — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/perxify-personal-shopping-experience",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "enterprise-interest-and-commerce-infrastructure",
+      "title": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up",
+      "summary": "How enterprise interest and client validation transformed our understanding of the market opportunity, leading us to rebuild commerce infrastructure from the ground up with an API-first approach.",
+      "date": "2025-03-18",
+      "dateLabel": "18. märts 2025",
+      "readingTime": "15 min lugemist",
+      "wordCount": 2806,
+      "tags": [
+        "growth",
+        "Commerce"
+      ],
+      "image": "/images/writing/enterprise-interest-and-commerce-infrastructure.webp",
+      "imageAlt": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/enterprise-interest-and-commerce-infrastructure",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "big-pivot-loyalty-to-commerce-cloud",
+      "title": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud",
+      "summary": "The strategic decision that changed everything - how we realized we had built a headless commerce cloud, not just a loyalty platform, and the benefits of this API-first architecture.",
+      "date": "2025-01-29",
+      "dateLabel": "29. jaanuar 2025",
+      "readingTime": "9 min lugemist",
+      "wordCount": 1676,
+      "tags": [
+        "commerce",
+        "Commerce"
+      ],
+      "image": "/images/writing/loyalty-to-commerce-pivot.webp",
+      "imageAlt": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/big-pivot-loyalty-to-commerce-cloud",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "market-context-estonian-ecosystem-2025",
+      "title": "Market Context: The Estonian Startup Ecosystem in 2025",
+      "summary": "An analysis of the Estonian startup ecosystem in 2025 and how local market dynamics influenced our global platform strategy.",
+      "date": "2025-01-09",
+      "dateLabel": "9. jaanuar 2025",
+      "readingTime": "13 min lugemist",
+      "wordCount": 2451,
+      "tags": [
+        "policy",
+        "Commerce"
+      ],
+      "image": "/images/writing/estonian-startup-ecosystem-2025.webp",
+      "imageAlt": "Market Context: The Estonian Startup Ecosystem in 2025 — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/market-context-estonian-ecosystem-2025",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "demo-to-reality-first-marketplace",
+      "title": "From Demo to Reality: Building a Headless Multi-Vendor Marketplace",
+      "summary": "The journey from proof-of-concept to first marketplace product, including the technical challenges and business insights we discovered while building a headless multi-vendor solution.",
+      "date": "2025-01-06",
+      "dateLabel": "6. jaanuar 2025",
+      "readingTime": "12 min lugemist",
+      "wordCount": 2273,
+      "tags": [
+        "commerce",
+        "Commerce"
+      ],
+      "image": "/images/writing/demo-to-reality-first-marketplace.webp",
+      "imageAlt": "From Demo to Reality: Building a Headless Multi-Vendor Marketplace — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/demo-to-reality-first-marketplace",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "2024-year-end-reflections",
+      "title": "2024 Reflections: A Year of Building Perxify",
+      "summary": "A comprehensive look back at 2024 - the challenges overcome, lessons learned, and foundation built for the future of Perxify.",
+      "date": "2024-12-28",
+      "dateLabel": "28. detsember 2024",
+      "readingTime": "11 min lugemist",
+      "wordCount": 2009,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/2024-year-end-reflections.webp",
+      "imageAlt": "2024 Reflections: A Year of Building Perxify — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/2024-year-end-reflections",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2024",
+      "title": "My personal review of the year 2024",
+      "summary": "New Beginnings continued to be the theme for this year as we continued building the global Banana community and collecting more experiences to look back on in years to come.",
+      "date": "2024-12-28",
+      "dateLabel": "28. detsember 2024",
+      "readingTime": "17 min lugemist",
+      "wordCount": 3250,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2024-0fac55206854",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "momentum-growth-enterprise-interest",
+      "title": "Momentum and Growth: Enterprise Interest in Headless Commerce Platforms",
+      "summary": "How enterprise interest validated our platform approach and drove rapid maturation of our technology and business model, focusing on the demand for headless commerce solutions.",
+      "date": "2024-11-19",
+      "dateLabel": "19. november 2024",
+      "readingTime": "12 min lugemist",
+      "wordCount": 2261,
+      "tags": [
+        "growth",
+        "Commerce"
+      ],
+      "image": "/images/writing/momentum-growth-enterprise-interest.webp",
+      "imageAlt": "Momentum and Growth: Enterprise Interest in Headless Commerce Platforms — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/momentum-growth-enterprise-interest",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "reality-of-building-startups",
+      "title": "The Reality of Building: Scope Creep and Strategic Pivots",
+      "summary": "The honest story of how scope creep nearly derailed our development and how we learned to embrace it as market validation rather than fight it.",
+      "date": "2024-10-30",
+      "dateLabel": "30. oktoober 2024",
+      "readingTime": "12 min lugemist",
+      "wordCount": 2371,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/reality-of-building-startups.webp",
+      "imageAlt": "The Reality of Building: Scope Creep and Strategic Pivots — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/reality-of-building-startups",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "philosophy-behind-perxify",
+      "title": "The Philosophy Behind Perxify: Rethinking Brand-Consumer Relationships",
+      "summary": "The core philosophy that drives Perxify - moving beyond transactional relationships to create genuine partnerships between brands and customers.",
+      "date": "2024-10-10",
+      "dateLabel": "10. oktoober 2024",
+      "readingTime": "11 min lugemist",
+      "wordCount": 2198,
+      "tags": [
+        "customer-experience",
+        "Commerce"
+      ],
+      "image": "/images/writing/philosophy-behind-perxify.webp",
+      "imageAlt": "The Philosophy Behind Perxify: Rethinking Brand-Consumer Relationships — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/philosophy-behind-perxify",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "concept-to-platform-evolution-2024",
+      "title": "From Concept to Platform: Perxify's Evolution Through 2024",
+      "summary": "How Perxify evolved from a simple loyalty program idea into a comprehensive commerce platform throughout 2024.",
+      "date": "2024-09-16",
+      "dateLabel": "16. september 2024",
+      "readingTime": "12 min lugemist",
+      "wordCount": 2311,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/concept-to-platform-evolution-2024.webp",
+      "imageAlt": "From Concept to Platform: Perxify's Evolution Through 2024 — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/concept-to-platform-evolution-2024",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "technical-reality-web3-challenges",
+      "title": "The Technical Reality: Web3 Building Challenges",
+      "summary": "The honest truth about building on blockchain technology - from integration complexities to user experience challenges and everything in between.",
+      "date": "2024-07-07",
+      "dateLabel": "7. juuli 2024",
+      "readingTime": "11 min lugemist",
+      "wordCount": 2113,
+      "tags": [
+        "ai",
+        "Commerce"
+      ],
+      "image": "/images/writing/technical-reality-web3-challenges.webp",
+      "imageAlt": "The Technical Reality: Web3 Building Challenges — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/technical-reality-web3-challenges",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "building-in-public-early-days",
+      "title": "Building in Public: The Early Days of Perxify",
+      "summary": "A look back at the initial decision to build Perxify in the open, sharing our progress, challenges, and lessons learned with the community.",
+      "date": "2024-06-08",
+      "dateLabel": "8. juuni 2024",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1397,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/building-in-public-early-days.webp",
+      "imageAlt": "Building in Public: The Early Days of Perxify — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/building-in-public-early-days",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "looking-back-and-thinking-forward-analysing-our-planned-journey-for-alder-solutions",
+      "title": "Looking back and thinking forward, analysing our planned journey for Alder Solutions",
+      "summary": "Three hours in the air, with no access to the internet or other disturbances, was a fantastic time. It allowed me to catch up on long-form reading and have much-needed moments of reflection.",
+      "date": "2024-06-03",
+      "dateLabel": "3. juuni 2024",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1059,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/looking-back-and-thinking-forward-analysing-our-planned-journey-for-alder-solutions-2375d55f0188",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "fifteen-years-journey-perxify",
+      "title": "Fifteen Years in the Making: The Journey to Building Perxify",
+      "summary": "A personal reflection on the entrepreneurial journey that led to Perxify - from early ecommerce ventures to finding the right problem to solve.",
+      "date": "2024-05-29",
+      "dateLabel": "29. mai 2024",
+      "readingTime": "8 min lugemist",
+      "wordCount": 1507,
+      "tags": [
+        "entrepreneurship",
+        "Commerce"
+      ],
+      "image": "/images/writing/entrepreneurial-journey-reflection.webp",
+      "imageAlt": "Fifteen Years in the Making: The Journey to Building Perxify — original article illustration",
+      "sourceUrl": "https://perxify.com/blog/fifteen-years-journey-perxify",
+      "sourceLabel": "Perxify archive · original article",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2023",
+      "title": "My personal review of the year 2023",
+      "summary": "This year started with a downward cycle, but by the end, its course changed again with the help of some new Internet frens, and I managed to travel a lot, this time also with Lele.",
+      "date": "2023-12-28",
+      "dateLabel": "28. detsember 2023",
+      "readingTime": "13 min lugemist",
+      "wordCount": 2509,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2023-8011027b01f2",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2022",
+      "title": "My personal review of the year 2022",
+      "summary": "This year has been all about getting more involved with the web3 community and continuing to build new products while growing the family and buying our first home.",
+      "date": "2022-12-29",
+      "dateLabel": "29. detsember 2022",
+      "readingTime": "10 min lugemist",
+      "wordCount": 1809,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2022-35bd0ee25397",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "separating-blockchain-hype-from-reality",
+      "title": "Separating blockchain hype from reality",
+      "summary": "In this article from the Supplain blog, we chat with Web3 entrepreneur and Supplain CEO Sander Gansen to lay out what blockchain is, what it’s suitable for, and whether he can separate the blockchain hype from reality.",
+      "date": "2022-09-19",
+      "dateLabel": "19. september 2022",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1149,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "nft-tallinn-set-a-new-standard-for-nft-conferences",
+      "title": "NFT Tallinn set a new standard for NFT conferences",
+      "summary": "The first edition of NFT Tallinn was a huge success!",
+      "date": "2022-04-27",
+      "dateLabel": "27. aprill 2022",
+      "readingTime": "4 min lugemist",
+      "wordCount": 780,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "nft-tallinn-will-be-the-most-long-awaited-nft-event-of-2022",
+      "title": "NFT Tallinn will be the most long-awaited NFT event of 2022",
+      "summary": "The most NFT-minded business day - NFT Tallinn, will be a one-of-a-kind spring event on 6th April 2022 at Kultuurikatel. On this day only, Tallinn will be buzzing with over 500+ attendees and world-class experts, speakers, international founders, investors, public servants, and most importantly - Ap",
+      "date": "2022-03-11",
+      "dateLabel": "11. märts 2022",
+      "readingTime": "4 min lugemist",
+      "wordCount": 657,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2021",
+      "title": "My personal review of the year 2021",
+      "summary": "This has been a super educative, constantly accelerating year, preparing me for the supersonic speeds and evermore fun.",
+      "date": "2021-12-28",
+      "dateLabel": "28. detsember 2021",
+      "readingTime": "10 min lugemist",
+      "wordCount": 1952,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2021-4e258ef2433d",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-far-does-world-of-freight-go",
+      "title": "How Far Does World of Freight Go?",
+      "summary": "To infinity and beyond!",
+      "date": "2021-11-22",
+      "dateLabel": "22. november 2021",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1213,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "fixing-supply-chains-w-supplain",
+      "title": "Fixing supply chains w/ Supplain",
+      "summary": "Let’s connect the entire supply chain on a transparent protocol",
+      "date": "2021-09-20",
+      "dateLabel": "20. september 2021",
+      "readingTime": "8 min lugemist",
+      "wordCount": 1502,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-story-behind-world-of-freight",
+      "title": "The Story Behind World of Freight",
+      "summary": "Trucks, Trains, Ships, Planes, Rockets, Spaceships…",
+      "date": "2021-09-08",
+      "dateLabel": "8. september 2021",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1184,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "guide-for-fixing-linkedin-profiles",
+      "title": "Guide for Fixing LinkedIn Profiles",
+      "summary": "You only have one first chance to make one first impression that lasts a lifetime.",
+      "date": "2021-08-13",
+      "dateLabel": "13. august 2021",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1224,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/guide-for-fixing-linkedin-profiles-2cd374589009",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "want-to-really-grow-in-b2b-you-need-to-embrace-digital-sales",
+      "title": "Want to really grow in B2B? You need to embrace digital sales.",
+      "summary": "The best thing about 2020 was that we stopped wasting time and money on always insisting on doing in-person sales meetings. However, this led to most bringing in much fewer leads.",
+      "date": "2021-07-16",
+      "dateLabel": "16. juuli 2021",
+      "readingTime": "13 min lugemist",
+      "wordCount": 2453,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/want-to-really-grow-in-b2b-you-need-to-embrace-digital-sales-98ce46ea9c08",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-attract-talents-in-the-changing-times",
+      "title": "How to attract talents in the changing times?",
+      "summary": "With many of our clients having trouble finding great hires lately, I started thinking a little about the whole Employer Branding question.",
+      "date": "2021-07-15",
+      "dateLabel": "15. juuli 2021",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1266,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/how-to-attract-talents-in-the-changing-times-8f6a34a3bb64",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "what-i-learned-while-building-a-semantic-search-engine",
+      "title": "What I learned while building a semantic search engine?",
+      "summary": "In 2020, we started to build a semantic search engine with a team of four developers.",
+      "date": "2021-03-28",
+      "dateLabel": "28. märts 2021",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1170,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/what-i-learned-while-building-a-semantic-search-engine-e51415241a50",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "what-type-of-applied-ai-product-should-be-built",
+      "title": "What type of applied AI product should be built?",
+      "summary": "While building a semantic search engine, I understood that there are no narrow AI standalone products. Instead, AI is always a tool to do something.",
+      "date": "2021-03-28",
+      "dateLabel": "28. märts 2021",
+      "readingTime": "8 min lugemist",
+      "wordCount": 1424,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/what-type-of-applied-ai-product-should-be-built-de3b1ae9daa8",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2020",
+      "title": "My personal review of the year 2020",
+      "summary": "This year has been perfect for recharging one’s batteries and preparing for the future. Although there have been some stressful moments, then the overall outcome is great.",
+      "date": "2020-12-16",
+      "dateLabel": "16. detsember 2020",
+      "readingTime": "5 min lugemist",
+      "wordCount": 844,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2020-585aa9c7fe56",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "are-you-wasting-too-much-time-on-knowledge-management",
+      "title": "Are You Wasting Too Much Time On Knowledge Management?",
+      "summary": "Over the years, I have wasted hundreds of hours on knowledge management - be it texts, images or various types of data.",
+      "date": "2020-10-14",
+      "dateLabel": "14. oktoober 2020",
+      "readingTime": "8 min lugemist",
+      "wordCount": 1421,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/kiriai/are-you-wasting-too-much-time-on-knowledge-management-7d4fb545f4b8",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2019",
+      "title": "My personal review of the year 2019",
+      "summary": "This year has been a true S-curve for me. It started with a crash, followed by true happiness and excitement for the future.",
+      "date": "2019-12-18",
+      "dateLabel": "18. detsember 2019",
+      "readingTime": "5 min lugemist",
+      "wordCount": 857,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2019-3faedfa6bbbb",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "speys-and-shipitwise-announced-the-planned-merger-of-their-business-operations",
+      "title": "Speys and Shipitwise Announced the Planned Merger of Their Business Operations",
+      "summary": "Speys and Shipitwise have announced today the planned merger of their business operations to offer digital logistics solutions to enable manufacturers and retailers outsource their logistics operations to virtual teams and automated tools. Speys will acquire the Shipitwise assets, people and custome",
+      "date": "2019-10-18",
+      "dateLabel": "18. oktoober 2019",
+      "readingTime": "2 min lugemist",
+      "wordCount": 320,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "10-opportunities-emerged-after-shutting-down-shipitwise",
+      "title": "10+ Opportunities Emerged After Shutting Down Shipitwise",
+      "summary": "The game is not over until it is over.",
+      "date": "2019-07-18",
+      "dateLabel": "18. juuli 2019",
+      "readingTime": "5 min lugemist",
+      "wordCount": 806,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/shipitwise/10-opportunities-emerged-after-shutting-down-shipitwise-738970d55a53",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "goodbye-for-now-shipitwise-is-shutting-down",
+      "title": "Goodbye for Now: Shipitwise is Shutting Down",
+      "summary": "What can you learn from the death of our shipping startup?",
+      "date": "2019-07-04",
+      "dateLabel": "4. juuli 2019",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1067,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-better-your-product-is-the-better-your-marketing-will-be",
+      "title": "The Better Your Product Is, The Better Your Marketing Will Be",
+      "summary": "Sander’s Book Club: The Perennial Seller by Ryan Holiday.",
+      "date": "2019-03-25",
+      "dateLabel": "25. märts 2019",
+      "readingTime": "5 min lugemist",
+      "wordCount": 913,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/the-better-your-product-is-the-better-your-marketing-will-be-2cb9a8886e37",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-do-better-marketing-outsource-vs-in-house",
+      "title": "How To Do Better Marketing: Outsource vs In-house",
+      "summary": "Does it make sense to assemble a perfect marketing team or should we let an agency do it for us?",
+      "date": "2019-03-21",
+      "dateLabel": "21. märts 2019",
+      "readingTime": "5 min lugemist",
+      "wordCount": 869,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/how-to-do-better-marketing-outsource-vs-in-house-5b1827cdc499",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "one-simple-thing-that-will-make-growth-predictable",
+      "title": "One Simple Thing That Will Make Growth Predictable",
+      "summary": "Set a marketing strategy before execution.",
+      "date": "2019-03-19",
+      "dateLabel": "19. märts 2019",
+      "readingTime": "4 min lugemist",
+      "wordCount": 783,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/one-simple-thing-that-will-make-growth-predictable-396a5814998e",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-get-sponsors-for-an-event",
+      "title": "How To Get Sponsors For An Event?",
+      "summary": "Raising money to hold an event is hard work - let me share some tips on how to make the process easier…",
+      "date": "2019-03-11",
+      "dateLabel": "11. märts 2019",
+      "readingTime": "14 min lugemist",
+      "wordCount": 2702,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "all-news-is-fake-news-that-is-their-business-model",
+      "title": "All News Is Fake News - That Is Their Business Model",
+      "summary": "Sander’s Book Club: Trust Me, I’m Lying by Ryan Holiday",
+      "date": "2019-03-09",
+      "dateLabel": "9. märts 2019",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1372,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-plan-for-our-agency-is-set",
+      "title": "The Plan for Our Agency is Set!",
+      "summary": "Lele and I have finally worked out the services that we will be offering through our new company.",
+      "date": "2019-02-28",
+      "dateLabel": "28. veebruar 2019",
+      "readingTime": "2 min lugemist",
+      "wordCount": 374,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "setting-meaningful-goals-for-ourselves",
+      "title": "Setting Meaningful Goals for Ourselves",
+      "summary": "Knowing your why is crucial for generating awesome results.",
+      "date": "2019-02-25",
+      "dateLabel": "25. veebruar 2019",
+      "readingTime": "4 min lugemist",
+      "wordCount": 739,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "marketing-case-study-choosing-the-traction-channels-to-test-at-palazzo-interiors",
+      "title": "Marketing Case Study: Choosing the Traction Channels to Test at Palazzo Interiors",
+      "summary": "How we used the Bullseye Framework presented in the book Traction by Gabriel Weinberg and Justin Mares to build a new marketing strategy for our family’s business.",
+      "date": "2019-02-13",
+      "dateLabel": "13. veebruar 2019",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1363,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "sanders-book-club-the-22-immutable-laws-of-marketing",
+      "title": "Sander’s Book Club: The 22 Immutable Laws of Marketing",
+      "summary": "This book from 1993 should still be a must-read for every marketer, manager and founder.",
+      "date": "2019-02-12",
+      "dateLabel": "12. veebruar 2019",
+      "readingTime": "5 min lugemist",
+      "wordCount": 885,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "were-setting-up-a-boutique-agency-for-emerging-tech-companies",
+      "title": "We’re setting up a boutique agency for emerging tech companies!",
+      "summary": "Ever since December, I’ve taken some time off to think and make future plans. Let me reveal some of them now…",
+      "date": "2019-02-11",
+      "dateLabel": "11. veebruar 2019",
+      "readingTime": "3 min lugemist",
+      "wordCount": 475,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines",
+      "title": "After 2 incredible years of growing Robotex, I’m moving to the sidelines",
+      "summary": "It’s time to take an advisory role at Robotex and focus more on automation and other types of emerging technologies.",
+      "date": "2019-01-09",
+      "dateLabel": "9. jaanuar 2019",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1337,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "plans-for-the-next-25-years",
+      "title": "Plans for the next 25 years…",
+      "summary": "The first quarter of the first century of my lift has been successfully completed. What’s about to come next?",
+      "date": "2018-12-19",
+      "dateLabel": "19. detsember 2018",
+      "readingTime": "4 min lugemist",
+      "wordCount": 608,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "my-personal-review-of-the-year-2018",
+      "title": "My personal review of the year 2018",
+      "summary": "This has been the most exciting year of my life, so far. This, here, is going to be my personal review of what I experienced, achieved, learned, lost and won.",
+      "date": "2018-12-12",
+      "dateLabel": "12. detsember 2018",
+      "readingTime": "7 min lugemist",
+      "wordCount": 1320,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-only-way-to-spread-your-story-is-to-tell-it-to-everyone-anywhere",
+      "title": "The Only Way to Spread Your Story is to Tell It to Everyone, Anywhere",
+      "summary": "Thoughts on why it makes sense to republish content 10 times, and travel to 25 countries per year.",
+      "date": "2018-09-05",
+      "dateLabel": "5. september 2018",
+      "readingTime": "4 min lugemist",
+      "wordCount": 731,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bringing-startup-mindset-closer-to-government-and-4-year-olds",
+      "title": "Bringing Startup Mindset Closer to Government (and 4-Year-Olds)",
+      "summary": "The speech delivered by me at Tallinn e-Governance Conference.",
+      "date": "2018-05-31",
+      "dateLabel": "31. mai 2018",
+      "readingTime": "4 min lugemist",
+      "wordCount": 777,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "generating-the-next-50000-robotics-startups-by-bringing-4-year-olds-to-tech-events",
+      "title": "Generating the next 50000 robotics startups by bringing 4-year-olds to tech events.",
+      "summary": "The speech delivered by me at Venture Day Minsk 2018.",
+      "date": "2018-05-17",
+      "dateLabel": "17. mai 2018",
+      "readingTime": "10 min lugemist",
+      "wordCount": 1885,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "how-to-run-a-successful-crowdfunding-campaign",
+      "title": "How to run a successful crowdfunding campaign?",
+      "summary": "A list of tips I gave to a friend based on my experience so far…",
+      "date": "2018-05-06",
+      "dateLabel": "6. mai 2018",
+      "readingTime": "3 min lugemist",
+      "wordCount": 594,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "please-stop-focusing-on-the-stupid-software-solutions",
+      "title": "Please, stop focusing on the stupid software solutions!",
+      "summary": "How investors greed has led us to focus too much on problems that do not matter…",
+      "date": "2018-05-01",
+      "dateLabel": "1. mai 2018",
+      "readingTime": "3 min lugemist",
+      "wordCount": 541,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "its-late-to-start-your-first-business-in-the-20s",
+      "title": "It’s late to start your first business in the 20s",
+      "summary": "Steve Jobs started Apple when he was 21.",
+      "date": "2018-04-17",
+      "dateLabel": "17. aprill 2018",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1016,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "who-wouldnt-love-a-world-tour",
+      "title": "Who wouldn’t love a world tour?",
+      "summary": "About to spend my next seven months visiting at least fourteen destinations on five continents. Join me!",
+      "date": "2017-05-10",
+      "dateLabel": "10. mai 2017",
+      "readingTime": "3 min lugemist",
+      "wordCount": 440,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "why-is-finding-great-marketers-so-fucking-hard",
+      "title": "Why is finding great marketers so fucking hard?",
+      "summary": "It seems like all starting companies struggle with hiring decent marketers. That’s my observation after chatting with over twenty of such.",
+      "date": "2017-04-24",
+      "dateLabel": "24. aprill 2017",
+      "readingTime": "3 min lugemist",
+      "wordCount": 475,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "the-best-elements-about-working-with-my-father",
+      "title": "The Best Elements About Working With My Father.",
+      "summary": "Things I discovered when helping my dad blend in the startup world for anyone that thinks of starting up a business with their father.",
+      "date": "2017-04-17",
+      "dateLabel": "17. aprill 2017",
+      "readingTime": "4 min lugemist",
+      "wordCount": 742,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "is-it-in-your-heart-or-in-your-head",
+      "title": "Is it in your heart or in your head?",
+      "summary": "That’s the question all of us should ask before diving into new waters.",
+      "date": "2017-04-05",
+      "dateLabel": "5. aprill 2017",
+      "readingTime": "3 min lugemist",
+      "wordCount": 460,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "after-2-incredible-years-at-shipitwise-its-time-for-me-to-move-on",
+      "title": "After 2 incredible years at Shipitwise it’s time for me to move on",
+      "summary": "I remember Aleksander returning to home on February 17th 2015, informing us he’d decided to pursue the idea behind Shipitwise together with Anna, Olari and Ragmar. For the rest of the night we shared some ideas on it and I promised to help when possible.",
+      "date": "2017-03-23",
+      "dateLabel": "23. märts 2017",
+      "readingTime": "4 min lugemist",
+      "wordCount": 795,
+      "tags": [
+        "Leadership"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "it-only-takes-three-people-to-build-a-startup",
+      "title": "It only takes three people to build a startup",
+      "summary": "There’s this notion that building a successful startup means hiring tens if not hundreds of people.",
+      "date": "2017-03-14",
+      "dateLabel": "14. märts 2017",
+      "readingTime": "4 min lugemist",
+      "wordCount": 761,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "marketing-youre-doing-it-wrong",
+      "title": "Marketing - You’re Doing It Wrong.!?",
+      "summary": "For fuck’s sake! It’s 2017 and most people are still relying on principles of marketing that are long dead.",
+      "date": "2017-03-09",
+      "dateLabel": "9. märts 2017",
+      "readingTime": "5 min lugemist",
+      "wordCount": 922,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "lets-take-a-minute-to-notice-the-elephant-in-the-room",
+      "title": "Let’s take a minute to notice the elephant in the room.",
+      "summary": "Last week I wrote about startups being just like “Pirate ships”.",
+      "date": "2017-02-09",
+      "dateLabel": "9. veebruar 2017",
+      "readingTime": "5 min lugemist",
+      "wordCount": 848,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "startups-are-just-like-pirate-ships",
+      "title": "STARTUPS ARE JUST LIKE ‘PIRATE SHIPS’",
+      "summary": "And there can only be one captain.",
+      "date": "2017-02-03",
+      "dateLabel": "3. veebruar 2017",
+      "readingTime": "3 min lugemist",
+      "wordCount": 418,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "no-sharing-economy",
+      "title": "No Sharing Economy",
+      "summary": "Sharing Economy. Also known as shareconomy, collaborative consumption, peer economy or access economy. Is it a dream yet to fulfill or an inflated bubble yet to burst?",
+      "date": "2016-09-27",
+      "dateLabel": "27. september 2016",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1064,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "everything-store-transforming-markets-one-by-one",
+      "title": "Everything Store: Transforming Markets One by One",
+      "summary": "The Everything Store: Jeff Bezos and the Age of Amazon tells a very readable story of how one global giant transformed retail.",
+      "date": "2016-09-21",
+      "dateLabel": "21. september 2016",
+      "readingTime": "5 min lugemist",
+      "wordCount": 980,
+      "tags": [
+        "Commerce"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "customer-service-make-it-everyones-priority",
+      "title": "Customer Service: Make it everyone’s priority",
+      "summary": "Delivering Happiness: A path to profits, passion, and purpose is a must read for any self-respecting entrepreneur. In this fast-paced and down-to-earth book, Zappos CEO Tony Hsieh shares how a very different kind of corporate culture is a powerful model for achieving success. And why customer servic",
+      "date": "2016-08-19",
+      "dateLabel": "19. august 2016",
+      "readingTime": "5 min lugemist",
+      "wordCount": 912,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "first-rule-of-entrepreneurship-there-are-no-rules",
+      "title": "First rule of entrepreneurship: There are no rules!",
+      "summary": "The Hard Thing About Hard Things must be one of the best books I’ve read in a long time. It’s Horowitz’s way of laying out everything he believes to be true in entrepreneurship. He’s not attempting to provide anyone with recipes for challenges. There’s no shit sandwiching! He’s simply uncovering the",
+      "date": "2016-08-10",
+      "dateLabel": "10. august 2016",
+      "readingTime": "5 min lugemist",
+      "wordCount": 842,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "fundraising-couldnt-be-easier",
+      "title": "Fundraising couldn’t be easier",
+      "summary": "Fundraising isn’t hard. At least not hard like impossible.",
+      "date": "2016-08-04",
+      "dateLabel": "4. august 2016",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1071,
+      "tags": [
+        "Applied AI"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "a-startup-wise-guys-portfolio-company-shipitwise-hits-the-2-5-million-euro-valuation",
+      "title": "A Startup Wise Guys portfolio company Shipitwise hits the 2.5 million euro valuation",
+      "summary": "Hassle-free shipping solution startup Shipitwise (Estonia) has successfully closed its Funderbeam campaign, increasing its valuation to 2.5 million euro, only 3 months after graduation from B2B accelerator Startup Wise Guys (SWG) 6th batch last April. Thus Shipitwise joins the club of Vitalfields, I",
+      "date": "2016-07-22",
+      "dateLabel": "22. juuli 2016",
+      "readingTime": "3 min lugemist",
+      "wordCount": 463,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "why-did-i-drop-out-of-university",
+      "title": "Why did I drop out of university?",
+      "summary": "In less than a month, most of my coursemates will become university graduates. But not me. I decided to drop out.",
+      "date": "2016-05-22",
+      "dateLabel": "22. mai 2016",
+      "readingTime": "5 min lugemist",
+      "wordCount": 967,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "estonian-startup-shipitwise-brings-international-shipping-to-21st-century",
+      "title": "Estonian startup, Shipitwise brings international shipping to 21st century",
+      "summary": "Estonian startup Shipitwise’s the new example of sharing economy in Estonia. The company’s about to launch a service that’ll break the ancient chain of logistics and will make international shipping an automatic cloud service. Meanwhile, they’re about to raise money on a new startup marketplace, Fun",
+      "date": "2016-04-20",
+      "dateLabel": "20. aprill 2016",
+      "readingTime": "3 min lugemist",
+      "wordCount": 536,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "garage48-success-stories-shipitwise",
+      "title": "Garage48 Success Stories - Shipitwise",
+      "summary": "Shipitwise is here to change the way people experience logistics.",
+      "date": "2016-03-16",
+      "dateLabel": "16. märts 2016",
+      "readingTime": "5 min lugemist",
+      "wordCount": 884,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "estonia-or-silicon-valley-whats-the-difference",
+      "title": "Estonia or Silicon Valley - What’s The Difference?",
+      "summary": "Two months ago, I returned from my 6-week long trip from Estonia to Silicon Valley, where I attended Draper University and peeked into some unicorns (e.g. Uber, Airbnb & Tesla). Coming back, it really opened my eyes towards the pros and cons of both Estonia and Silicon Valley.",
+      "date": "2015-10-27",
+      "dateLabel": "27. oktoober 2015",
+      "readingTime": "5 min lugemist",
+      "wordCount": 863,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/@sandergansen",
+      "sourceLabel": "Medium · supplied published archive · article permalink unavailable",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "quiktract-the-startup-that-never-was",
+      "title": "QuikTract - The Startup That Never Was",
+      "summary": "Last February we put together a team of three developers and one business/marketing/law person with an idea. Sounds wonderful, as almost all of the founders of QuikTract had a technical background. But what happened? And did we learn anything?",
+      "date": "2015-10-07",
+      "dateLabel": "7. oktoober 2015",
+      "readingTime": "6 min lugemist",
+      "wordCount": 1059,
+      "tags": [
+        "Experience"
+      ],
+      "imageAlt": "",
+      "sourceUrl": "https://medium.com/sander-gansen/baby-scarlett-amelia-gansen-is-now-three-months-old-8f3975aef713",
+      "sourceLabel": "Medium · supplied published archive",
+      "historical": true,
+      "bodyLanguage": "en",
+      "kind": "essay",
+      "relatedSlugs": []
+    }
+  ]
+}

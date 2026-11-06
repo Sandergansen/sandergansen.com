@@ -1,0 +1,70 @@
+.opening { padding-bottom: 4rem; }
+.openingGrid h1 { font-size: clamp(2.75rem, 4.7vw, 4.8rem); max-width: 17ch; line-height: 1.05; }
+.openingGrid > img { align-self: start; margin-top: 0.6rem; }
+.jumpLinks { display: flex; flex-wrap: wrap; gap: 0.7rem 1.3rem; margin-top: 2rem; font-size: 0.83rem; }
+.jumpLinks a { border-bottom: 1px solid var(--wine); padding-bottom: 0.25rem; }
+.highlights { padding-top: 3.5rem; padding-bottom: 3.5rem; border-bottom: 1px solid var(--line); }
+.highlightGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin-top: 2rem; }
+.highlight { display: flex; flex-direction: column; align-items: flex-start; padding-right: 1rem; border-right: 1px solid var(--line); }
+.highlight:last-child { border-right: none; }
+.highlightValue { color: var(--wine); font-family: var(--serif); font-size: clamp(2.7rem, 4vw, 4rem); font-weight: 400; line-height: 1; margin-bottom: 1rem; }
+.highlight h2 { font-family: var(--sans); font-size: 1.12rem; font-weight: 600; line-height: 1.4; margin: 0 0 0.7rem; }
+.highlight p { font-size: 0.89rem; color: var(--muted); line-height: 1.7; margin: 0 0 1rem; }
+.highlight :global(.text-link) { margin-top: auto; font-size: 0.85rem; }
+.biographyLayout { display: grid; grid-template-columns: minmax(200px, 0.65fr) minmax(0, 1.45fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.contents { position: sticky; top: 7rem; }
+.contents h2 { font-size: clamp(2rem, 3.1vw, 3rem); line-height: 1.14; margin: 0 0 2rem; }
+.contents nav { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.contents nav a { font-size: 0.84rem; color: var(--muted); line-height: 1.5; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; }
+.contents nav a:hover { color: var(--wine); border-color: var(--wine); }
+.biography { max-width: 72ch; min-width: 0; }
+.chapter { scroll-margin-top: 7rem; padding-bottom: 2.8rem; margin-bottom: 2.8rem; border-bottom: 1px solid var(--line); }
+.chapter:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+.chapter h3 { font-family: var(--serif); font-size: clamp(1.75rem, 2.6vw, 2.5rem); font-weight: 400; line-height: 1.22; margin-top: 0; }
+.chapterLinks { display: flex; flex-wrap: wrap; gap: 0.8rem 1.6rem; margin-top: 1.2rem; }
+.chapterLinks a { font-size: 0.84rem; color: var(--wine); font-family: var(--sans); border-bottom: 1px solid var(--wine); }
+.sectionHeading { max-width: 780px; }
+.sectionHeading > p:last-child { color: #d8dce6; }
+.competencyGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3.5rem; }
+.competency { border-top: 1px solid #46516a; padding: 1.8rem 0 2rem; }
+.competency :global(.index) { color: #e7bec8; }
+.competency h3 { font-family: var(--serif); font-size: 1.65rem; line-height: 1.3; font-weight: 400; margin: 0.8rem 0; }
+.competency p { color: #d8dce6; line-height: 1.8; font-size: 0.95rem; max-width: 55ch; }
+.personalLayout { display: grid; grid-template-columns: 0.8fr 1.4fr; gap: 5rem; align-items: start; }
+.personalLayout h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); line-height: 1.12; margin-top: 0; }
+.motto { color: var(--wine); font-family: var(--serif); font-size: 1.85rem; line-height: 1.45; margin: 2rem 0 0; padding-left: 1.5rem; border-left: 2px solid var(--wine); }
+.readingGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; }
+.readingCard { display: flex; flex-direction: column; padding: 1.6rem; border: 1px solid var(--line); border-radius: 3px; }
+.readingCard h3 { font-size: 1.5rem; line-height: 1.3; margin: 0.6rem 0 0.8rem; }
+.readingCard > p:not(:first-child) { color: var(--muted); line-height: 1.75; font-size: 0.93rem; }
+.readingCard :global(.text-link) { margin-top: auto; }
+.readingCard:hover { border-color: var(--wine); background: var(--beige); }
+.press { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--line); max-width: 900px; }
+.press > h3 { font-size: 2rem; font-weight: 400; }
+.press > p { color: var(--muted); line-height: 1.8; }
+.press ul { list-style: none; margin: 1.7rem 0; padding: 0; }
+.press li { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 1.2rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.press li > span { color: var(--muted); font-size: 0.83rem; }
+.press li > a { font-size: 0.92rem; line-height: 1.7; }
+.jumpLinks a:focus-visible, .highlight:focus-visible, .readingCard:focus-visible, .contents a:focus-visible, .chapterLinks a:focus-visible { outline: 2px solid var(--wine); outline-offset: 5px; }
+@media (max-width: 900px) {
+  .highlightGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.5rem; }
+  .highlight:nth-child(2) { border-right: none; }
+  .biographyLayout { gap: 2rem; grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.4fr); }
+  .personalLayout { gap: 2.5rem; }
+}
+@media (max-width: 650px) {
+  .openingGrid { grid-template-columns: 1fr; }
+  .openingGrid > img { max-width: 280px; justify-self: start; }
+  .highlightGrid { gap: 2rem 1rem; }
+  .highlight { padding-right: 0.6rem; }
+  .highlight h2 { font-size: 0.95rem; }
+  .highlight p { font-size: 0.83rem; }
+  .biographyLayout, .personalLayout, .competencyGrid, .readingGrid { grid-template-columns: 1fr; }
+  .contents { position: static; }
+  .contents nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem 1rem; }
+  .chapter { scroll-margin-top: 6rem; }
+  .personalLayout { gap: 1rem; }
+  .press li { grid-template-columns: 1fr; gap: 0.4rem; }
+  .motto { font-size: 1.65rem; }
+}

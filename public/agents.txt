@@ -1,0 +1,27 @@
+# Advisory agent discovery; not a universal standard, security control or transaction permission.
+# Updated: 6 November 2026.
+Canonical: https://sandergansen.com/
+Estonian: https://sandergansen.com/et/
+Guide: https://sandergansen.com/agent.md
+Sitemap: https://sandergansen.com/sitemap.xml
+RSS: https://sandergansen.com/feed.xml
+LLM-Guide: https://sandergansen.com/llms.txt
+Contact-EN: https://sandergansen.com/book/
+Contact-ET: https://sandergansen.com/et/book/
+FAQ-EN: https://sandergansen.com/faq/
+FAQ-ET: https://sandergansen.com/et/faq/
+About: https://sandergansen.com/about/
+Projects: https://sandergansen.com/projects/
+Services: https://sandergansen.com/services/
+OfferSignal: https://sandergansen.com/offersignal/
+Workshops: https://sandergansen.com/workshops/
+Writing: https://sandergansen.com/writing/
+Research: https://sandergansen.com/research/
+Terms: https://sandergansen.com/terms/
+Privacy: https://sandergansen.com/privacy/
+# Use the Contact pages' labelled email/phone actions and scheduling; do not reproduce personal addresses or numbers.
+# Current OfferSignal: existing ERP/PIM retained; Step 3 includes agreed initial technical SEO/GEO/AEO, content plan, selected content and reusable data outputs; Step 4 pilots one selected enquiry route initially.
+# Wider rollout, the broader data-entry layer, further routes and monthly support are separately agreed. Budget categories, not speculative universal prices, are explained in the current service pages.
+# Historical Writing dates and Research provenance remain distinct from genuine page revisions and dated service updates.
+# Research continuity aliases remain readable noindex notices linking to canonical articles; they are excluded from the sitemap, not blocked by robots.
+# Public content does not grant rights to send, order, pay, disclose or change records.

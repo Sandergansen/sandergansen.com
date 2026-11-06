@@ -1,0 +1,13 @@
+import fs from 'node:fs'
+import path from 'node:path'
+const root='out';const pages=[]
+function walk(dir){for(const name of fs.readdirSync(dir)){const file=path.join(dir,name);if(fs.statSync(file).isDirectory())walk(file);else if(name==='index.html')pages.push(file)}}walk(root)
+const routes=pages.map(file=>{const route='/'+path.relative(root,path.dirname(file)).replace(/\\/g,'/');return{path:route==='/. '?'/':route,title:undefined}}).filter(item=>!item.path.includes('404'))
+for(const file of pages){let text=fs.readFileSync(file,'utf8');if(file.startsWith('out/et/'))text=text.replace('<html lang="en"','<html lang="et"');fs.writeFileSync(file,text)}
+const xml=value=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
+const posts=fs.readdirSync('src/content/writing/en').filter(f=>f.endsWith('.md')).map(name=>{const text=fs.readFileSync('src/content/writing/en/'+name,'utf8');const field=key=>{const match=text.match(new RegExp('^'+key+': (.+)$','m'));if(!match)return '';try{return JSON.parse(match[1])}catch{return match[1].replace(/^['"]|['"]$/g,'')}};return{slug:name.slice(0,-3),title:field('title'),summary:field('summary'),date:field('date')}}).sort((a,b)=>b.date.localeCompare(a.date))
+const updates=JSON.parse(fs.readFileSync('src/content/service-updates.json','utf8'))
+const entries=[...posts.map(post=>({title:post.title,url:`https://sandergansen.com/writing/${post.slug}/`,id:`https://sandergansen.com/writing/${post.slug}/`,date:post.date+'T12:00:00Z',summary:post.summary,category:'Writing',permalink:true})),...updates.map(update=>({...update,permalink:false}))].sort((a,b)=>b.date.localeCompare(a.date))
+const rss=`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Sander Gansen — writing and updates</title><link>https://sandergansen.com/writing/</link><atom:link href="https://sandergansen.com/feed.xml" rel="self" type="application/rss+xml"/><description>Original essays, service updates and workshop announcements. Historical article publication dates preserved.</description><language>en</language>${entries.map(item=>`<item><title>${xml(item.title)}</title><link>${xml(item.url)}</link><guid isPermaLink="${item.permalink}">${xml(item.id)}</guid><pubDate>${new Date(item.date).toUTCString()}</pubDate><category>${xml(item.category)}</category><description>${xml(item.summary)}</description></item>`).join('')}</channel></rss>`
+fs.writeFileSync(path.join(root,'feed.xml'),rss);fs.writeFileSync('public/feed.xml',rss)
+console.log(`Postbuild: ${routes.length} static page routes, raw Estonian document language and RSS with ${posts.length} original articles and ${updates.length} distinct updates.`)

@@ -1,0 +1,346 @@
+{
+  "en": {
+    "slug": "raamatuhai",
+    "title": "BooksShark / Raamatuhai",
+    "summary": "We began building Raamatuhai on Perxify infrastructure in spring 2025 and launched in December. More than 500 users listed over 2,000 books and completed over 100 sales, with no marketing spend. We closed the marketplace in October 2026 when the funding needed to continue did not come through.",
+    "role": "As CEO, I led the business and product direction, positioning and fundraising. Alvar Laigna led the technology, Anti Reinthal worked as COO and Daniel Gansen as developer.",
+    "period": "Spring 2025–October 2026 · development, launch and marketplace closure",
+    "opening": [
+      "We began building Raamatuhai, also known as BooksShark, in spring 2025. The idea grew out of our work on Perxify and a conversation with a bookstore about letting customers sell books they already owned. Books had ISBNs and existing catalogue records, so we could help sellers prepare a listing without typing every detail themselves.",
+      "I led the business and product direction, positioning and fundraising. Alvar Laigna led architecture and engineering, Anti Reinthal worked as COO and Daniel Gansen as developer. Running our own marketplace meant we also had to make payments, delivery and customer support work together. We were responsible for the purchase after the buyer clicked the button.",
+      "We launched in December 2025 and reached more than 500 users, over 2,000 listed books and over 100 sales without spending on marketing. All marketplace processes were automated except withdrawals. We continued building through 2026, but closed the marketplace in October when we could no longer keep funding the work ourselves."
+    ],
+    "achievements": [
+      {
+        "value": "500+",
+        "label": "Users",
+        "qualification": "More than 500 people used the marketplace in total. We spent nothing on marketing."
+      },
+      {
+        "value": "2,000+",
+        "label": "Books listed",
+        "qualification": "Users listed over 2,000 books. Catalogue data and listing assistance reduced the information sellers had to enter themselves."
+      },
+      {
+        "value": "100+",
+        "label": "Completed sales",
+        "qualification": "We completed over 100 sales through the marketplace without marketing spend."
+      },
+      {
+        "value": "100%",
+        "label": "Automation, except withdrawals",
+        "qualification": "All marketplace processes were automated except withdrawals, which we handled manually."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Early 2024",
+        "title": "We began Perxify",
+        "description": "We started with loyalty programmes and rewards. The infrastructure we built became the basis for BooksShark; work on the book marketplace itself began in spring 2025."
+      },
+      {
+        "date": "September 2024",
+        "title": "We started fundraising",
+        "description": "Investors asked us to return once we had two clients. We pursued those clients while continuing to build Perxify."
+      },
+      {
+        "date": "Spring 2025",
+        "title": "We began building Raamatuhai",
+        "description": "Our last large prospective client cancelled because of limited funds. We then began building our own book marketplace on Perxify infrastructure."
+      },
+      {
+        "date": "December 2025",
+        "title": "We launched BooksShark / Raamatuhai",
+        "description": "The marketplace went live on our own infrastructure, with AI catalogue enrichment, deduplication and exception handling already in use. Stripe Connected Accounts handled payments and DPD handled delivery."
+      },
+      {
+        "date": "January 2026",
+        "title": "We had our first results and resumed fundraising",
+        "description": "Three weeks after launch, we had 215 users, 1,077 listings and 20 sales, all organic. Sellers were using OCR-assisted listing and suggested prices; buyer-side AI was still being developed and tested. We also resumed fundraising that month."
+      },
+      {
+        "date": "February–March 2026",
+        "title": "We reached 350+ users",
+        "description": "Our first-two-month snapshot showed 350+ users and 36 sales without marketing spend. We had also signed four publisher letters of intent and were planning to add publishers and expand into other markets."
+      },
+      {
+        "date": "2026",
+        "title": "We added publishers and explored further options",
+        "description": "Our first publishers joined the marketplace to sell new books alongside used ones. We also explored royalties on eligible resales and referrals from reading communities. Those additional revenue arrangements remained plans."
+      },
+      {
+        "date": "October 2026",
+        "title": "We closed the marketplace",
+        "description": "Eight months of renewed fundraising had brought no financing. We had been bootstrapping since 2024 and could not commit to customers without externally funded runway of at least six months. We closed the marketplace in its existing form and paused active development."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Making books easier to sell",
+        "paragraphs": [
+          "A bookstore asked us whether customers who could trade unused rewards could also trade the books on their shelves. We had been working on loyalty programmes, but this gave us a concrete use for the marketplace technology. ISBNs let us find catalogue information for an existing book and use it to prepare a listing.",
+          "We wanted sellers to spend less time entering information and deciding on a price. Buyers needed to compare offers for the same title, including the condition of each copy and delivery costs. Publishers could add new books alongside used ones and learn more about demand on the resale market.",
+          "We also wanted to put Perxify to use ourselves. I had spent plenty of time discussing what the infrastructure could do with prospective clients. Running Raamatuhai meant we had to connect that work to a completed purchase and deal with whatever happened along the way. We initially expected technology sales into other sectors to help finance it.",
+          "As we developed the marketplace, we explored publisher royalties on eligible resales and recurring referral income for reading communities. We also considered how to separate the software, marketplace operations and physical fulfilment. These ideas needed their own business models and further work; we did not launch them as a group of businesses."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "From listing to delivery",
+        "paragraphs": [
+          "We developed barcode and ISBN-based listing, then added photo recognition, OCR and price suggestions. The software prepared the listing, while the seller confirmed the information and described the particular copy. We grouped offers for the same title so buyers could compare sellers without working through duplicate product pages.",
+          "By the December 2025 launch, BooksShark ran on our own Perxify infrastructure. AI catalogue enrichment, deduplication and exception handling were already part of live commerce, alongside Stripe Connected Accounts and DPD. We had to connect the catalogue record to the offer, payment and shipment so that the information stayed consistent through the purchase.",
+          "We added wishlists, grouped books from the same seller into one shipment and generated shipping QR codes. Sellers could request withdrawals and see their statistics. We also built customer-service support, dispute and return modules, and a browser extension that showed our offers while people browsed other bookshops.",
+          "Buyer-side AI was still an MVP being tested internally during the early launch period. Wider European shipping and a cart spanning multiple sellers needed further development. We also explored digital ownership records through Perxify, but the seller still had to describe the condition of the physical book.",
+          "By October 2026, all marketplace processes were automated except withdrawals. The quality of the catalogue data still mattered. We could recognise a book in a photo and produce a poor listing if its ESTER record was wrong, so checking the match and correcting the information remained part of making the product dependable."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Results and the funding decision",
+        "paragraphs": [
+          "We reached more than 500 users, over 2,000 listed books and over 100 sales in total, with zero marketing spend. People were using the listing tools and buying books from each other. I was pleased to see that happen after spending so much time building the underlying technology.",
+          "We signed four publisher letters of intent in early 2026 and later brought our first publishers onto the marketplace. That added new books alongside the second-hand selection. The letters and the onboarding were separate steps; we still had work to do on demand and repeat purchasing.",
+          "The funding problem had started before Raamatuhai. In September 2024, investors asked us to come back with two clients. We worked on finding them, but the final large prospect cancelled in spring 2025 because of limited funds. We then built Raamatuhai ourselves and resumed fundraising in January 2026 after the launch.",
+          "After eight months, we had secured no financing. Of three potential leads, one cancelled, another lost the available funds through bad investments and the third postponed until 2027. We had been bootstrapping since 2024. To commit to customers, we needed external financing that would cover at least six months of work, and we could not keep relying on money that might arrive later. In October 2026, we closed the marketplace in its existing form and paused active development."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Lessons I took from the work",
+        "paragraphs": [
+          "I learned to give catalogue quality the same attention as the listing interface. Recognising a title does not establish the edition or the condition of a used copy. I would make responsibility for correcting the source data clear from the start and include those corrections in the product work.",
+          "I also let the scope grow faster than our resources. Customer conversations gave us useful ideas, but each addition took engineering time and money. Software, a marketplace and physical inventory have different costs and operating needs. I would work through those separately before asking a small team to take them all on.",
+          "I waited too long for the funding to resolve. Investor interest encouraged us to keep working, while the cash available to us stayed the same. I would now agree a point at which we reassess the work and reduce it to what we can actually finance. A delayed round needs to change the delivery plan when it starts affecting what the team can support."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Changes in my working habits",
+        "paragraphs": [
+          "I now use a complete order when reviewing a commerce product. I follow the product information into the listing, check how the price is confirmed and continue through payment and delivery. Raamatuhai made it much harder for me to overlook an unresolved step just because the screens before it worked well.",
+          "I also keep user numbers, listed products and completed sales separate when assessing progress. Our early figures were encouraging, and they grew, but they did not tell us how we would fund the next six months. I want the operating plan to show both the customer activity and the money available to keep serving those customers."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/demo-to-reality-first-marketplace",
+        "title": "From Demo to Reality: Building a Headless Multi-Vendor Marketplace",
+        "why": "The bookstore conversation, our choice of ISBN-based listing and the demo we built before launch."
+      },
+      {
+        "href": "/writing/big-pivot-loyalty-to-commerce-cloud",
+        "title": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud",
+        "why": "How our work grew from loyalty programmes into commerce infrastructure."
+      },
+      {
+        "href": "/writing/enterprise-interest-and-commerce-infrastructure",
+        "title": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up",
+        "why": "Our earlier work on listings, grouped offers, payments and delivery."
+      },
+      {
+        "href": "/writing/reality-of-building-startups",
+        "title": "The Reality of Building: Scope Creep and Strategic Pivots",
+        "why": "The development costs and integration choices that came with expanding beyond rewards."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2025",
+        "title": "My personal review of the year 2025",
+        "why": "Our partnership with Alvar and the December launch, alongside the rest of my year."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://perxify.com/blog/big-pivot-loyalty-to-commerce-cloud",
+        "label": "My original account of our shift from loyalty to commerce"
+      },
+      {
+        "href": "https://perxify.com/blog/demo-to-reality-first-marketplace",
+        "label": "My original account of our marketplace demonstration"
+      },
+      {
+        "href": "https://perxify.com/blog/enterprise-interest-and-commerce-infrastructure",
+        "label": "My original account of our commerce-infrastructure development"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2025-b425718235b4",
+        "label": "My December 2025 personal review"
+      }
+    ],
+    "evidenceNote": ""
+  },
+  "et": {
+    "slug": "raamatuhai",
+    "title": "Raamatuhai / BooksShark",
+    "summary": "Alustasime Raamatuhai ehitamist Perxify taristule 2025. aasta kevadel ja avasime turuplatsi detsembris. Üle 500 kasutaja pani müüki enam kui 2000 raamatut ning tegi üle 100 müügi, ilma et oleksime turundusele raha kulutanud. Sulgesime turuplatsi 2026. aasta oktoobris, kui jätkamiseks vajalik rahastus jäi saamata.",
+    "role": "Juhtisin tegevjuhina äri- ja tootesuunda, positsioneerimist ning raha kaasamist. Alvar Laigna juhtis tehnoloogiat, Anti Reinthal oli operatsioonijuht ja Daniel Gansen arendaja.",
+    "period": "2025. aasta kevad – oktoober 2026 · arendus, käivitus ja turuplatsi sulgemine",
+    "opening": [
+      "Alustasime Raamatuhai ehk BooksSharki ehitamist 2025. aasta kevadel. Idee kasvas välja Perxify arendamisest ja vestlusest raamatupoega, kes soovis anda klientidele võimaluse oma raamatuid müüa. Raamatutel olid ISBN-id ja olemasolevad kataloogikirjed, nii et saime aidata kuulutust ette valmistada, ilma et müüja peaks iga detaili ise sisestama.",
+      "Mina juhtisin äri- ja tootesuunda, positsioneerimist ning raha kaasamist. Alvar Laigna vastutas arhitektuuri ja arenduse eest, Anti Reinthal oli operatsioonijuht ja Daniel Gansen arendaja. Oma turuplatsi pidamine tähendas, et pidime maksed, tarne ja klienditoe koos tööle saama. Meie vastutus jätkus ka pärast seda, kui ostja oli nuppu vajutanud.",
+      "Avasime turuplatsi 2025. aasta detsembris ning jõudsime enam kui 500 kasutaja, üle 2000 müüki pandud raamatu ja üle 100 müügini, kulutamata turundusele raha. Kõik turuplatsi protsessid peale väljamaksete olid automatiseeritud. Jätkasime arendamist 2026. aastal, kuid sulgesime turuplatsi oktoobris, kui ei saanud tööd enam omast rahast jätkata."
+    ],
+    "achievements": [
+      {
+        "value": "500+",
+        "label": "Kasutajat",
+        "qualification": "Turuplatsi kasutas kokku üle 500 inimese. Turundusele me raha ei kulutanud."
+      },
+      {
+        "value": "2000+",
+        "label": "Müüki pandud raamatut",
+        "qualification": "Kasutajad panid müüki üle 2000 raamatu. Kataloogiinfo abil ei pidanud müüjad kõiki andmeid ise sisestama."
+      },
+      {
+        "value": "100+",
+        "label": "Müüki",
+        "qualification": "Turuplatsil tehti üle 100 müügi ilma turunduskuludeta."
+      },
+      {
+        "value": "100%",
+        "label": "Automatiseeritud, välja arvatud väljamaksed",
+        "qualification": "Kõik turuplatsi protsessid peale väljamaksete olid automatiseeritud. Väljamakseid tegime käsitsi."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024. aasta algus",
+        "title": "Alustasime Perxifyga",
+        "description": "Alustasime lojaalsusprogrammidest ja preemiatest. Ehitatud taristu sai hiljem BooksSharki aluseks; raamatuturuplatsi enda arendamist alustasime 2025. aasta kevadel."
+      },
+      {
+        "date": "September 2024",
+        "title": "Alustasime raha kaasamist",
+        "description": "Investorid palusid meil tagasi tulla, kui meil on kaks klienti. Otsisime neid kliente ja jätkasime samal ajal Perxify arendamist."
+      },
+      {
+        "date": "2025. aasta kevad",
+        "title": "Alustasime Raamatuhai ehitamist",
+        "description": "Meie viimane suur potentsiaalne klient loobus rahapuuduse tõttu. Seejärel hakkasime Perxify taristule oma raamatuturuplatsi ehitama."
+      },
+      {
+        "date": "Detsember 2025",
+        "title": "Avasime Raamatuhai / BooksSharki",
+        "description": "Turuplats käivitus meie enda taristul. AI abil kataloogiandmete täiendamine, korduvate kirjete koondamine ja erandite lahendamine olid juba päris tehingutes kasutusel. Maksete jaoks kasutasime Stripe Connected Accountsi ja tarneks DPD-d."
+      },
+      {
+        "date": "Jaanuar 2026",
+        "title": "Saime esimesed tulemused ja alustasime uuesti raha kaasamist",
+        "description": "Kolm nädalat pärast käivitust oli meil 215 kasutajat, 1077 kuulutust ja 20 müüki, kõik orgaaniliselt. Müüjad kasutasid tekstituvastuse abi ja hinnasoovitusi; ostjapoolset AI-d alles arendasime ja katsetasime. Samal kuul alustasime uuesti raha kaasamist."
+      },
+      {
+        "date": "Veebruar–märts 2026",
+        "title": "Jõudsime enam kui 350 kasutajani",
+        "description": "Esimese kahe kuuga jõudsime üle 350 kasutaja ja 36 müügini ilma turunduskuludeta. Olime allkirjastanud ka neli kirjastuste kavatsuskirja ning plaanisime kirjastuste lisamist ja teistele turgudele laienemist."
+      },
+      {
+        "date": "2026",
+        "title": "Lisasime kirjastusi ja kaalusime edasisi võimalusi",
+        "description": "Esimesed kirjastused liitusid turuplatsiga, et müüa kasutatud raamatute kõrval uusi. Uurisime ka kirjastustele tasu maksmist teatud edasimüükidelt ja lugemiskogukondade soovitustasusid. Need lisatulu võimalused jäid plaanideks."
+      },
+      {
+        "date": "Oktoober 2026",
+        "title": "Sulgesime turuplatsi",
+        "description": "Kaheksa kuud kestnud uus rahastuse otsimine ei toonud raha. Olime tegutsenud omast rahast alates 2024. aastast ega saanud klientide ees kohustusi võtta ilma vähemalt kuueks kuuks tagatud välise rahastuseta. Sulgesime turuplatsi senisel kujul ja peatasime aktiivse arenduse."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Raamatute müümise lihtsustamine",
+        "paragraphs": [
+          "Üks raamatupood küsis, kas kliendid, kes saavad kasutamata preemiaid vahetada, võiksid ka oma riiulites seisvaid raamatuid müüa. Olime töötanud lojaalsusprogrammide kallal, kuid see andis turuplatsi tehnoloogiale konkreetse kasutuse. ISBN-i kaudu saime leida olemasoleva raamatu kataloogiinfo ja kasutada seda kuulutuse koostamiseks.",
+          "Tahtsime vähendada aega, mis müüjal kulub andmete sisestamisele ja hinna valimisele. Ostjal oli vaja võrrelda sama pealkirja pakkumisi, sealhulgas iga eksemplari seisukorda ja tarnekulu. Kirjastused said kasutatud raamatute kõrval pakkuda uusi ja õppida paremini tundma järelturu nõudlust.",
+          "Tahtsime ka Perxify ise kasutusele võtta. Olin võimalike klientidega palju arutanud, mida taristu teha võiks. Raamatuhai pidamine tähendas, et pidime selle töö siduma lõpule viidud ostuga ja lahendama vahepeal tekkivad probleemid. Alguses lootsime, et tehnoloogia müük teistesse sektoritesse aitab turuplatsi rahastada.",
+          "Turuplatsi arendades kaalusime kirjastustele tasu maksmist teatud edasimüükidelt ja lugemiskogukondade korduvaid soovitustasusid. Samuti mõtlesime läbi tarkvara, turuplatsi pidamise ja füüsilise kauba käitlemise eraldamise. Need ideed vajasid oma ärimudeleid ja lisatööd; ettevõtete gruppi me ei käivitanud."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Kuulutusest tarneni",
+        "paragraphs": [
+          "Arendasime vöötkoodi ja ISBN-i abil raamatute lisamist, seejärel lisasime fotolt tuvastamise, tekstituvastuse ja hinnasoovitused. Tarkvara valmistas kuulutuse ette, müüja kinnitas andmed ja kirjeldas konkreetset eksemplari. Koondasime sama pealkirja pakkumised, et ostja saaks müüjaid võrrelda ilma korduvaid tootelehti läbi vaatamata.",
+          "2025. aasta detsembri käivituseks töötas BooksShark meie enda Perxify taristul. AI abil kataloogiandmete täiendamine, korduvate kirjete koondamine ja erandite lahendamine olid juba päris tehingutes kasutusel koos Stripe Connected Accountsi ja DPD-ga. Pidime siduma kataloogikirje pakkumise, makse ja saadetisega, et info püsiks kogu ostu jooksul kooskõlas.",
+          "Lisasime soovinimekirjad, koondasime sama müüja raamatud ühte saadetisse ja genereerisime saatmise QR-koode. Müüjad said taotleda väljamakseid ning vaadata oma statistikat. Ehitasime ka klienditoe, vaidluste ja tagastuste moodulid ning brauserilaiendi, mis näitas meie pakkumisi teistes raamatupoodides sirvimise ajal.",
+          "Ostjapoolne AI oli käivituse algusperioodil veel MVP, mida katsetasime tiimisiseselt. Üle-euroopaline saatmine ja mitme müüja tooteid ühendav ostukorv vajasid edasist arendust. Katsetasime Perxify kaudu ka digitaalseid omandikirjeid, kuid füüsilise raamatu seisukorda pidi endiselt kirjeldama müüja.",
+          "2026. aasta oktoobriks olid kõik turuplatsi protsessid peale väljamaksete automatiseeritud. Kataloogiandmete kvaliteet oli endiselt oluline. Võisime raamatu fotolt ära tunda ja saada kehva kuulutuse, kui selle ESTERi kirje oli vale. Õige kirje leidmise kontroll ja andmete parandamine olid seega vajalikud, et toode toimiks usaldusväärselt."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Tulemused ja rahastusotsus",
+        "paragraphs": [
+          "Jõudsime kokku enam kui 500 kasutaja, üle 2000 müüki pandud raamatu ja üle 100 müügini. Turunduskulu oli null. Inimesed kasutasid raamatute lisamise tööriistu ja ostsid üksteiselt raamatuid. Pärast pikka taristu arendamist oli mul hea meel seda päriselt toimimas näha.",
+          "Allkirjastasime 2026. aasta alguses neli kirjastuste kavatsuskirja ja tõime hiljem esimesed kirjastused turuplatsile. Nii lisandusid kasutatud raamatute kõrvale uued. Kavatsuskirjad ja kirjastuste liitumine olid eri etapid; nõudluse ja korduvostudega oli veel tööd teha.",
+          "Rahastuse probleem algas enne Raamatuhai ehitamist. 2024. aasta septembris palusid investorid meil kahe kliendiga tagasi tulla. Otsisime neid kliente, kuid viimane suur huviline loobus 2025. aasta kevadel rahapuuduse tõttu. Seejärel ehitasime Raamatuhai ise ja alustasime pärast käivitust, 2026. aasta jaanuaris, uuesti raha kaasamist.",
+          "Kaheksa kuu järel ei olnud me rahastust saanud. Kolmest võimalikust rahastajast üks loobus, teine kaotas kasutada olnud raha halbade investeeringutega ja kolmas lükkas rahastamise 2027. aastasse. Olime tegutsenud omast rahast alates 2024. aastast. Klientide ees kohustuste võtmiseks vajasime välist rahastust, mis kataks vähemalt kuue kuu töö, ega saanud jääda lootma hiljem laekuvale rahale. Sulgesime 2026. aasta oktoobris turuplatsi senisel kujul ja peatasime aktiivse arenduse."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Minu õppetunnid",
+        "paragraphs": [
+          "Õppisin pöörama kataloogiandmete kvaliteedile sama palju tähelepanu kui kuulutuse lisamise vaatele. Pealkirja tuvastamine ei määra veel väljaannet ega kasutatud raamatu seisukorda. Paneksin kohe alguses paika, kes vastutab lähteandmete parandamise eest, ja arvestaksin selle tööga toote arendamisel.",
+          "Lasin ka töömahul meie võimalustest kiiremini kasvada. Kliendivestlused andsid kasulikke ideid, kuid iga lisandus nõudis arendusaega ja raha. Tarkvaral, turuplatsil ja füüsilistel kaubavarudel on erinevad kulud ning igapäevased vajadused. Mõtleksin need eraldi läbi, enne kui väike tiim kõik korraga ette võtab.",
+          "Ootasin rahastuse selginemist liiga kaua. Investorite huvi julgustas meid edasi töötama, samal ajal kui kasutada olev raha ei muutunud. Lepiksin nüüd varem kokku, millal vaatame tööplaani üle ja vähendame seda mahuni, mida saame päriselt rahastada. Kui veniv rahastus hakkab mõjutama tiimi võimet teenust pakkuda, peab muutuma ka tööplaan."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Muudatused minu tööviisis",
+        "paragraphs": [
+          "Kaubandustoote ülevaatamisel võtan nüüd aluseks terve tellimuse. Vaatan, kuidas tooteinfo jõuab kuulutusse ja kuidas kinnitatakse hind, ning liigun sealt makse ja tarneni. Raamatuhai järel on mul palju raskem jätta lahendamata etappi tähelepanuta ainult seetõttu, et sellele eelnevad vaated töötavad hästi.",
+          "Hoian ka kasutajate arvu, müüki pandud toodete arvu ja lõpetatud müükide arvu tulemusi hinnates eraldi. Meie esimesed numbrid olid julgustavad ja kasvasid, kuid need ei näidanud, kuidas järgmise kuue kuu tööd rahastada. Tööplaanis tahan näha nii klientide tegevust kui ka raha, millega nende teenindamist jätkata."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/demo-to-reality-first-marketplace",
+        "title": "From Demo to Reality: Building a Headless Multi-Vendor Marketplace",
+        "why": "Vestlus raamatupoega, ISBN-põhise lisamise valik ja enne käivitust ehitatud demo."
+      },
+      {
+        "href": "/writing/big-pivot-loyalty-to-commerce-cloud",
+        "title": "The Big Pivot: From Loyalty Platform to Headless Commerce Cloud",
+        "why": "Meie töö kasvamine lojaalsusprogrammidest kaubandustaristuks."
+      },
+      {
+        "href": "/writing/enterprise-interest-and-commerce-infrastructure",
+        "title": "API-First Commerce: Building Enterprise Infrastructure from the Ground Up",
+        "why": "Meie varasem töö kuulutuste, pakkumiste koondamise, maksete ja tarnega."
+      },
+      {
+        "href": "/writing/reality-of-building-startups",
+        "title": "The Reality of Building: Scope Creep and Strategic Pivots",
+        "why": "Preemiatest kaugemale liikumisega kaasnenud arenduskulud ja integratsioonivalikud."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2025",
+        "title": "My personal review of the year 2025",
+        "why": "Meie koostöö Alvariga ja detsembri käivitus koos ülejäänud aastaga."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://perxify.com/blog/big-pivot-loyalty-to-commerce-cloud",
+        "label": "Minu algne ülevaade meie liikumisest lojaalsusest kaubanduseni"
+      },
+      {
+        "href": "https://perxify.com/blog/demo-to-reality-first-marketplace",
+        "label": "Minu algne ülevaade meie turuplatsi demost"
+      },
+      {
+        "href": "https://perxify.com/blog/enterprise-interest-and-commerce-infrastructure",
+        "label": "Minu algne ülevaade meie kaubandustaristu arendusest"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2025-b425718235b4",
+        "label": "Minu 2025. aasta detsembri kokkuvõte"
+      }
+    ],
+    "evidenceNote": ""
+  }
+}

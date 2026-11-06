@@ -1,0 +1,384 @@
+{
+  "en": {
+    "slug": "wof-labs",
+    "title": "WOF Labs: DeShip, Supplain and World of Freight",
+    "summary": "We started with DeShip, developed the idea into Supplain and launched World of Freight to fund the work. We built games and an international community, but Supplain remained unfinished. NFT Tallinn also began within WOF Labs before continuing separately as BananaConf.",
+    "role": "I co-founded WOF Labs and led it as CEO. My work covered business direction, positioning, community building and industry relationships, alongside co-founders responsible for technology, product and business development.",
+    "period": "2021–2023 · DeShip, Supplain, World of Freight and the beginnings of NFT Tallinn",
+    "opening": [
+      "In 2021, we started DeShip to make cross-border ecommerce logistics easier. As we explored the problem, we moved towards a broader idea: Supplain, a protocol through which companies could share supply-chain information while keeping their existing systems.",
+      "We launched World of Freight NFTs to pay for the early development and bring people into the project. The community grew, and we built games and ways for owners to customise their vehicles. World of Freight became a WOF Labs project in its own right.",
+      "NFT Tallinn grew out of the same community. We organised the first event in 2022, and the event later continued separately as BananaConf. It gave us a way to bring people together in person, but also added another substantial commitment for our small team.",
+      "We got a lot done, yet Supplain remained unfinished. As CEO, I let the games and event take up time and people we needed for the protocol. By the time we returned our attention to Supplain, we were running short of money and could not close the investment round."
+    ],
+    "achievements": [
+      {
+        "value": "600+",
+        "label": "World of Freight NFT owners",
+        "qualification": "By November 2021, more than 600 people owned our NFTs, including people from logistics and technology. This was the community around World of Freight; we had yet to secure paying Supplain customers."
+      },
+      {
+        "value": "Almost $1M",
+        "label": "Raised through NFT sales",
+        "qualification": "World of Freight NFT sales funded our early work in 2021–2022. We later needed further investment to continue Supplain, and that round did not close."
+      },
+      {
+        "value": "100+",
+        "label": "Calls with industry insiders",
+        "qualification": "We contacted over 500 people in the industry and spoke with more than 100 of them as part of our research and business development."
+      },
+      {
+        "value": "Working games",
+        "label": "Strategic racing game and skill-based mini-game",
+        "qualification": "By July 2023, we had delivered both freight-racing games. They gave World of Freight owners something to play even though Supplain was unfinished."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "April 2021",
+        "title": "DeShip begins",
+        "description": "I had our first founding call with Artur Kärblane and Keirin Rebane. Over 15 further meetings, we worked through the ecommerce-logistics idea that would become Supplain."
+      },
+      {
+        "date": "Summer 2021",
+        "title": "Supplain takes shape",
+        "description": "We broadened our plans into a shared supply-chain protocol and decided to launch World of Freight NFTs to fund the early work and build a community around it."
+      },
+      {
+        "date": "September 2021",
+        "title": "World of Freight launches",
+        "description": "We opened our Discord community and began NFT sales that month. The aim was to bring together people and funding for Supplain's development."
+      },
+      {
+        "date": "December 2021",
+        "title": "The first racing game",
+        "description": "By the end of the year, we had launched two NFT collections and a racing game with upgradable vehicles. Supplain's white paper was still in preparation."
+      },
+      {
+        "date": "February 2022",
+        "title": "Supplain's white paper",
+        "description": "We published the protocol architecture and continued developing the initial infrastructure. We still had to adapt it to supply-chain use cases and demonstrate how companies would use it together."
+      },
+      {
+        "date": "April 2022",
+        "title": "The first NFT Tallinn",
+        "description": "We organised a one-day event with three stages, 50 speakers, 450 attendees and 18 sponsors. NFT Tallinn began within WOF Labs and later continued separately as BananaConf."
+      },
+      {
+        "date": "August–September 2022",
+        "title": "A smaller protocol test",
+        "description": "We planned a simplified product lifecycle involving a manufacturer, distributor, carrier, technology provider and customer. We set targets for a demo, proof of concept and network, but did not complete the planned supply-chain network."
+      },
+      {
+        "date": "November 2022",
+        "title": "Funding runs short",
+        "description": "We could not raise the money needed to continue Supplain, and our team shrank from 15 people to four. We tried a simpler supply-chain product and infrastructure for other web3 games, but could not fund either direction."
+      },
+      {
+        "date": "2023",
+        "title": "The projects take separate paths",
+        "description": "Our collaboration and attempted merger with another game studio failed. I wrote Supplain's post-mortem in July. After NFT Tallinn 2023, we chose the BananaConf direction that summer, before Web3xFashion. We paused World of Freight, then got it running again with a friend's help later that year. Supplain remained on hold."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Sharing information across a supply chain",
+        "paragraphs": [
+          "We knew the problem from working in logistics. Each company had its own systems, while orders, delivery updates and documents had to pass between many partners. Adding a carrier or technology provider often meant building another integration. We wanted companies to exchange that information more easily while keeping the tools they already used.",
+          "DeShip started with cross-border online stores. We planned to automate order fulfilment, shipment tracking and digital documents. Customs, payments, trade finance and insurance were among the wider ideas. As we worked through these needs, we developed DeShip into Supplain and concentrated on the infrastructure that different products could use. Most of these capabilities remained plans.",
+          "The Supplain protocol was meant to let companies keep control of their data and decide who could read it. A single integration would ideally make it easier to connect with further partners. We also wanted a way to check whether a shared document had changed, with the private document staying in its owner's storage.",
+          "World of Freight gave us a way to fund this work through NFTs and invite a wider community to participate. I was excited by the people who joined us. Still, owning a freight-vehicle NFT gave someone very different reasons to participate from a company considering supply-chain infrastructure. I needed to keep both groups' expectations in mind."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Building the games and designing the protocol",
+        "paragraphs": [
+          "As CEO, I worked on the business direction, positioning, community and industry relationships. Artur led technology, Keirin worked on product, Aleksander on business development and Andre Veskimeister on industry relations. Our engineers and designers built the technical and creative parts, with contributions from the community.",
+          "By November 2021, we had launched the WOF utility token, Freight Punks and the Garage. Owners could rename their vehicles and change backgrounds, paint jobs and slogans. The racing game followed before the end of the year, and we later built a skill-based racing mini-game. These gave World of Freight its own products and a reason for people to stay involved beyond Supplain.",
+          "For Supplain, we researched existing systems, published a white paper and began protocol development. Our proof-of-concept plan followed one product from an order received by a distributor through manufacture and delivery. The test covered five types of participant and four problems: connectivity, document sharing, access permissions and integrity checks. We left broader ordering and invoicing processes outside the first test.",
+          "We designed digital twins, records of products that would hold references and hashes for related documents. The hashes would allow checks for changes to a document. Private files would stay off-chain, with an application or gateway checking access rights before releasing them. We had initial infrastructure based on Substrate with decentralised identifiers, but it still needed adapting and testing for supply chains.",
+          "Alongside development, we hosted community conversations and created content. NFT Tallinn brought that work into an in-person event in April 2022. The event attracted its own team and community, and later became the separate BananaConf venture."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Our results and unfinished work",
+        "paragraphs": [
+          "By November 2021, we had more than 600 NFT owners, including truck drivers, logistics professionals, executives, developers and investors. Some joined our core team. Through NFT sales, we brought in almost $1 million for the early work. That gave us a substantial start, although we still needed further funding to build Supplain.",
+          "We contacted over 500 industry insiders and held more than 100 calls during development. In 2022, I also conducted 29 industry interviews. Those figures cover different activities in our research and business development and should not be added together. We learned a lot and heard encouraging feedback, but had yet to turn it into a paying Supplain implementation.",
+          "The strategic freight-racing game and skill-based mini-game were working products. Owners could also customise their vehicles in the Garage. I am proud of what we built with the community, and we gained practical experience of game assets on a blockchain and the ongoing work needed to support the people using them.",
+          "The first NFT Tallinn brought together 450 attendees, 50 speakers and 18 sponsors across three stages in one day. It was the beginning of an event that could develop independently. For Supplain, we reached research, a white paper, architecture and initial development. We never launched the supply-chain network we had set out to build."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Decisions I would make differently",
+        "paragraphs": [
+          "The funding environment changed in 2022, but I made our position harder by letting us take on too much ourselves. We launched World of Freight to support Supplain, then started building games and organising an event with the same small team. The protocol kept losing people and time to the things we had created around it.",
+          "I should have delegated more deliberately, outsourced some work or taken on fewer commitments. Asking people to help was only part of it. Each project needed someone able to run it, a budget and enough people to do the work without depending on me for every decision. The event's later separation gave it that chance.",
+          "When we refocused on Supplain, our business-development conversations improved and the technical work progressed. By then, the remaining cash could not cover the time we needed. We did not close the investment round in 2022, and by November our team had fallen from 15 to four. I waited too long to reduce the scope.",
+          "The late changes in direction used up more of our remaining capacity. We tried a simpler supply-chain offering and infrastructure for other web3 games, hoping to attract investment. Both still required funding we did not have, and the changes took people away from our existing game and event. I now look much harder at whether a proposed pivot changes the conditions that held the previous plan back.",
+          "The attempted merger with another game studio was a similar mistake. Our marketing and their development skills complemented each other, but both sides were short of money. A few months of working together could not give us enough time to fund and deliver the plan. I should have checked the combined team's finances as carefully as its skills."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Lessons I still use",
+        "paragraphs": [
+          "I am more careful now about keeping the first test small. With Supplain, the product-lifecycle plan finally gave us a concrete workflow to examine: which documents move, who needs access, and which systems stay in place? I would work through those questions earlier and agree on the result that would justify further development.",
+          "I also check whether the people and money for that test are actually available. At WOF Labs, I kept making plans that depended on the next investment round. I would now set a budget from the funding we have and decide in advance when to reduce the scope or stop.",
+          "I still value communities and events. People from World of Freight became contributors and friends, and NFT Tallinn found a future of its own. I would give those activities their own owners and budgets much earlier, so that their success did not leave the product team with commitments it could not support.",
+          "Before joining forces with another team, I want to understand how long we can work together and what we can finish in that time. Our game-studio collaboration showed me how easy it is to see complementary skills and overlook the lack of money on both sides. I would put the delivery plan and financing on the table before committing."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/the-story-behind-world-of-freight",
+        "title": "The Story Behind World of Freight",
+        "why": "Our original plan to fund Supplain through World of Freight NFTs and build it with a community."
+      },
+      {
+        "href": "/writing/fixing-supply-chains-w-supplain",
+        "title": "Fixing supply chains w/ Supplain",
+        "why": "The supply-chain problems we wanted to solve and the roadmap we proposed in September 2021."
+      },
+      {
+        "href": "/writing/separating-blockchain-hype-from-reality",
+        "title": "Separating blockchain hype from reality",
+        "why": "The practical uses we saw for blockchain in data sharing and document integrity."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2022",
+        "title": "My personal review of the year 2022",
+        "why": "Industry interviews, my difficulties with delegation and the investment round we could not close."
+      },
+      {
+        "href": "/writing/post-mortem-for-supplain",
+        "title": "Post Mortem for Supplain",
+        "why": "How I let our attention spread too thin, and why Supplain remained unfinished."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2023",
+        "title": "My personal review of the year 2023",
+        "why": "Our game-studio merger attempt, World of Freight's pause and return, and the separate Banana venture."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://medium.com/world-of-freight/the-story-behind-world-of-freight-cbe967cfa382",
+        "label": "World of Freight's founding story"
+      },
+      {
+        "href": "https://medium.com/supplain/fixing-supply-chains-w-supplain-7a86d1d9996c",
+        "label": "Our original Supplain plans"
+      },
+      {
+        "href": "https://medium.com/supplain/separating-blockchain-hype-from-reality-f330cbafb6f4",
+        "label": "My interview on practical blockchain uses"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2023-8011027b01f2",
+        "label": "My 2023 review"
+      },
+      {
+        "href": "/projects/bananaconf",
+        "label": "NFT Tallinn's next chapter as BananaConf"
+      }
+    ],
+    "evidenceNote": ""
+  },
+  "et": {
+    "slug": "wof-labs",
+    "title": "WOF Labs: DeShip, Supplain ja World of Freight",
+    "summary": "Alustasime DeShipiga, arendasime mõttest Supplaini ja käivitasime töö rahastamiseks World of Freighti. Tegime valmis mängud ja tõime kokku rahvusvahelise kogukonna, kuid Supplain jäi lõpetamata. Ka NFT Tallinn sai alguse WOF Labsis ning jätkas hiljem eraldi BananaConfina.",
+    "role": "Olin WOF Labsi kaasasutaja ja tegevjuht. Tegelesin ärisuuna, positsioneerimise, kogukonna kasvatamise ja valdkonnasuhetega. Teised kaasasutajad vastutasid tehnoloogia, toote ja äriarenduse eest.",
+    "period": "2021–2023 · DeShip, Supplain, World of Freight ja NFT Tallinna algus",
+    "opening": [
+      "Alustasime 2021. aastal DeShipiga, et lihtsustada piiriülese e-kaubanduse logistikat. Probleemi uurides jõudsime laiema mõtteni: Supplaini protokollini, mille kaudu ettevõtted saaksid jagada tarneahelate infot ja jätkata oma seniste süsteemide kasutamist.",
+      "Käivitasime World of Freighti NFTd, et rahastada esimest arendustööd ja kaasata inimesi projekti. Kogukond kasvas ning tegime mängud ja võimalused, millega omanikud said oma sõidukeid kohandada. World of Freightist sai omaette WOF Labsi projekt.",
+      "Samast kogukonnast kasvas välja NFT Tallinn. Korraldasime esimese ürituse 2022. aastal ning hiljem jätkas see eraldi BananaConfina. Üritus tõi inimesed päriselus kokku, aga tähendas meie väikesele tiimile ka suurt lisakohustust.",
+      "Saime palju tehtud, kuid Supplain jäi lõpetamata. Tegevjuhina lasin mängudel ja üritusel võtta aega ning inimesi, keda vajasime protokolli jaoks. Kui uuesti Supplainile keskendusime, hakkas raha juba otsa saama ja investeerimisvooru ei õnnestunud lõpule viia."
+    ],
+    "achievements": [
+      {
+        "value": "600+",
+        "label": "World of Freighti NFT omanikku",
+        "qualification": "2021. aasta novembriks oli meie NFTdel üle 600 omaniku, nende seas logistika- ja tehnoloogiavaldkonna inimesi. See oli World of Freighti kogukond; maksvaid Supplaini kliente meil veel polnud."
+      },
+      {
+        "value": "Peaaegu $1 mln",
+        "label": "NFT müügiga kogutud rahastus",
+        "qualification": "World of Freighti NFT müük rahastas meie esimest tööd aastatel 2021–2022. Supplaini jätkamiseks vajasime hiljem lisainvesteeringut, mida meil ei õnnestunud saada."
+      },
+      {
+        "value": "100+",
+        "label": "Kõnet valdkonnainimestega",
+        "qualification": "Võtsime ühendust enam kui 500 valdkonnainimesega ja rääkisime neist üle sajaga. Need vestlused olid osa meie uurimis- ja äriarendustööst."
+      },
+      {
+        "value": "Töötavad mängud",
+        "label": "Strateegiline võidusõidumäng ja osavusel põhinev minimäng",
+        "qualification": "2023. aasta juuliks olid mõlemad kaubaveoteemalised võidusõidumängud valmis. World of Freighti omanikud said neid mängida, kuigi Supplain oli lõpetamata."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Aprill 2021",
+        "title": "DeShipi algus",
+        "description": "Tegin Artur Kärblase ja Keirin Rebasega meie esimese asutajate kõne. Järgmise 15 kohtumise jooksul töötasime läbi e-kaubanduse logistika idee, millest kujunes Supplain."
+      },
+      {
+        "date": "Suvi 2021",
+        "title": "Supplain võtab kuju",
+        "description": "Laiendasime plaani ühiseks tarneahelaprotokolliks. Otsustasime käivitada World of Freighti NFTd, et rahastada esimest tööd ja luua selle ümber kogukond."
+      },
+      {
+        "date": "September 2021",
+        "title": "World of Freighti käivitamine",
+        "description": "Avasime Discordi kogukonna ja alustasime samal kuul NFT müüki. Eesmärk oli tuua kokku inimesi ja rahastust Supplaini arendamiseks."
+      },
+      {
+        "date": "Detsember 2021",
+        "title": "Esimene võidusõidumäng",
+        "description": "Aasta lõpuks olime käivitanud kaks NFT-kollektsiooni ja võidusõidumängu, mille sõidukeid sai täiendada. Supplaini white paper oli veel ettevalmistamisel."
+      },
+      {
+        "date": "Veebruar 2022",
+        "title": "Supplaini white paper",
+        "description": "Avaldasime protokolli arhitektuuri ja jätkasime esialgse taristu arendamist. Pidime seda veel tarneahelate jaoks kohandama ning näitama, kuidas ettevõtted seda ühiselt kasutaksid."
+      },
+      {
+        "date": "Aprill 2022",
+        "title": "Esimene NFT Tallinn",
+        "description": "Korraldasime ühepäevase ürituse kolme lava, 50 esineja, 450 osaleja ja 18 sponsoriga. NFT Tallinn sai alguse WOF Labsis ning jätkas hiljem eraldi BananaConfina."
+      },
+      {
+        "date": "August–september 2022",
+        "title": "Väiksem protokollikatse",
+        "description": "Kavandasime ühe toote lihtsustatud elutsükli tootja, edasimüüja, vedaja, tehnoloogiapakkuja ja kliendi osalusel. Seadsime demo, kontseptsioonikatse ja võrgu käivitamise eesmärgid, kuid kavandatud tarneahelavõrk jäi lõpetamata."
+      },
+      {
+        "date": "November 2022",
+        "title": "Raha hakkab otsa saama",
+        "description": "Me ei leidnud Supplaini jätkamiseks vajalikku rahastust ning tiim kahanes 15 inimeselt neljale. Proovisime lihtsamat tarneahelatoodet ja teistele web3-mängudele taristu ehitamist, kuid ei suutnud kumbagi suunda rahastada."
+      },
+      {
+        "date": "2023",
+        "title": "Projektid jätkavad eraldi",
+        "description": "Koostöö ja ühinemiskatse teise mängustuudioga ebaõnnestusid. Juulis kirjutasin Supplaini post-mortemi. Pärast NFT Tallinn 2023 üritust valisime samal suvel BananaConfi suuna, enne Web3xFashionit. Panime World of Freighti pausile, kuid saime selle hiljem samal aastal sõbra abiga uuesti käima. Supplain jäi ootele."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Info jagamine tarneahelas",
+        "paragraphs": [
+          "Tundsime probleemi varasemast logistikatööst. Igal ettevõttel olid oma süsteemid, kuid tellimused, tarneinfo ja dokumendid pidid liikuma paljude partnerite vahel. Uue vedaja või tehnoloogiapakkuja lisamine tähendas sageli uut liidestust. Tahtsime lihtsustada infovahetust nii, et ettevõtted saaksid jätkata seniste tööriistade kasutamist.",
+          "DeShipiga keskendusime alguses piiriülestele e-poodidele. Plaanisime automatiseerida tellimuste täitmist, saadetiste jälgimist ja digidokumente. Laiemate ideede hulgas olid tollitoimingud, maksed, kaubanduse rahastamine ja kindlustus. Neid vajadusi läbi töötades arendasime DeShipist Supplaini ning keskendusime taristule, mida saaksid kasutada eri tooted. Suurem osa neist võimalustest jäi plaaniks.",
+          "Supplaini protokoll pidi võimaldama ettevõtetel säilitada kontrolli oma andmete üle ja otsustada, kes neid lugeda saab. Üks liidestus oleks ideaalis lihtsustanud järgmiste partneritega ühendamist. Tahtsime ka võimalust kontrollida, kas jagatud dokumenti on muudetud, nii et privaatne dokument jääks selle omaniku juurde.",
+          "World of Freight võimaldas meil rahastada tööd NFTdega ja kutsuda laiemat kogukonda kaasa lööma. Mul oli hea meel inimeste üle, kes meiega liitusid. Samas olid kaubaveosõiduki NFT omanikul osalemiseks hoopis teised põhjused kui tarneahelataristut kaaluvatel ettevõtetel. Pidin mõlema rühma ootustega arvestama."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Mängude ehitamine ja protokolli kavandamine",
+        "paragraphs": [
+          "Tegevjuhina tegelesin ärisuuna, positsioneerimise, kogukonna ja valdkonnasuhetega. Artur juhtis tehnoloogiat, Keirin tegeles tootega, Aleksander äriarendusega ning Andre Veskimeister valdkonnasuhetega. Arendajad ja disainerid tegid tehnilist ning loomingulist tööd, millesse panustasid ka kogukonnaliikmed.",
+          "2021. aasta novembriks olime käivitanud WOF-tokeni, Freight Punksi ja Garage'i. Omanikud said oma sõidukeid ümber nimetada ning muuta taustu, värvilahendusi ja loosungeid. Enne aasta lõppu järgnes võidusõidumäng ning hiljem tegime osavusel põhineva võidusõidu-minimängu. Nii sai World of Freight endale oma tooted ja inimestel oli põhjust kaasa lüüa ka Supplainist sõltumata.",
+          "Supplaini jaoks uurisime olemasolevaid süsteeme, avaldasime white paper'i ja alustasime protokolli arendamist. Kontseptsioonikatse plaan jälgis ühe toote teekonda edasimüüjale saabunud tellimusest tootmise ja tarneni. Katse hõlmas viit tüüpi osalist ja nelja probleemi: ühenduvust, dokumentide jagamist, ligipääsuõigusi ning andmete tervikluse kontrolli. Laiemad tellimis- ja arveldusprotsessid jätsime esimesest katsest välja.",
+          "Kavandasime digitaalsed kaksikud ehk tootekirjed, milles oleksid seotud dokumentide viited ja räsid. Räside abil saaks kontrollida, kas dokumenti on muudetud. Privaatsed failid jääksid plokiahelast välja ning rakendus või lüüs kontrolliks enne nende väljastamist ligipääsuõigusi. Meil oli Substrate'il põhinev esialgne taristu koos detsentraliseeritud identifikaatoritega, kuid see vajas veel tarneahelate jaoks kohandamist ja katsetamist.",
+          "Arenduse kõrval korraldasime kogukonnavestlusi ja lõime sisu. NFT Tallinn tõi selle töö 2022. aasta aprillis päriselus toimuvale üritusele. Ürituse ümber kujunes oma tiim ja kogukond ning hiljem sai sellest eraldi BananaConfi ettevõtmine."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Tulemused ja lõpetamata töö",
+        "paragraphs": [
+          "2021. aasta novembriks oli meil üle 600 NFT omaniku, nende seas veokijuhte, logistikaspetsialiste, ettevõttejuhte, arendajaid ja investoreid. Osa neist liitus meie põhitiimiga. NFT müügiga kogusime esimeseks tööks peaaegu miljon USA dollarit. See oli korralik algus, kuigi Supplaini ehitamiseks vajasime veel rahastust.",
+          "Võtsime ühendust enam kui 500 valdkonnainimesega ja pidasime arenduse käigus üle 100 kõne. 2022. aastal tegin ka 29 valdkonnaintervjuud. Need arvud kirjeldavad uurimis- ja äriarendustöö eri tegevusi ning neid ei tohiks kokku liita. Õppisime palju ja saime julgustavat tagasisidet, kuid tasulise Supplaini juurutuseni me ei jõudnud.",
+          "Strateegiline kaubaveoteemaline võidusõidumäng ja osavusel põhinev minimäng olid töötavad tooted. Omanikud said ka Garage'is sõidukeid kohandada. Olen uhke selle üle, mida koos kogukonnaga tegime. Saime praktilise kogemuse plokiahelapõhiste mänguvaradega ning tööga, mida nende kasutajate toetamine iga päev nõuab.",
+          "Esimene NFT Tallinn tõi üheks päevaks kolmele lavale kokku 450 osalejat, 50 esinejat ja 18 sponsorit. Sellest sai alguse üritus, mis suutis hiljem iseseisvalt areneda. Supplainiga jõudsime uuringute, white paper'i, arhitektuuri ja esialgse arenduseni. Tarneahelavõrku, mida olime ehitama hakanud, me ei käivitanud."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Otsused, mida teeksin teisiti",
+        "paragraphs": [
+          "Rahastuskeskkond muutus 2022. aastal, kuid tegin meie olukorra raskemaks, lastes meil liiga palju ise ette võtta. Käivitasime World of Freighti Supplaini toetamiseks, seejärel hakkasime sama väikese tiimiga mänge ehitama ja üritust korraldama. Protokolli jaoks vajalikud inimesed ja aeg kulusid üha rohkem sellele, mida olime selle ümber loonud.",
+          "Oleksin pidanud teadlikumalt delegeerima, osa tööd sisse ostma või vähem kohustusi võtma. Inimeste appi kutsumisest üksi ei piisanud. Iga projekt vajas juhti, eelarvet ja piisavalt inimesi, kes ei sõltuks iga otsuse puhul minust. Ürituse hilisem eraldumine võimaldas sellel iseseisvalt areneda.",
+          "Kui uuesti Supplainile keskendusime, paranesid ärivestlused ja tehniline töö edenes. Selleks ajaks ei jätkunud allesjäänud rahast enam vajaliku tööaja katmiseks. 2022. aasta investeerimisvoor jäi lõpetamata ning novembriks oli tiim kahanenud 15 inimeselt neljale. Ootasin plaanide vähendamisega liiga kaua.",
+          "Hilised suunamuutused kulutasid veel rohkem meie järelejäänud aega ja jõudu. Proovisime lihtsamat tarneahelalahendust ja teistele web3-mängudele taristu ehitamist, lootes leida investeeringu. Mõlemad vajasid endiselt raha, mida meil polnud, ning muutused võtsid inimesi ära olemasoleva mängu ja ürituse juurest. Nüüd uurin palju põhjalikumalt, kas uus suund muudab ka neid tingimusi, mis eelmist plaani takistasid.",
+          "Ühinemiskatse teise mängustuudioga oli sarnane viga. Meie turundusoskused ja nende arendusoskused täiendasid üksteist, kuid mõlemal poolel nappis raha. Mõni kuu koos töötamist ei andnud piisavalt aega plaani rahastada ja ellu viia. Oleksin pidanud ühise tiimi rahaasju kontrollima sama hoolikalt kui selle oskusi."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Õppetunnid, mida siiani kasutan",
+        "paragraphs": [
+          "Olen nüüd hoolikam selles, et esimene katse oleks väike. Supplaini toote elutsükli plaan andis meile lõpuks konkreetse töövoo, mida uurida: millised dokumendid liiguvad, kes neile ligi peab pääsema ja millised süsteemid jäävad alles? Teeksin selle töö varem ära ning lepiksin kokku, milline tulemus õigustaks edasist arendust.",
+          "Kontrollin ka seda, kas katseks vajalikud inimesed ja raha on päriselt olemas. WOF Labsis tegin üha uusi plaane, mis sõltusid järgmisest investeerimisvoorust. Nüüd lähtuksin eelarves olemasolevast rahast ja otsustaksin ette, millal tuleb plaani vähendada või töö peatada.",
+          "Väärtustan endiselt kogukondi ja üritusi. World of Freighti inimesed said meie kaastöölisteks ja sõpradeks ning NFT Tallinn leidis oma tee edasi. Annaksin neile tegevustele palju varem oma vastutajad ja eelarved, et nende kasv ei jätaks tootetiimile kohustusi, mida see täita ei suuda.",
+          "Enne teise tiimiga jõudude ühendamist tahan aru saada, kui kaua saame koos töötada ja mida selle ajaga valmis jõuame. Koostöö mängustuudioga näitas mulle, kui lihtne on märgata sobivaid oskusi ja jätta kahe silma vahele mõlema poole rahapuudus. Arutaksin tööplaani ja rahastuse läbi enne kokkuleppe sõlmimist."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/the-story-behind-world-of-freight",
+        "title": "The Story Behind World of Freight",
+        "why": "Meie algne plaan rahastada Supplaini World of Freighti NFTdega ja ehitada seda koos kogukonnaga."
+      },
+      {
+        "href": "/writing/fixing-supply-chains-w-supplain",
+        "title": "Fixing supply chains w/ Supplain",
+        "why": "Tarneahelate probleemid, mida tahtsime lahendada, ja 2021. aasta septembris välja pakutud plaan."
+      },
+      {
+        "href": "/writing/separating-blockchain-hype-from-reality",
+        "title": "Separating blockchain hype from reality",
+        "why": "Plokiahela praktilised kasutusvõimalused andmete jagamisel ja dokumentide tervikluse kontrollimisel."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2022",
+        "title": "My personal review of the year 2022",
+        "why": "Valdkonnaintervjuud, minu raskused delegeerimisega ja investeerimisvoor, mida ei õnnestunud lõpetada."
+      },
+      {
+        "href": "/writing/post-mortem-for-supplain",
+        "title": "Post Mortem for Supplain",
+        "why": "Kuidas lasin meie tähelepanul liiga paljude tegevuste vahel jaguneda ja miks Supplain jäi lõpetamata."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2023",
+        "title": "My personal review of the year 2023",
+        "why": "Ühinemiskatse mängustuudioga, World of Freighti paus ja taastamine ning eraldi Banana ettevõtmine."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://medium.com/world-of-freight/the-story-behind-world-of-freight-cbe967cfa382",
+        "label": "World of Freighti asutamislugu"
+      },
+      {
+        "href": "https://medium.com/supplain/fixing-supply-chains-w-supplain-7a86d1d9996c",
+        "label": "Meie algsed Supplaini plaanid"
+      },
+      {
+        "href": "https://medium.com/supplain/separating-blockchain-hype-from-reality-f330cbafb6f4",
+        "label": "Minu intervjuu plokiahela praktilistest kasutusviisidest"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/my-personal-review-of-the-year-2023-8011027b01f2",
+        "label": "Minu 2023. aasta ülevaade"
+      },
+      {
+        "href": "/projects/bananaconf",
+        "label": "NFT Tallinna jätk BananaConfina"
+      }
+    ],
+    "evidenceNote": ""
+  }
+}

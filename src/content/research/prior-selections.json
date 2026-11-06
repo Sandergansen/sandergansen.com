@@ -1,0 +1,298 @@
+{
+  "en": [
+    {
+      "slug": "industrial-ai-validation",
+      "title": "BUMET: a no-go test can be the right industrial result",
+      "summary": "The bin-picking case shows why recognition, physical precision and production readiness need separate acceptance gates.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "3 min read",
+      "wordCount": 412,
+      "tags": [
+        "Manufacturing",
+        "Agentic commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "industrial-knowledge-and-quoting",
+      "title": "CADDi and Unytite: finding the drawing is not approving the quote",
+      "summary": "Industrial knowledge retrieval, revision control and the human decisions between a similar old job and a binding new offer.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "3 min read",
+      "wordCount": 489,
+      "tags": [
+        "Manufacturing",
+        "Agentic commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "inbound-order-agents",
+      "title": "Choco: order capture needs customer context, not just transcription",
+      "summary": "Customer-specific SKU aliases, pack units, evaluation and exception review are the difficult layer behind an order agent.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "3 min read",
+      "wordCount": 407,
+      "tags": [
+        "Manufacturing",
+        "Agentic commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "search-before-agentic-checkout",
+      "title": "Kesko's search case: product discovery before agentic checkout",
+      "summary": "What LupaSearch's six-domain Kesko case teaches manufacturers about multilingual queries, product identity and measuring discovery without inventing autonomous-buying results.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "5 min read",
+      "wordCount": 852,
+      "tags": [
+        "Product discovery",
+        "Product information",
+        "B2B commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "ai-tender-review",
+      "title": "ROBEL’s tender case: the agent prepares, departments approve",
+      "summary": "What an 18-department industrial tender workflow reveals about useful AI assistance, source-linked review and binding commercial authority.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "3 min read",
+      "wordCount": 431,
+      "tags": [
+        "Manufacturing",
+        "Agentic commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "governed-product-information",
+      "title": "Steelcase: why product-data ownership matters before AI",
+      "summary": "A manufacturer’s product-information operation is more than an AI sales promise. Read the named Steelcase/Akeneo case, the reported task savings and a practical approval model.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "4 min read",
+      "wordCount": 714,
+      "tags": [
+        "Product information",
+        "Manufacturing",
+        "Commercial data"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "configuration-versus-engineering",
+      "title": "Supra Cabinets: bounded configuration is not bespoke engineering",
+      "summary": "A visual CPQ planner can make modular buying easier. It still needs governed combinations, current commercial facts and explicit installation boundaries.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "3 min read",
+      "wordCount": 409,
+      "tags": [
+        "Manufacturing",
+        "Agentic commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "agent-authority-and-payments",
+      "title": "Visa’s invoice pilot: execution is not payment authority",
+      "summary": "Approved payment instructions, prompt injection and the separate permissions to read, draft, send, order and pay.",
+      "date": "2026-11-03",
+      "dateLabel": "3 November 2026",
+      "readingTime": "3 min read",
+      "wordCount": 463,
+      "tags": [
+        "Manufacturing",
+        "Agentic commerce"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "en",
+      "kind": "research",
+      "relatedSlugs": []
+    }
+  ],
+  "et": [
+    {
+      "slug": "industrial-ai-validation",
+      "title": "BUMET: negatiivne katsetulemus võib olla õige tööstusotsus",
+      "summary": "Detailide korjamise katse näitab, miks tuvastus, füüsiline täpsus ja tootmisküpsus vajavad eri vastuvõtutingimusi.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "2 min lugemist",
+      "wordCount": 238,
+      "tags": [
+        "Tootmine",
+        "Agentkaubandus"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "industrial-knowledge-and-quoting",
+      "title": "CADDi ja Unytite: joonise leidmine ei kinnita pakkumist",
+      "summary": "Tööstusteadmiste leidmine, versioonikontroll ja inimotsused vana sarnase töö ning uue siduva pakkumise vahel.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "2 min lugemist",
+      "wordCount": 301,
+      "tags": [
+        "Tootmine",
+        "Agentkaubandus"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "inbound-order-agents",
+      "title": "Choco: tellimuse sisestamine vajab klienditausta, mitte ainult teksti",
+      "summary": "Kliendipõhised tootenimed, pakendiühikud, hindamine ja erandikontroll moodustavad tellimusagendi keeruka kihi.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "2 min lugemist",
+      "wordCount": 236,
+      "tags": [
+        "Tootmine",
+        "Agentkaubandus"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "search-before-agentic-checkout",
+      "title": "Kesko otsingujuhtum: toode tuleb leida enne, kui agent saab selle osta",
+      "summary": "Mida õpetab LupaSearchi kuue Kesko veebipoe juhtum tootjale mitmekeelsete päringute, toote identiteedi ja leitavuse mõõtmise kohta?",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "4 min lugemist",
+      "wordCount": 643,
+      "tags": [
+        "Toodete leitavus",
+        "Tooteinfo",
+        "B2B müük"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "ai-tender-review",
+      "title": "ROBELi hankepäring: agent valmistab ette, osakonnad kinnitavad",
+      "summary": "Mida 18 osakonnaga tööstushange näitab AI abist, allikapõhisest ülevaatusest ja ärilisest kinnitamisõigusest.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "2 min lugemist",
+      "wordCount": 255,
+      "tags": [
+        "Tootmine",
+        "Agentkaubandus"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "governed-product-information",
+      "title": "Steelcase: tooteinfo vastutus enne AI-d",
+      "summary": "Tooteinfo haldus on enamat kui AI müügilubadus. Steelcase’i ja Akeneo nimeline juhtum, tööajaühikud ning praktiline kinnitamise mudel.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "3 min lugemist",
+      "wordCount": 476,
+      "tags": [
+        "Tooteinfo",
+        "Tootmine",
+        "Kommertsandmed"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "configuration-versus-engineering",
+      "title": "Supra Cabinets: seadistamine ei ole eritellimuse inseneritöö",
+      "summary": "Visuaalne seadistaja lihtsustab moodulite ostmist, kuid vajab lubatud kombinatsioone, kehtivaid fakte ja paigalduse piire.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "2 min lugemist",
+      "wordCount": 244,
+      "tags": [
+        "Tootmine",
+        "Agentkaubandus"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    },
+    {
+      "slug": "agent-authority-and-payments",
+      "title": "Visa arvepiloot: teostus ei ole makseotsuse õigus",
+      "summary": "Kinnitatud maksejuhised, prompt injection ning eraldi lugemise, mustandi, saatmise, tellimise ja maksmise õigused.",
+      "date": "2026-11-03",
+      "dateLabel": "3. november 2026",
+      "readingTime": "2 min lugemist",
+      "wordCount": 251,
+      "tags": [
+        "Tootmine",
+        "Agentkaubandus"
+      ],
+      "imageAlt": "",
+      "historical": false,
+      "bodyLanguage": "et",
+      "kind": "research",
+      "relatedSlugs": []
+    }
+  ]
+}

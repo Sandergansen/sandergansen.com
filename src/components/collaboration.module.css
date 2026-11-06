@@ -1,0 +1,13 @@
+.intro { max-width: 760px; }
+.areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 60px; margin: 40px 0; }
+.area { border-top: 1px solid #c8b9b9; padding-top: 24px; min-width: 0; }
+.area h3 { font-size: 1.6rem; line-height: 1.2; }
+.area p { margin: 18px 0; }
+.speaking { max-width: 960px; border-top: 1px solid #c8b9b9; padding-top: 32px; margin-bottom: 32px; }
+.speaking h3 { font-size: 1.9rem; }
+.venues { display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 0; list-style: none; margin: 24px 0; }
+.venues li { font-weight: 600; font-size: .9rem; }
+.speaking details { border-block: 1px solid #c8b9b9; padding: 20px 0; }
+.speaking summary { cursor: pointer; font-weight: 600; }
+.speaking details li { padding: 5px 0; }
+@media (max-width: 700px) { .areas { grid-template-columns: 1fr; gap: 28px; } .area h3 { font-size: 1.4rem; } .venues { gap: 10px 18px; } }

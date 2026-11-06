@@ -1,0 +1,62 @@
+{
+  "robotex": {
+    "src": "/images/selected-work/logos/robotex.webp",
+    "alt": "Robotex logo",
+    "width": 329,
+    "height": 78
+  },
+  "shipitwise": {
+    "src": "/images/selected-work/logos/shipitwise.webp",
+    "alt": "Shipitwise logo",
+    "width": 2860,
+    "height": 734
+  },
+  "speys": {
+    "src": "/images/selected-work/logos/speys.webp",
+    "alt": "Speys logo",
+    "width": 392,
+    "height": 91
+  },
+  "springrise": {
+    "src": "/images/selected-work/logos/springrise.webp",
+    "alt": "Springrise logo",
+    "width": 1830,
+    "height": 1323
+  },
+  "kiri": {
+    "src": "/images/selected-work/logos/kiri.webp",
+    "alt": "Kiri logo",
+    "width": 854,
+    "height": 284
+  },
+  "bananaconf": {
+    "src": "/images/selected-work/logos/bananaconf.webp",
+    "alt": "BananaConf logo",
+    "width": 965,
+    "height": 145
+  },
+  "supplain": {
+    "src": "/images/selected-work/logos/supplain.webp",
+    "alt": "Supplain logo",
+    "width": 1095,
+    "height": 230
+  },
+  "wof-labs": {
+    "src": "/images/selected-work/logos/wof-labs.webp",
+    "alt": "WOF Labs logo",
+    "width": 2041,
+    "height": 571
+  },
+  "raamatuhai": {
+    "src": "/images/selected-work/logos/raamatuhai.svg",
+    "alt": "Raamatuhai logo",
+    "width": 145,
+    "height": 43
+  },
+  "perxify": {
+    "src": "/images/selected-work/logos/perxify.webp",
+    "alt": "Perxify logo",
+    "width": 650,
+    "height": 188
+  }
+}

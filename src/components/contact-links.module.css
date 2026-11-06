@@ -1,0 +1,45 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.action.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid #651f33;
+  background: #651f33;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.action.action:visited {
+  color: #fff;
+}
+
+.action.action:hover {
+  background: #421523;
+  border-color: #421523;
+  color: #fff;
+}
+
+.action.action:focus-visible {
+  outline: 3px solid #cb4567;
+  outline-offset: 4px;
+}
+
+@media (max-width: 420px) {
+  .actions {
+    gap: 0.6rem;
+  }
+}

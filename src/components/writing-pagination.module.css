@@ -1,0 +1,37 @@
+.pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem;margin:2.5rem 0 0}.pagination a,.pagination button,.pagination span{display:inline-flex;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:.55rem .8rem;border:1px solid var(--line);font:inherit;font-size:.9rem;color:var(--wine);text-decoration:none;background:transparent}.pagination a:hover,.pagination button:hover{background:var(--pink)}.pagination [aria-current="page"]{background:var(--wine);color:white;border-color:var(--wine)}.pagination button{cursor:pointer}.pagination button:disabled,.pagination span[aria-disabled="true"]{opacity:.45;cursor:default}.pagination a:focus-visible,.pagination button:focus-visible{outline:3px solid var(--wine);outline-offset:3px}.status{color:var(--muted);font-size:.85rem}.jump{display:inline-block;margin-top:1rem}.sourceNote{margin:0 0 .7rem;line-height:1.7}
+
+@media (max-width: 700px) {
+  .libraryGrid:global(.article-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .libraryGrid :global(.article-card--featured) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .libraryGrid :global(.article-card--featured .article-card-image) {
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    aspect-ratio: 1.65;
+  }
+  .libraryGrid :global(.article-card--featured .article-card-image img) {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: none;
+  }
+  .libraryGrid :global(.article-card-copy) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .libraryGrid :global(.article-card--featured .article-card-copy) {
+    padding: 24px;
+  }
+}

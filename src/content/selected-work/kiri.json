@@ -1,0 +1,306 @@
+{
+  "en": {
+    "slug": "kiri",
+    "title": "Kiri",
+    "summary": "We built and tested a semantic-search MVP and demoed it to the Estonian Government and Tele2. Customer interviews exposed problems with our price and differentiation, and the team wanted different things from the technical work. After an unsuccessful Y Combinator application, we wound down.",
+    "role": "I co-founded Kiri and led sales, operations and customer research. Our four engineering co-founders led the technical development.",
+    "period": "2020–2021 · wound down",
+    "opening": [
+      "In spring 2020, I was maintaining three copies of the same files in one organisation. Our team and clients each needed a folder structure that made sense to them, so I kept reorganising the same information. I wanted to be able to find a file by its contents without remembering where someone had put it.",
+      "I joined four engineers who had already built a search bot, and together we developed Kiri. We launched an MVP, tested it with a few companies and gave demos to the Estonian Government and Tele2. As we spoke to potential customers, we struggled to justify our price against cheaper alternatives. We also realised that the search work customers needed differed from the machine-learning work our engineers wanted to do. We applied to Y Combinator, did not get in and later wound down."
+    ],
+    "achievements": [
+      {
+        "value": "MVP and beta",
+        "label": "We tested the product with companies",
+        "qualification": "We launched an MVP and were testing the beta with a few companies by October 2020 to see how it suited their needs."
+      },
+      {
+        "value": "Government + Tele2",
+        "label": "We demonstrated our search solution",
+        "qualification": "In August 2020, we demoed the solution to the Estonian Government to explore faster search on eesti.ee. We also demoed it to Tele2. Neither demo became a customer deployment."
+      },
+      {
+        "value": "Buyer research",
+        "label": "I interviewed people who worked with many documents",
+        "qualification": "I spoke to consultants, finance professionals and lawyers in my network. Some felt that existing search tools gave them adequate results at a much lower price."
+      },
+      {
+        "value": "A decision to stop",
+        "label": "We ended the project",
+        "qualification": "After our unsuccessful Y Combinator application, we wound down. I published the lessons in March 2021."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Spring 2020",
+        "title": "I wrote down the search idea",
+        "description": "I wanted to search existing cloud storage by content. The longer-term idea also included emails, messages and access rights."
+      },
+      {
+        "date": "2020",
+        "title": "We started working together",
+        "description": "I met four engineers who had built a Confluence-to-Microsoft Teams search bot. We agreed to explore semantic search for smaller businesses and enterprises."
+      },
+      {
+        "date": "August 2020",
+        "title": "We demoed search for eesti.ee",
+        "description": "We showed the Estonian Government how our solution could help speed up search on eesti.ee. It remained a demo; we did not deploy it there."
+      },
+      {
+        "date": "October 2020",
+        "title": "We tested the beta",
+        "description": "We were testing the product with a few companies. I also wrote about the knowledge-management problem and our API-based search offer."
+      },
+      {
+        "date": "2020–2021",
+        "title": "We applied to Y Combinator and wound down",
+        "description": "We did not get into Y Combinator. Our proposed price was difficult to justify, we struggled to differentiate the product, and the team wanted different things from the work. We subsequently wound down."
+      },
+      {
+        "date": "March 2021",
+        "title": "I published the lessons and explored another idea",
+        "description": "I wrote about our MVP, customer objections and the team's differing interests. I began researching a simpler infrastructure layer for adding AI features to products."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Finding information in existing tools",
+        "paragraphs": [
+          "Finding a file often depended on knowing its name, location or the words its author had used. I had spent years trying to make that easier through naming rules and folder structures. Keeping duplicate knowledge bases gave me more work and created a potential security risk, while other people still struggled to find things in the original system.",
+          "I wanted search to work across the tools a company already used, so it would not have to move its knowledge base again. Documents were only part of the problem: useful decisions were also recorded in emails and messages. The longer-term idea included those channels and a way to distinguish between finding out that a file existed and having permission to read it.",
+          "The engineers I met had connected Confluence to a Microsoft Teams bot. We agreed to develop a broader semantic-search product, which would look for content by meaning rather than rely on an exact keyword match. We explored both internal search for employees and search on public websites, where visitors often had no idea how the content was organised."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "The product and customer work",
+        "paragraphs": [
+          "I researched the market and interviewed potential customers in my network. We focused on consultants, finance professionals and lawyers because they worked with many different documents. They wanted a tool that was easy to use, gave them access to their information and could handle security and growing data volumes. Our four engineering co-founders led development.",
+          "For public websites, we designed an API-based offer so a company could upload and query its content while keeping control of the user interface. We wanted results to update as a visitor typed. Search analytics would help content managers see which questions returned useful answers and where information was missing.",
+          "For internal search, we proposed using Teams or Slack so people could search without opening another tool. A result would include the page link, title and a passage matching the query. We considered storing document text with permission or retrieving it through the company's API when needed. That meant discussing integration and data handling alongside the search itself.",
+          "We launched an MVP and tested a small beta. In August 2020, we demoed the solution to the Estonian Government with the aim of speeding up search on eesti.ee, and we also gave a demo to Tele2. We did not deploy it at either organisation. By October, a few companies were testing whether the beta suited their needs.",
+          "We released a natural-language engine with examples for local and API-based use. The technical exploration covered keyword matching, ranking methods such as BM25, word vectors and sentence-level semantics. We also considered question answering, classification and summarisation. I went on to research a simpler set of tools for adding AI features to products, but that remained an idea to investigate."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Customer feedback and the decision to stop",
+        "paragraphs": [
+          "Having an MVP changed the customer conversations. We could discuss a particular query, the information someone was trying to find and how the result should appear. The beta and demos gave us opportunities to test whether our idea made sense outside the team.",
+          "The commercial feedback was difficult. Some interviewees thought Google's Programmable Search Engine, Algolia's Search API or an open-source Elastic stack would give them adequate results at a much lower cost. In our 2020 comparison, we could not match Algolia's pricing with the resources we had. We also struggled to explain why someone should buy Kiri rather than choose one of the newer search products.",
+          "We came to see much of the customer problem as search optimisation. Our engineers had hoped to work on a more machine-learning-focused challenge. After our unsuccessful Y Combinator application, we wound down. We had built a product people could test, but we had not found a convincing business that the whole team wanted to pursue."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Lessons from Kiri",
+        "paragraphs": [
+          "I knew the problem well because I had experienced it myself. That made it easy to assume other people would want a substantially better search tool too. Some buyers were happy with a cheaper solution that was good enough. I needed to understand that trade-off earlier, including what our improvement would be worth to them and whether we could afford to provide it at that price.",
+          "The government and Tele2 demos also taught me to ask for a concrete next step. A useful conversation with a large organisation still leaves questions about budget, integration work and who can make a buying decision. I now pay more attention to the commitment after a demo than to the name of the organisation attending it.",
+          "I was interested in building an information-retrieval business, while our engineers wanted to spend more time on machine learning. We shared an interest in AI, but had different expectations of the daily work. Before starting another product, I would talk through the customer work each of us was willing to do, including the less technically interesting parts.",
+          "One sentence-similarity example stayed with me: a query for everything except animal videos still returned animal videos. The text was related to the query, but the result ignored the exclusion. It made me more careful about how I evaluated semantic search. A model needed to be tested on the requests people actually made, including cases where a plausible-looking match was wrong."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Testing a narrower idea",
+        "paragraphs": [
+          "Before building another search product, I would collect the questions people repeatedly struggle to answer and try them in the tools they already use. Which information is hard to find, and what does that delay? Comparing the same queries and documents would show whether a small improvement was useful enough to pursue.",
+          "I would also work through access and integration early. In Kiri, the choice between storing document text and requesting it through an API affected how the product could work. A test needs to include those constraints, the cost of running it and someone responsible for connecting it to the existing systems.",
+          "For each result, I would check whether it answered the request and respected any exclusions or access restrictions. I would agree with the team what improvement would justify more work and when we would stop the test. That would make it easier to decide whether to continue before investing in a broader product."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/are-you-wasting-too-much-time-on-knowledge-management",
+        "title": "Are You Wasting Too Much Time On Knowledge Management?",
+        "why": "The file-management frustration that started Kiri, and our search offer during the October 2020 beta."
+      },
+      {
+        "href": "/writing/what-i-learned-while-building-a-semantic-search-engine",
+        "title": "What I learned while building a semantic search engine?",
+        "why": "Our customer interviews, price objections and differing expectations of the work."
+      },
+      {
+        "href": "/writing/what-type-of-applied-ai-product-should-be-built",
+        "title": "What type of applied AI product should be built?",
+        "why": "My follow-up research into simpler tools for adding AI features to products."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2021",
+        "title": "My personal review of the year 2021",
+        "why": "The year we stopped Kiri and I began exploring other directions."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://medium.com/kiriai/are-you-wasting-too-much-time-on-knowledge-management-7d4fb545f4b8",
+        "label": "My Kiri beta account · October 2020"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/what-i-learned-while-building-a-semantic-search-engine-e51415241a50",
+        "label": "My search-product retrospective · March 2021"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/what-type-of-applied-ai-product-should-be-built-de3b1ae9daa8",
+        "label": "My subsequent applied-AI research · March 2021"
+      }
+    ],
+    "evidenceNote": ""
+  },
+  "et": {
+    "slug": "kiri",
+    "title": "Kiri",
+    "summary": "Ehitasime tähenduspõhise otsingu MVP, katsetasime seda ja tegime demod Eesti valitsusele ning Tele2-le. Kliendivestlustes selgus, et meie hinda oli raske põhjendada ja konkurentidest eristumine jäi nõrgaks. Ka tiimi ootused tehnilisele tööle olid erinevad. Pärast ebaõnnestunud Y Combinatorisse kandideerimist lõpetasime tegevuse.",
+    "role": "Olin Kiri kaasasutaja ning juhtisin müüki, igapäevast tegevust ja kliendiuuringuid. Tehnilist arendust juhtisid meie neli arendajast kaasasutajat.",
+    "period": "2020–2021 · tegevus lõpetatud",
+    "opening": [
+      "2020. aasta kevadel hoidsin ühes organisatsioonis samadest failidest kolme koopiat. Meie tiim ja kliendid vajasid igaüks endale arusaadavat kaustastruktuuri, nii et korraldasin sama infot pidevalt ümber. Tahtsin leida faili selle sisu järgi, ilma et peaksin mäletama, kuhu keegi selle pannud oli.",
+      "Hakkasin koostööd tegema nelja arendajaga, kes olid juba otsinguboti ehitanud, ja koos arendasime Kiri. Valmis MVP, mida katsetasime mõne ettevõttega ning näitasime Eesti valitsusele ja Tele2-le. Võimalike klientidega rääkides oli meil raske põhjendada oma hinda odavamate alternatiivide kõrval. Samuti selgus, et kliendid vajasid eelkõige paremat otsingut, samal ajal kui meie arendajad tahtsid rohkem masinõppega tegeleda. Kandideerisime Y Combinatorisse, kuid ei pääsenud sisse ja lõpetasime hiljem tegevuse."
+    ],
+    "achievements": [
+      {
+        "value": "MVP ja beeta",
+        "label": "Katsetasime toodet ettevõtetega",
+        "qualification": "Käivitasime MVP ja katsetasime 2020. aasta oktoobriks beetaversiooni mõne ettevõttega, et näha, kuidas see nende vajadustele vastab."
+      },
+      {
+        "value": "Valitsus + Tele2",
+        "label": "Näitasime oma otsingulahendust",
+        "qualification": "2020. aasta augustis tegime Eesti valitsusele demo, et uurida eesti.ee otsingu kiirendamise võimalust. Näitasime lahendust ka Tele2-le. Kumbki demo ei viinud lahenduse kasutuselevõtuni."
+      },
+      {
+        "value": "Kliendiuuring",
+        "label": "Intervjueerisin paljude dokumentidega töötavaid inimesi",
+        "qualification": "Rääkisin oma võrgustiku konsultantide, finantsvaldkonna inimeste ja juristidega. Osa neist leidis, et olemasolevad otsingutööriistad annavad piisavalt hea tulemuse palju odavamalt."
+      },
+      {
+        "value": "Otsus lõpetada",
+        "label": "Lõpetasime projekti",
+        "qualification": "Pärast ebaõnnestunud Y Combinatorisse kandideerimist lõpetasime tegevuse. Avaldasin õppetunnid 2021. aasta märtsis."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2020. aasta kevad",
+        "title": "Panin otsinguidee kirja",
+        "description": "Tahtsin otsida olemasolevast pilvesalvestusest sisu järgi. Pikemas plaanis hõlmas idee ka e-kirju, sõnumeid ja ligipääsuõigusi."
+      },
+      {
+        "date": "2020",
+        "title": "Alustasime koostööd",
+        "description": "Kohtusin nelja arendajaga, kes olid ehitanud Confluence'i ja Microsoft Teamsi ühendava otsinguboti. Otsustasime uurida tähenduspõhist otsingut nii väiksematele kui ka suurtele ettevõtetele."
+      },
+      {
+        "date": "August 2020",
+        "title": "Tegime eesti.ee otsingu demo",
+        "description": "Näitasime Eesti valitsusele, kuidas meie lahendus võiks eesti.ee otsingut kiirendada. See jäi demoks; me ei võtnud lahendust seal kasutusse."
+      },
+      {
+        "date": "Oktoober 2020",
+        "title": "Katsetasime beetaversiooni",
+        "description": "Katsetasime toodet mõne ettevõttega. Kirjutasin ka teadmiste haldamise probleemist ja meie API-põhisest otsingupakkumisest."
+      },
+      {
+        "date": "2020–2021",
+        "title": "Kandideerisime Y Combinatorisse ja lõpetasime tegevuse",
+        "description": "Me ei pääsenud Y Combinatorisse. Kavandatud hinda oli raske põhjendada, toode ei eristunud piisavalt ja tiimil olid tööle erinevad ootused. Hiljem lõpetasime tegevuse."
+      },
+      {
+        "date": "Märts 2021",
+        "title": "Avaldasin õppetunnid ja uurisin uut ideed",
+        "description": "Kirjutasin MVP-st, klientide vastuväidetest ja tiimi erinevatest huvidest. Hakkasin uurima lihtsamat taristut, millega saaks toodetele AI-funktsioone lisada."
+      }
+    ],
+    "sections": [
+      {
+        "id": "goal",
+        "title": "Info leidmine olemasolevatest tööriistadest",
+        "paragraphs": [
+          "Faili leidmiseks tuli sageli teada selle nime, asukohta või autori kasutatud sõnu. Olin aastaid püüdnud seda nimetamisreeglite ja kaustastruktuuridega lihtsamaks teha. Paralleelsete teadmistekogude pidamine andis mulle tööd juurde ja tekitas võimaliku turvariski, samal ajal kui teised nägid algses süsteemis endiselt info leidmisega vaeva.",
+          "Tahtsin, et otsing töötaks ettevõtte olemasolevate tööriistadega, nii et kogu teadmistekogu ei peaks jälle mujale kolima. Dokumendid olid vaid osa probleemist: kasulikke otsuseid oli ka e-kirjades ja sõnumites. Pikemas plaanis hõlmas idee neidki kanaleid ning võimalust eristada faili olemasolust teada saamist õigusest seda lugeda.",
+          "Arendajad, kellega kohtusin, olid ühendanud Confluence'i Microsoft Teamsi botiga. Otsustasime ehitada laiema tähenduspõhise otsingutoote, mis leiaks sisu tähenduse järgi ega sõltuks täpsest märksõnavastest. Uurisime nii ettevõttesisest otsingut töötajatele kui ka avalike veebilehtede otsingut, kus külastajad ei pruukinud sisu ülesehitusest midagi teada."
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Toode ja kliendivestlused",
+        "paragraphs": [
+          "Uurisin turgu ja intervjueerisin oma võrgustiku võimalikke kliente. Keskendusime konsultantidele, finantsvaldkonna inimestele ja juristidele, sest nad töötasid paljude eri dokumentidega. Nad tahtsid lihtsasti kasutatavat tööriista, mis annaks infole ligipääsu, oleks turvaline ja tuleks toime kasvava andmemahuga. Arendust juhtisid meie neli arendajast kaasasutajat.",
+          "Avalike veebilehtede jaoks kavandasime API-põhise lahenduse, mille kaudu saaks ettevõte sisu üles laadida ja päringuid teha, säilitades kontrolli kasutajaliidese üle. Tahtsime, et tulemused uueneksid juba kirjutamise ajal. Otsinguanalüütika aitaks sisuhalduritel näha, millised küsimused said kasuliku vastuse ja milline info oli puudu.",
+          "Ettevõttesiseseks otsinguks pakkusime Teamsi või Slacki kasutamist, et inimesed ei peaks veel üht tööriista avama. Tulemus sisaldaks lehe linki, pealkirja ja päringuga sobivat tekstilõiku. Kaalusime dokumendi teksti talletamist omaniku loal või selle küsimist vajaduse korral ettevõtte API kaudu. Seetõttu arutasime otsingu kõrval kohe ka süsteemide ühendamist ja andmete käsitlemist.",
+          "Käivitasime MVP ja katsetasime väikest beetaversiooni. 2020. aasta augustis tegime Eesti valitsusele demo eesmärgiga eesti.ee otsingut kiirendada ning näitasime lahendust ka Tele2-le. Kummagi organisatsiooni juures me seda kasutusse ei võtnud. Oktoobriks katsetas mõni ettevõte, kas beetaversioon sobib nende vajadustega.",
+          "Avaldasime loomuliku keele töötlusmootori koos kohaliku ja API-põhise kasutuse näidetega. Tehnilise töö käigus uurisime märksõnaotsingut, BM25 järjestusmeetodit, sõnavektoreid ja lausete tähenduse võrdlemist. Kaalusime ka küsimustele vastamist, tekstide liigitamist ja kokkuvõtete tegemist. Mina hakkasin edasi uurima lihtsamaid tööriistu AI-funktsioonide lisamiseks toodetele, kuid see jäi veel uuritavaks ideeks."
+        ]
+      },
+      {
+        "id": "achievements",
+        "title": "Klientide tagasiside ja otsus lõpetada",
+        "paragraphs": [
+          "MVP olemasolu muutis kliendivestlusi. Saime arutada konkreetset päringut, infot, mida inimene otsis, ja seda, kuidas tulemus peaks kasutajale paistma. Beeta ja demod andsid meile võimaluse katsetada, kas meie idee sobib ka inimestele väljaspool tiimi.",
+          "Äriline tagasiside oli keeruline. Osa intervjueerituid leidis, et Google'i Programmable Search Engine, Algolia Search API või avatud lähtekoodiga Elasticu lahendus annaks piisavalt hea tulemuse palju odavamalt. 2020. aasta võrdluses ei suutnud me oma ressurssidega Algolia hinnaga konkureerida. Samuti oli meil raske selgitada, miks peaks keegi ostma Kiri, kui saadaval olid uuemad otsingutooted.",
+          "Jõudsime arusaamale, et suur osa kliendi probleemist puudutas otsingu optimeerimist. Meie arendajad olid lootnud masinõppekesksemat tööd. Pärast ebaõnnestunud Y Combinatorisse kandideerimist lõpetasime tegevuse. Olime ehitanud toote, mida inimesed said katsetada, kuid polnud leidnud piisavalt veenvat äri, mida kogu tiim tahtnuks edasi arendada."
+        ]
+      },
+      {
+        "id": "lessons",
+        "title": "Kiri õppetunnid",
+        "paragraphs": [
+          "Tundsin probleemi hästi, sest olin seda ise kogenud. Seetõttu oli lihtne eeldada, et ka teised tahavad oluliselt paremat otsingutööriista. Mõnele ostjale sobis odavam lahendus, mis oli piisavalt hea. Pidin varem aru saama, kui palju meie pakutud parandus neile väärt oleks ja kas suudaksime seda sellise hinnaga pakkuda.",
+          "Valitsuse ja Tele2 demod õpetasid mind küsima konkreetset järgmist sammu. Kasulik vestlus suure organisatsiooniga jätab endiselt lahtiseks eelarve, süsteemide ühendamise ja selle, kes saab ostuotsuse teha. Pööran nüüd rohkem tähelepanu demole järgnevale kokkuleppele kui osalenud organisatsiooni nimele.",
+          "Mind huvitas info leidmise äri, arendajad tahtsid rohkem masinõppega tegeleda. Meil oli ühine huvi AI vastu, kuid erinevad ootused igapäevasele tööle. Enne järgmise toote alustamist räägiksin läbi, millist klientide jaoks vajalikku tööd igaüks meist teha tahab, sealhulgas tehniliselt vähem huvitavaid ülesandeid.",
+          "Üks lausete sarnasuse näide jäi mulle meelde: päring \"kõik peale loomavideote\" tõi ikka tulemuseks loomavideod. Tekst oli päringuga seotud, kuid tulemus eiras välistust. See muutis mind tähenduspõhise otsingu hindamisel ettevaatlikumaks. Mudelit tuli katsetada inimeste tegelike päringutega, sealhulgas juhtudega, kus pealtnäha sobiv vaste oli vale."
+        ]
+      },
+      {
+        "id": "application",
+        "title": "Väiksema idee katsetamine",
+        "paragraphs": [
+          "Enne uue otsingutoote ehitamist koguksin küsimusi, millele inimestel on korduvalt raske vastust leida, ja prooviksin neid olemasolevates tööriistades. Millist infot on raske leida ja mida see takistab? Samade päringute ja dokumentide võrdlemine näitaks, kas väiksem parandus on piisavalt kasulik, et sellega edasi tegeleda.",
+          "Mõtleksin varakult läbi ka ligipääsu ja süsteemide ühendamise. Kiris mõjutas toote toimimist valik, kas talletada dokumendi tekst või küsida seda API kaudu. Katse peab arvestama nende piirangute ja käitamise kuluga. Samuti peab olema selge, kes vastutab olemasolevate süsteemidega ühendamise eest.",
+          "Iga tulemuse puhul kontrolliksin, kas see vastab päringule ning arvestab välistuste ja ligipääsupiirangutega. Lepiksin tiimiga kokku, milline paranemine õigustaks edasist tööd ja millal katse lõpetada. Nii oleks lihtsam otsustada, kas jätkata, enne kui investeerime laiema toote arendusse."
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "href": "/writing/are-you-wasting-too-much-time-on-knowledge-management",
+        "title": "Are You Wasting Too Much Time On Knowledge Management?",
+        "why": "Failide haldamise mure, millest Kiri alguse sai, ja meie otsingupakkumine 2020. aasta oktoobri beetakatsete ajal."
+      },
+      {
+        "href": "/writing/what-i-learned-while-building-a-semantic-search-engine",
+        "title": "What I learned while building a semantic search engine?",
+        "why": "Meie kliendiintervjuud, hinnale esitatud vastuväited ja erinevad ootused tööle."
+      },
+      {
+        "href": "/writing/what-type-of-applied-ai-product-should-be-built",
+        "title": "What type of applied AI product should be built?",
+        "why": "Minu edasine uurimistöö lihtsamatest tööriistadest, millega toodetele AI-funktsioone lisada."
+      },
+      {
+        "href": "/writing/my-personal-review-of-the-year-2021",
+        "title": "My personal review of the year 2021",
+        "why": "Aasta, mil lõpetasime Kiri ja hakkasin uurima teisi suundi."
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://medium.com/kiriai/are-you-wasting-too-much-time-on-knowledge-management-7d4fb545f4b8",
+        "label": "Minu Kiri beetaülevaade · oktoober 2020"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/what-i-learned-while-building-a-semantic-search-engine-e51415241a50",
+        "label": "Minu otsingutoote tagasivaade · märts 2021"
+      },
+      {
+        "href": "https://medium.com/sander-gansen/what-type-of-applied-ai-product-should-be-built-de3b1ae9daa8",
+        "label": "Minu järgnenud rakendusliku AI uuring · märts 2021"
+      }
+    ],
+    "evidenceNote": ""
+  }
+}

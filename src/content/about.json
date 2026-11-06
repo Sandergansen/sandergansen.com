@@ -1,0 +1,514 @@
+{
+  "en": {
+    "eyebrow": "About Sander",
+    "title": "I work across product, marketing and business leadership.",
+    "intro": "I am an Estonian entrepreneur with experience in product development, marketing, business leadership and applied AI. I work with executives of established companies on focused assignments, interim leadership and prepared Business & AI Workshops. I am used to taking responsibility for the wider business while also doing the research, analysis and writing the work requires.",
+    "biographyEyebrow": "My experience",
+    "biographyTitle": "Building products, teams and businesses",
+    "sections": [
+      {
+        "id": "curiosity-to-commerce",
+        "title": "Early interests and Shipitwise",
+        "paragraphs": [
+          "I began blogging and exploring ecommerce in 2007. Writing helped me work through ideas, while my interest in technology came partly from my great-grandfather, an independent inventor. A good physics teacher also made science interesting enough that I considered studying it at university. I have kept that curiosity throughout my working life.",
+          "In 2015, I attended Draper University in San Mateo and became involved in Shipitwise. I helped the company get into Startup Wise Guys and took on marketing. My father and the other founders knew the shipping problem firsthand, and we served our first thirty customers through a website form before we had a software product.",
+          "We later built tools that combined carriers into a shipping chain. I worked on marketing, partnerships and crowdfunding, while the engineers built the pricing logic. Larger customer payments did not necessarily improve our margins or lead to repeat business. After we halted operations in 2019, I returned to run the exit process into the Finnish company Speys, then continued with marketing and investor relations. The technology had value, but we needed another business to take it forward. That experience made me look more carefully at the economics behind a promising product."
+        ],
+        "links": [
+          {
+            "label": "Shipitwise and Speys",
+            "href": "/projects/shipitwise"
+          }
+        ]
+      },
+      {
+        "id": "growing-through-local-partners",
+        "title": "Robotex and international partnerships",
+        "paragraphs": [
+          "I joined Robotex as Chief International Officer and later became Chairman. It was already an established robotics festival, built by universities, students and many others. I worked on international promotion and partnerships, helping grow the franchise and robotics-education network to 15+ countries, including China, Colombia and India. Much of that growth depended on local organisers who understood their schools, communities and partners.",
+          "In Tallinn, we brought competitions, workshops, technology companies and a conference together. I enjoyed being around people building hardware and giving families a chance to try it. The festival could introduce a child to robotics while giving people in the industry a place to discuss their work.",
+          "I also pushed too hard to turn Robotex into a startup-development organisation. Its educational role was already well understood, and my broader ambition began to confuse that. We chose to focus on education, and I stepped away from operations. I learned to give more weight to the purpose and strengths of an existing organisation before trying to expand its role."
+        ],
+        "links": [
+          {
+            "label": "Robotex",
+            "href": "/projects/robotex"
+          }
+        ]
+      },
+      {
+        "id": "marketing-close-to-product",
+        "title": "Springrise and hands-on marketing leadership",
+        "paragraphs": [
+          "Lele and I ran Springrise from 2019 to 2022. As managing partner, interim CMO and team lead, I worked with more than 20 companies across manufacturing, technology, finance and other industries. The work involved business models and marketing strategy as well as writing, websites, digital channels and ongoing management. We continued while WOF Labs was taking off, then wound down the agency to focus on it.",
+          "With Tech Group, we clarified machine building and factory automation as distinct services. With Krakul, we worked on IoT and autonomous-technology positioning, technical articles and customer stories. Punk Finance, Monestro and Cachet brought lending, investment and insurance into the work; Flowit and Worksup added experience in software and business services. I enjoyed understanding the technical detail well enough to explain the problem, alternatives and responsibilities to a buyer.",
+          "I have done marketing myself, built teams and worked with outside specialists. The right mix depends on the business and the people available, and a partner's favourite channel may not be the one customers use. Missing input and slow approvals often cost us time, so I became more deliberate about agreeing who was responsible for each part of the work. Taking an interim leadership role still meant writing, analysing and working through the details with the team."
+        ],
+        "links": [
+          {
+            "label": "Springrise",
+            "href": "/projects/springrise"
+          }
+        ]
+      },
+      {
+        "id": "ai-with-a-job-to-do",
+        "title": "Kiri and semantic search",
+        "paragraphs": [
+          "In spring 2020, before GPT-3 was announced, I started exploring semantic search. I was frustrated by elaborate folders and duplicate knowledge bases: I wanted to find information without knowing the exact keyword someone else had used. At Kiri, I led research, sales and operations alongside four engineering co-founders. We built an MVP, tested it with a small beta group and gave demonstrations to the Estonian Government and Tele2. We did not reach customer deployment.",
+          "Interviews with consultants, finance professionals and lawyers showed how much access rights and security mattered. Some buyers could also get adequate results much more cheaply elsewhere. We struggled to differentiate, and the team's preferred machine-learning challenge did not quite match the search problem customers needed solved. We eventually wound the venture down.",
+          "Kiri shaped how I assess applied AI. I want to understand which task it improves, what information it needs and who checks the result. Often, AI makes sense as a feature within a product people already need. A useful demo gives us something to test, but we still have to establish whether customers will pay and whether it can work reliably in everyday use."
+        ],
+        "links": [
+          {
+            "label": "Kiri",
+            "href": "/projects/kiri"
+          }
+        ]
+      },
+      {
+        "id": "funding-is-not-the-finish",
+        "title": "WOF Labs, Supplain and BananaConf",
+        "paragraphs": [
+          "At WOF Labs, DeShip developed into Supplain, a way for companies to exchange supply-chain information without replacing their existing systems. World of Freight brought together a community and NFT sales to finance development. Our six-month sales campaign brought in over €1M for that work. This was sales-based financing, rather than an equity investment round. We delivered games, research, architecture and initial infrastructure, but did not complete Supplain.",
+          "I let games, a protocol and events compete for the same people and money. Although the ideas were related, each needed its own owners and enough resources to finish the work. We improved our focus too late. NFT Tallinn later continued separately as BananaConf, where I worked on speakers, sponsorship and partnerships. We also hosted an innovation event in Milan with speakers from D&G, Prada and Valentino.",
+          "The events ended after May 2025. I value the relationships we built, though attendance alone did not make the business sustainable. Some established brands asked what they could actually use and returned to us when technology providers changed direction. Those conversations helped shape Perxify and gave me a better understanding of what remained unresolved after an event."
+        ],
+        "links": [
+          {
+            "label": "WOF Labs and Supplain",
+            "href": "/projects/wof-labs"
+          },
+          {
+            "label": "BananaConf",
+            "href": "/projects/bananaconf"
+          }
+        ]
+      },
+      {
+        "id": "commerce-beyond-the-storefront",
+        "title": "Perxify and running our own marketplace",
+        "paragraphs": [
+          "Alvar Laigna and I began developing Perxify at the beginning of 2024, initially around loyalty programmes. Customer requests showed how much depended on the catalogue, accounts, orders and delivery around those programmes. I led business and product direction; Alvar led architecture and engineering. We built API-first commerce infrastructure and began developing our own book marketplace, Raamatuhai, also known as BooksShark, in spring 2025.",
+          "By December 2025, Raamatuhai was running on our own infrastructure. We used AI for catalogue enrichment, deduplication and exception handling, alongside Stripe Connected Accounts and DPD in live commerce. The marketplace included barcode- and photo-assisted listings, price suggestions, grouped offers and checkout that combined one seller's books into one shipment. We also had to handle payments, payouts, returns and buyer assistance. AI could identify a title, but sellers still needed to confirm the particular copy.",
+          "We first approached investors in September 2024 and were asked to return once we had two clients. We worked towards that, but a major prospective client had to cancel in spring because of limited funds. We then started building Raamatuhai. After its launch, we resumed fundraising in January 2026 and spent eight months on it without securing external funding. Of three potential funding leads, one cancelled, one lost funds in bad investments and one had to postpone until 2027.",
+          "We had been bootstrapping since 2024 and could not commit to customers without external financing for at least six months of runway. In October 2026, we halted active development and began closing BooksShark. Perxify remains a company. Our January sales offer covered complete stores, marketplaces and loyalty programmes; in May we shifted to API sales. By late August, we had agreed on Codex, Stock, Insights and Hugo plus a manufacturer storefront, but we did not complete that rollout.",
+          "I was too patient with financing conversations that kept progressing without money arriving. I still see value in Agentic Commerce, where AI helps people discover, compare and buy products. Running the marketplace gave me a much closer understanding of the product information, prices, availability and support that both people and their assistants need. Those details require care regardless of how a buyer reaches the checkout."
+        ],
+        "links": [
+          {
+            "label": "Perxify",
+            "href": "/projects/perxify"
+          },
+          {
+            "label": "Raamatuhai / BooksShark",
+            "href": "/projects/raamatuhai"
+          }
+        ]
+      },
+      {
+        "id": "context-before-commitment",
+        "title": "Law, regulation and physical products",
+        "paragraphs": [
+          "I studied law at the University of Tartu in 2013–2016. Before that, debating, teaching debating and working on education policy helped me learn to research difficult questions and explain my reasoning. As an Estonian Web3 Chamber board member, I have worked with MiCA and the AI Act, and my wider regulatory research includes GDPR and PPWR. I use that understanding in product and business decisions, while formal legal opinions remain the responsibility of qualified specialists.",
+          "I am particularly interested in premium and luxury physical products, especially those that combine thoughtful design with robotics, IoT or AI. I care about materials, proportions and everyday use as well as connectivity and commercial viability. My role is in product and business development rather than electronics design, and I also work with companies whose products are entirely digital.",
+          "Across these projects, I have often worked with people whose expertise is different from mine. Understanding enough of their work to ask useful questions, weigh the trade-offs and take responsibility for a decision has been a large part of my job."
+        ],
+        "links": [
+          {
+            "label": "Product-to-Market Reset",
+            "href": "/services/product-to-market-reset"
+          },
+          {
+            "label": "Interim leadership",
+            "href": "/services/interim-leadership"
+          },
+          {
+            "label": "Business & AI Workshop",
+            "href": "/services/business-ai-workshop"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "value": "15+",
+        "label": "Countries in the Robotex network",
+        "detail": "I helped grow the event franchise and robotics-education network with local partners, including in China, Colombia and India.",
+        "href": "/projects/robotex"
+      },
+      {
+        "value": "Exit",
+        "label": "Shipitwise → Speys",
+        "detail": "I returned to run the exit process into the Finnish company Speys, then continued with marketing and investor relations.",
+        "href": "/projects/shipitwise"
+      },
+      {
+        "value": "€1M+",
+        "label": "Six-month sales campaign",
+        "detail": "Our six-month sales campaign brought in over €1M to finance Supplain's supply-chain platform work. It was sales-based financing, rather than an equity investment round.",
+        "href": "/projects/wof-labs"
+      },
+      {
+        "value": "Milan",
+        "label": "D&G, Prada and Valentino",
+        "detail": "We hosted an innovation event with speakers from these brands to discuss technology and its use in established businesses.",
+        "href": "/projects/bananaconf"
+      }
+    ],
+    "competencies": [
+      {
+        "title": "Product strategy, planning and user experience",
+        "body": "I work out who will use a product, what they need it for and which problem is worth solving. I turn customer research and business requirements into a product brief and priorities, working through the choices with engineering and design. For a manufacturer's new product, that includes installation, everyday use and support."
+      },
+      {
+        "title": "Business models and offer development",
+        "body": "I examine who buys, who uses the product, what they value and what it costs to deliver. I compare pricing and options such as outright purchase, leasing or an attached service against customer needs and cost assumptions. A subscription can be useful where it fits the product and the way customers want to buy."
+      },
+      {
+        "title": "Go-to-market, marketing and distribution",
+        "body": "I help buyers understand a technical product and how it addresses their needs. My work includes websites, content, customer conversations and sales channels, as well as planning the marketing. With an executive team, I can work through a market test or improve an existing buying journey, starting with the offer and the customers it needs to reach."
+      },
+      {
+        "title": "Funding, investor relations and transaction support",
+        "body": "I have worked on crowdfunding, angel and VC discussions, sponsorship, sales-based financing and an exit process. I can prepare the business case, financial model and supporting material, accounting for costs, margins and cash needs. I consider regulatory questions with the relevant specialists; formal legal advice stays with them. I cannot guarantee financing."
+      },
+      {
+        "title": "International expansion and partnerships",
+        "body": "Robotex and my international commercial work taught me to understand what each partner needs from a relationship. I can research a market, clarify a partnership proposal and organise conversations with potential partners. I follow the work beyond the introduction, because establishing an active distribution channel takes more than having a contact."
+      },
+      {
+        "title": "Applied AI, semantic search and Agentic Commerce",
+        "body": "I assess AI against a specific task, the information available, access rights and responsibility for reviewing the result. Kiri and our own commerce operations inform how I approach knowledge search, AI-supported research and product information that customers' assistants might use. A workshop can help a team assess these options; deployment and visibility in external AI systems require further work and cannot be promised through the workshop."
+      },
+      {
+        "title": "Speaking, event production and representation",
+        "body": "I explain products and business decisions to customers, partners, investors and conference audiences. I have worked on international programmes, speaker recruitment and sponsorship. When representing a manufacturer or executive team, I take time to understand the technology and explain what it can do, including what is still in development."
+      },
+      {
+        "title": "Interim product, marketing or business leadership",
+        "body": "I can take responsibility for an agreed function, product line or overall business direction for a defined period. We establish authority and resources before I set priorities and coordinate the team. I contribute directly while bringing in specialists where needed. At handover, I leave a record of decisions, outstanding work, owners and the next priorities."
+      }
+    ],
+    "competenciesTitle": "The work I can take responsibility for",
+    "competenciesIntro": "An established company may need help with a particular product, its marketing or the leadership of a team. I agree the scope around that need. My wider experience helps me consider the business model when making a product decision, and understand the product when planning its marketing.",
+    "personalTitle": "Family, friends and time around a table",
+    "personalParagraphs": [
+      "Becoming a father in 2019 changed what I considered important. Before Scarlett was born, I wrote a list of 100 things I wanted us to play, build, learn and visit together. I wanted to make time for shared experiences and give her the chance to discover her own interests. My children and friends matter to me, and I want to spend time with them rather than hope there will be some left after work.",
+      "I have always enjoyed reading, writing, cooking and baking, and inviting people around a table. For a while, I let too much of that slip as I followed trends and kept too many projects going. Returning to books, home-cooked meals and time with people helped me enjoy everyday life again.",
+      "Over the years, I have played more than 200 different board games. My favourites include A Game of Thrones, Twilight Imperium, Tapestry, Terraforming Mars, Robinson Crusoe and Star Wars: X-Wing. Board games are one of my favourite ways to spend an evening with friends.",
+      "I read about business, biographies, technology and parenting. Writing helps me test whether I understand an idea or just like how it sounds. I still have ambitious plans, but I am less interested in judging a year only by meetings, flights or a company's next milestone. I also want to have fun and be present for the people I care about."
+    ],
+    "motto": "Dream, Risk, Have Fun, and Never Regret.",
+    "readingTitle": "A little more of how I think",
+    "readingIntro": "I have written through decisions, experiments, difficult endings and changes in everyday life. These essays go further into the business questions and personal lessons behind my work.",
+    "reading": [
+      {
+        "slug": "10-opportunities-emerged-after-shutting-down-shipitwise",
+        "reason": "What we had built, why we could not continue alone and the options that appeared after we said so publicly."
+      },
+      {
+        "slug": "how-to-do-better-marketing-outsource-vs-in-house",
+        "reason": "Why I see internal teams and outside partners as combinations to choose from, not competing ideologies—and why channel bias matters."
+      },
+      {
+        "slug": "what-i-learned-while-building-a-semantic-search-engine",
+        "reason": "A problem I felt personally, the product we explored and the pricing and differentiation questions that made us reconsider it."
+      },
+      {
+        "slug": "commerce-in-the-agentic-web",
+        "reason": "How discovery, product facts and value exchange change when AI assists the buyer—and what that means for a real commerce business."
+      },
+      {
+        "slug": "my-personal-review-of-the-year-2025",
+        "reason": "The year I returned to reading, cooking, practical building and time with people. Its Perxify plans belong to that moment, before our October 2026 pause."
+      },
+      {
+        "slug": "100-things-to-do-with-our-daughter-before-she-gets-18-years-old",
+        "reason": "What I hoped to make space for as a parent: playing, making things and discovering the world together, without deciding a child's interests in advance."
+      }
+    ],
+    "pressTitle": "Conversations beyond my own writing",
+    "pressIntro": "My work and views have been part of conversations about robotics, industry, entrepreneurship and AI. Here are a few examples; the full press index brings together more interviews, coverage and published opinions.",
+    "press": [
+      {
+        "title": "Robotex – Estonian robotics education company – expanded to 15 countries, in less than a year",
+        "url": "https://www.koda.ee/en/news/robotex-estonian-robotics-education-company-expanded-15-countries-less-year",
+        "publisher": "Koda"
+      },
+      {
+        "title": "Eesti ettevõtjad ei oska ehitada maailma ulatuvaid brände",
+        "url": "https://www.toostusuudised.ee/uudised/2018/11/06/eesti-ettevotjad-ei-oska-ehitada-maailma-ulatuvaid-brande",
+        "publisher": "Tööstusuudised"
+      },
+      {
+        "title": "Shipitwise ei pruugi tegevust lõpetada: pakkumisi tuleb uksest ja aknast",
+        "url": "https://geenius.delfi.ee/artikkel/120511434/shipitwise-ei-pruugi-tegevust-lopetada-pakkumisi-tuleb-uksest-ja-aknast",
+        "publisher": "Geenius"
+      },
+      {
+        "title": "Sander Gansen: tehisaru võtab töö ära inimestelt, kes on ämbrid lekkiva katuse all",
+        "url": "https://arileht.delfi.ee/artikkel/120621369/sander-gansen-tehisaru-votab-too-ara-inimestelt-kes-on-ambrid-lekkiva-katuse-all",
+        "publisher": "Delfi Ärileht"
+      }
+    ],
+    "closingTitle": "Do you have a question to work through?",
+    "closingBody": "Tell me about the product, business decision or leadership responsibility you need help with. We can discuss the scope, people and time available, then decide whether a focused assignment, interim role or prepared workshop would be useful."
+  },
+  "et": {
+    "eyebrow": "Minust",
+    "title": "Tegelen tootearenduse, turunduse ja ärijuhtimisega.",
+    "intro": "Olen Eesti ettevõtja, kelle kogemus hõlmab tootearendust, turundust, ärijuhtimist ja rakenduslikku AI-d. Töötan tegutsevate ettevõtete juhtidega piiritletud ülesannete, ajutise juhtimise ning ettevalmistatud äri- ja AI-töötubade raames. Olen harjunud vastutama äri tervikpildi eest ning tegema ka vajalikku uurimis-, analüüsi- ja kirjutamistööd.",
+    "biographyEyebrow": "Minu kogemus",
+    "biographyTitle": "Toodete, meeskondade ja ettevõtete arendamine",
+    "sections": [
+      {
+        "id": "curiosity-to-commerce",
+        "title": "Varased huvid ja Shipitwise",
+        "paragraphs": [
+          "Hakkasin blogima ja e-kaubanduse võimalusi uurima 2007. aastal. Kirjutamine aitas mõtteid läbi töötada, tehnoloogiahuvi tuli osaliselt minu vanavanaisalt, kes oli iseseisev leiutaja. Hea füüsikaõpetaja tegi teaduse nii huvitavaks, et kaalusin selle õppimist ülikoolis. See uudishimu on mind saatnud kogu tööelu.",
+          "2015. aastal käisin San Mateos Draper Universitys ja liitusin Shipitwise'iga. Aitasin ettevõtte Startup Wise Guysi programmi ning võtsin enda peale turunduse. Minu isa ja teised asutajad tundsid transpordiprobleemi oma kogemusest. Teenindasime esimest kolmekümmet klienti veebivormi kaudu, enne kui meil oli tarkvaratoode.",
+          "Hiljem ehitasime tööriistad, mis ühendasid vedajad üheks veoahelaks. Mina tegelesin turunduse, partnerluste ja ühisrahastusega, insenerid hinnastusloogikaga. Suuremad kliendimaksed ei parandanud tingimata marginaale ega toonud korduvoste. Pärast tegevuse peatamist 2019. aastal tulin tagasi vedama müügiprotsessi Soome ettevõttele Speys ning jätkasin turunduse ja investorsuhetega. Tehnoloogial oli väärtus, kuid selle edasiarendamiseks vajasime teist ettevõtet. See kogemus pani mind toote potentsiaali kõrval põhjalikumalt hindama ka selle majanduslikku tasuvust."
+        ],
+        "links": [
+          {
+            "label": "Shipitwise ja Speys",
+            "href": "/projects/shipitwise"
+          }
+        ]
+      },
+      {
+        "id": "growing-through-local-partners",
+        "title": "Robotex ja rahvusvahelised partnerlused",
+        "paragraphs": [
+          "Liitusin Robotexiga rahvusvahelise juhina ja hiljem sai minust nõukogu esimees. See oli juba pika ajalooga robootikafestival, mille olid üles ehitanud ülikoolid, tudengid ja paljud teised. Tegelesin rahvusvahelise tutvustamise ja partnerlustega ning aitasin kasvatada frantsiisi ja robootikahariduse võrgustiku enam kui 15 riiki, sealhulgas Hiinasse, Colombiasse ja Indiasse. Suur osa kasvust sõltus kohalikest korraldajatest, kes tundsid oma koole, kogukondi ja partnereid.",
+          "Tallinnas tõime kokku võistlused, töötoad, tehnoloogiaettevõtted ja konverentsi. Mulle meeldis olla riistvara arendavate inimeste keskel ja anda peredele võimalus seda proovida. Festival võis tutvustada lapsele robootikat ning pakkuda valdkonna inimestele võimalust oma töö üle arutada.",
+          "Surusin ka liiga jõuliselt Robotexi iduettevõtete arendamise suunda. Selle hariduslikku rolli mõisteti juba hästi ning minu laiem ambitsioon hakkas seda arusaama segama. Otsustasime keskenduda haridusele ja mina taandusin igapäevasest juhtimisest. Õppisin enne olemasoleva organisatsiooni rolli laiendamist rohkem arvestama selle eesmärgi ja tugevustega."
+        ],
+        "links": [
+          {
+            "label": "Robotex",
+            "href": "/projects/robotex"
+          }
+        ]
+      },
+      {
+        "id": "marketing-close-to-product",
+        "title": "Springrise ja praktiline turundusjuhtimine",
+        "paragraphs": [
+          "Juhtisime Lelega Springrise'i aastatel 2019–2022. Juhtivpartneri, ajutise turundusjuhi ja meeskonnajuhina töötasin enam kui 20 ettevõttega tootmises, tehnoloogias, finantsvaldkonnas ning teistes sektorites. Töö hõlmas nii ärimudeleid ja turundusstrateegiat kui ka kirjutamist, veebilehti, digikanaleid ja igapäevast juhtimist. Jätkasime tööd ajal, mil WOF Labs hoogu kogus, ning lõpetasime seejärel agentuuri tegevuse, et sellele keskenduda.",
+          "Tech Groupiga eristasime selgemalt masinaehitust ja tehaseautomaatikat. Krakuliga töötasime IoT ja autonoomsete tehnoloogiate positsioneerimise, tehniliste artiklite ning kliendilugudega. Punk Finance, Monestro ja Cachet tõid töösse laenamise, investeerimise ning kindlustuse; Flowit ja Worksup lisasid tarkvara ja äriteenuste kogemust. Mulle meeldis tehnilistesse üksikasjadesse süveneda, et osata ostjale selgitada probleemi, alternatiive ja vastutust.",
+          "Olen teinud turundust ise, loonud meeskondi ja töötanud väliste spetsialistidega. Sobiv tööjaotus sõltub ettevõttest ja olemasolevatest inimestest ning partneri lemmikkanal ei pruugi olla see, mida kliendid kasutavad. Puuduv sisend ja venivad kinnitused maksid sageli aega, mistõttu hakkasin täpsemalt kokku leppima, kes millise töö eest vastutab. Ka ajutise juhina jätkasin kirjutamist, analüüsimist ja üksikasjade läbimõtlemist koos meeskonnaga."
+        ],
+        "links": [
+          {
+            "label": "Springrise",
+            "href": "/projects/springrise"
+          }
+        ]
+      },
+      {
+        "id": "ai-with-a-job-to-do",
+        "title": "Kiri ja semantiline otsing",
+        "paragraphs": [
+          "2020. aasta kevadel, enne GPT-3 väljakuulutamist, hakkasin uurima semantilist otsingut. Keerulised kaustad ja teadmistebaaside koopiad tekitasid frustratsiooni: tahtsin leida infot ka teise inimese kasutatud täpset märksõna teadmata. Kiris vedasin uuringuid, müüki ja igapäevast tegevust koos nelja insenerist kaasasutajaga. Ehitasime esmase toote, katsetasime seda väikese beetarühmaga ning tutvustasime Eesti valitsusele ja Tele2-le. Klientide juures juurutamiseni me ei jõudnud.",
+          "Intervjuud konsultantide, finantsvaldkonna inimeste ja juristidega näitasid, kui olulised on ligipääsuõigused ja turvalisus. Osa ostjaid sai mujal piisavalt hea tulemuse ka märksa odavamalt. Meil oli raske eristuda ning meeskonna eelistatud masinõppeülesanne ei vastanud päris sellele otsinguprobleemile, millele kliendid lahendust vajasid. Lõpuks lõpetasime ettevõtmise.",
+          "Kiri kujundas seda, kuidas rakenduslikku AI-d hindan. Tahan mõista, millist ülesannet see parandab, millist infot vajab ja kes tulemust kontrollib. Sageli sobib AI funktsiooniks tootes, mida inimestel juba vaja on. Kasulik demo annab võimaluse katsetada, kuid ikkagi tuleb välja selgitada, kas kliendid maksavad ja kas lahendus töötab igapäevases kasutuses usaldusväärselt."
+        ],
+        "links": [
+          {
+            "label": "Kiri",
+            "href": "/projects/kiri"
+          }
+        ]
+      },
+      {
+        "id": "funding-is-not-the-finish",
+        "title": "WOF Labs, Supplain ja BananaConf",
+        "paragraphs": [
+          "WOF Labsis kujunes DeShipist Supplain, lahendus ettevõtetevaheliseks tarneahelainfo vahetamiseks olemasolevaid süsteeme välja vahetamata. World of Freight tõi kokku kogukonna ja NFT-müügi, millega arendust rahastasime. Kuuekuuline müügikampaania tõi selle töö jaoks sisse üle miljoni euro. See oli müügipõhine rahastus, mitte osaluse eest tehtud investeerimisvoor. Tegime valmis mängud, uuringud, arhitektuuri ja esialgse taristu, kuid Supplain jäi lõpetamata.",
+          "Lasin mängudel, protokollil ja üritustel konkureerida samade inimeste ning raha pärast. Kuigi ideed olid seotud, vajas igaüks oma vastutajaid ja piisavalt ressursse töö lõpetamiseks. Parandasime fookust liiga hilja. NFT Tallinn jätkas hiljem eraldi BananaConfina, kus tegelesin esinejate, sponsorluse ja partnerlustega. Milanos korraldasime ka innovatsiooniürituse D&G, Prada ja Valentino esindajatega.",
+          "Üritused lõppesid pärast 2025. aasta maid. Hindan tekkinud suhteid, kuigi osalejate arv üksi ei muutnud äri kestlikuks. Mitmed tuntud brändid küsisid, mida nad saaksid päriselt kasutada, ja pöördusid meie juurde tagasi, kui tehnoloogiapakkujad suunda muutsid. Need vestlused aitasid kujundada Perxifyt ning mõista paremini, millised küsimused jäid pärast üritust lahendamata."
+        ],
+        "links": [
+          {
+            "label": "WOF Labs ja Supplain",
+            "href": "/projects/wof-labs"
+          },
+          {
+            "label": "BananaConf",
+            "href": "/projects/bananaconf"
+          }
+        ]
+      },
+      {
+        "id": "commerce-beyond-the-storefront",
+        "title": "Perxify ja oma raamatuturuplatsi pidamine",
+        "paragraphs": [
+          "Alustasime Alvar Laignaga Perxify arendamist 2024. aasta alguses, esmalt lojaalsusprogrammide jaoks. Klientide soovid näitasid, kui palju sõltub nende programmide ümber olevast kataloogist, kontodest, tellimustest ja tarnest. Mina vedasin äri- ja tootesuunda, Alvar arhitektuuri ning arendust. Ehitasime API-põhise kaubandustaristu ja alustasime 2025. aasta kevadel oma raamatuturuplatsi Raamatuhai ehk BooksSharki arendamist.",
+          "2025. aasta detsembriks töötas Raamatuhai juba meie enda taristul. Kasutasime AI-d kataloogiandmete täiendamiseks, duplikaatide eemaldamiseks ja erandite käsitlemiseks ning päris tehingutes olid kasutusel Stripe Connected Accounts ja DPD. Turuplatsil sai lisada kuulutusi triipkoodi ja foto abil, kasutada hinnasoovitusi ning koondada pakkumisi. Ostu vormistamisel ühendasime ühe müüja raamatud üheks saadetiseks. Tegelesime ka maksete, väljamaksete, tagastuste ja ostjate abistamisega. AI võis teose tuvastada, kuid müüja pidi konkreetse eksemplari üle vaatama.",
+          "Pöördusime investorite poole esimest korda 2024. aasta septembris ja meile soovitati tagasi tulla kahe kliendiga. Töötasime selle nimel, kuid üks suur potentsiaalne klient pidi kevadel rahapuuduse tõttu loobuma. Seejärel hakkasime ehitama Raamatuhai platvormi. Pärast selle käivitamist alustasime 2026. aasta jaanuaris uuesti rahastuse otsimist ning tegelesime sellega kaheksa kuud välist raha kaasamata. Kolmest võimalikust rahastajast üks loobus, teine kaotas raha halbades investeeringutes ja kolmas pidi otsuse 2027. aastasse lükkama.",
+          "Olime arendust oma vahenditest rahastanud alates 2024. aastast ega saanud klientidele kohustusi võtta enne, kui välisrahastus kataks vähemalt kuue kuu tegevuskulud. 2026. aasta oktoobris peatasime aktiivse arenduse ja alustasime BooksSharki sulgemist. Perxify ettevõttena on alles. Jaanuari müügipakkumine hõlmas terviklikke e-poode, turuplatse ja lojaalsusprogramme; mais keskendusime API-de kaudu müümisele. Augusti lõpuks olime kokku leppinud Codexi, Stocki, Insightsi ja Hugo ning tootja e-poe pakkumise, kuid selle käivitamiseni me ei jõudnud.",
+          "Olin liiga kannatlik rahastusvestlustega, mis liikusid edasi ilma raha laekumiseta. Näen endiselt väärtust agentses kaubanduses, kus AI aitab inimestel tooteid leida, võrrelda ja osta. Turuplatsi pidamine aitas mul palju paremini mõista, milliseid tooteandmeid, hindu, saadavusinfot ja tuge vajavad nii inimesed kui ka nende abilised. Need üksikasjad nõuavad tähelepanu olenemata sellest, kuidas ostja ostuni jõuab."
+        ],
+        "links": [
+          {
+            "label": "Perxify",
+            "href": "/projects/perxify"
+          },
+          {
+            "label": "Raamatuhai / BooksShark",
+            "href": "/projects/raamatuhai"
+          }
+        ]
+      },
+      {
+        "id": "context-before-commitment",
+        "title": "Õigus, regulatsioonid ja füüsilised tooted",
+        "paragraphs": [
+          "Õppisin Tartu Ülikoolis õigust aastatel 2013–2016. Varasem väitlemine, väitlemise õpetamine ja hariduspoliitikaga tegelemine aitasid õppida keerulisi küsimusi uurima ning oma põhjendusi selgitama. Eesti Web3 Koja juhatuse liikmena olen tegelenud MiCA ja AI Actiga ning minu laiemad regulatiivsed uuringud hõlmavad GDPRi ja PPWRi. Kasutan neid teadmisi toote- ja äriotsustes, ametlikud õigusarvamused jäävad pädevate spetsialistide vastutuseks.",
+          "Eriti huvitavad mind kvaliteetsed ja luksuslikud füüsilised tooted, mis ühendavad läbimõeldud disaini robootika, IoT või AI-ga. Pean materjale, proportsioone ja igapäevast kasutamist sama oluliseks kui ühenduvust ja majanduslikku tasuvust. Minu roll on toote- ja äriarenduses, mitte elektroonika projekteerimises. Töötan ka ettevõtetega, mille tooted on täielikult digitaalsed.",
+          "Nendes projektides olen sageli töötanud inimestega, kelle eriala erineb minu omast. Suur osa minu tööst on olnud nende valdkonda piisavalt mõista, et osata küsida, valikuid kaaluda ja otsuse eest vastutada."
+        ],
+        "links": [
+          {
+            "label": "Toote ja turu fookusülesanne",
+            "href": "/services/product-to-market-reset"
+          },
+          {
+            "label": "Ajutine juhtimine",
+            "href": "/services/interim-leadership"
+          },
+          {
+            "label": "Äri- ja AI-töötuba",
+            "href": "/services/business-ai-workshop"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "value": "15+",
+        "label": "Riiki Robotexi võrgustikus",
+        "detail": "Aitasin kasvatada ürituse frantsiisi ja robootikahariduse võrgustikku koos kohalike partneritega, sealhulgas Hiinas, Colombias ja Indias.",
+        "href": "/projects/robotex"
+      },
+      {
+        "value": "Müük",
+        "label": "Shipitwise → Speys",
+        "detail": "Tulin tagasi vedama müügiprotsessi Soome ettevõttele Speys ning jätkasin turunduse ja investorsuhetega.",
+        "href": "/projects/shipitwise"
+      },
+      {
+        "value": "€1M+",
+        "label": "Kuuekuuline müügikampaania",
+        "detail": "Kuuekuuline müügikampaania tõi sisse üle miljoni euro Supplaini tarneahelaplatvormi arendamiseks. Rahastasime tööd müügiga, mitte osaluse eest kaasatud investeeringuga.",
+        "href": "/projects/wof-labs"
+      },
+      {
+        "value": "Milano",
+        "label": "D&G, Prada ja Valentino",
+        "detail": "Korraldasime nende brändide esindajatega innovatsiooniürituse, et arutada tehnoloogiat ja selle kasutamist tegutsevates ettevõtetes.",
+        "href": "/projects/bananaconf"
+      }
+    ],
+    "competencies": [
+      {
+        "title": "Tootestrateegia, planeerimine ja kasutajakogemus",
+        "body": "Selgitan välja, kes toodet kasutab, milleks seda vajab ja milline probleem tasub lahendada. Vormistan kliendiuuringud ja ärilised vajadused toote lähteülesandeks ning prioriteetideks, arutades valikuid koos inseneride ja disaineritega. Tootja uue toote puhul kuuluvad sinna ka paigaldus, igapäevane kasutamine ja tugi."
+      },
+      {
+        "title": "Ärimudelid ja pakkumise kujundamine",
+        "body": "Uurin, kes ostab, kes toodet kasutab, mida väärtustatakse ja kui palju pakkumise täitmine maksab. Võrdlen hinnastust ning väljaostu, renti või kaasnevat teenust klientide vajaduste ja kulueeldustega. Tellimusmudel võib olla kasulik, kui see sobib toote ja klientide ostueelistustega."
+      },
+      {
+        "title": "Turule minek, turundus ja müügikanalid",
+        "body": "Aitan ostjal mõista tehnilist toodet ja seda, kuidas see tema vajadustele vastab. Lisaks turunduse planeerimisele tegelen veebilehtede, sisu, kliendivestluste ja müügikanalitega. Koos juhtkonnaga saan läbi töötada turukatse või parandada olemasolevat ostuteekonda, alustades pakkumisest ja klientidest, kelleni see peab jõudma."
+      },
+      {
+        "title": "Rahastus, investorsuhted ja tehingute toetamine",
+        "body": "Olen tegelenud ühisrahastuse, ingel- ja riskikapitaliinvestoritega peetud vestluste, sponsorluse, müügipõhise rahastamise ning ettevõtte müügiprotsessiga. Saan koostada ärilise põhjenduse, finantsmudeli ja toetavad materjalid, arvestades kulusid, marginaale ja rahavajadust. Regulatiivseid küsimusi kaalun koos vastava ala spetsialistidega, kellele jääb ka ametlik õigusnõu. Rahastuse saamist ma ei garanteeri."
+      },
+      {
+        "title": "Rahvusvaheline laienemine ja partnerlused",
+        "body": "Robotex ja rahvusvaheline äritöö õpetasid mõistma, mida iga partner koostöölt vajab. Saan uurida turgu, täpsustada koostööettepanekut ning korraldada vestlusi võimalike partneritega. Tegelen ka tutvustusele järgneva tööga, sest aktiivse müügikanali loomiseks on vaja enamat kui kontakti."
+      },
+      {
+        "title": "Rakenduslik AI, semantiline otsing ja agentne kaubandus",
+        "body": "Hindan AI-d konkreetse ülesande, olemasoleva info, ligipääsuõiguste ja tulemuse kontrollimise vastutuse põhjal. Kiri ja meie enda kaubanduskogemus aitavad mul läheneda teadmiste otsingule, AI toel tehtavatele uuringutele ning tooteinfole, mida klientide abilised võiksid kasutada. Töötuba aitab neid võimalusi hinnata; juurutamine ja nähtavus välistes AI-süsteemides vajavad lisatööd ning neid ei saa töötoa raames lubada."
+      },
+      {
+        "title": "Esinemine, ürituste korraldamine ja esindamine",
+        "body": "Selgitan tooteid ja äriotsuseid klientidele, partneritele, investoritele ning konverentsipublikule. Olen töötanud rahvusvaheliste programmide, esinejate kaasamise ja sponsorlusega. Tootjat või juhtkonda esindades süvenen tehnoloogiasse ning selgitan, mida see suudab ja mis on veel arenduses."
+      },
+      {
+        "title": "Ajutine toote-, turundus- või ärijuhtimine",
+        "body": "Võin võtta määratud perioodiks vastutuse kokkulepitud valdkonna, tooteliini või üldise ärisuuna eest. Lepime kokku volitused ja ressursid, seejärel sean prioriteedid ning koordineerin meeskonda. Panustan ise ja kaasan vajadusel spetsialiste. Üleandmisel jätan ülevaate otsustest, pooleliolevast tööst, vastutajatest ja järgmistest prioriteetidest."
+      }
+    ],
+    "competenciesTitle": "Töö, mille eest saan vastutada",
+    "competenciesIntro": "Tegutsev ettevõte võib vajada abi konkreetse toote, selle turunduse või meeskonna juhtimisega. Lepin töö ulatuse kokku selle vajaduse järgi. Laiem kogemus aitab mul tooteotsuses arvestada ärimudeliga ning turundust kavandades toodet paremini mõista.",
+    "personalTitle": "Pere, sõbrad ja ühised õhtud laua ümber",
+    "personalParagraphs": [
+      "Isaks saamine 2019. aastal muutis seda, mida oluliseks pidasin. Enne Scarletti sündi kirjutasin üles sada asja, mida tahaksin temaga koos mängida, ehitada, õppida ja külastada. Tahtsin võtta aega ühisteks kogemusteks ja anda talle võimaluse oma huvisid avastada. Minu lapsed ja sõbrad on mulle olulised ning tahan nendega aega veeta, selle asemel et loota töö kõrvalt üle jäävale ajale.",
+      "Olen alati nautinud lugemist, kirjutamist, kokkamist ja küpsetamist ning inimeste külla kutsumist. Mõnda aega jäi suur osa sellest kõrvale, sest järgisin trende ja hoidsin korraga liiga paljusid projekte käigus. Raamatute, koduste toitude ja inimestega veedetud aja juurde naasmine aitas mul jälle igapäevaelust rohkem rõõmu tunda.",
+      "Olen aastate jooksul mänginud üle 200 erineva lauamängu. Minu lemmikute hulka kuuluvad A Game of Thrones, Twilight Imperium, Tapestry, Terraforming Mars, Robinson Crusoe ja Star Wars: X-Wing. Lauamängud on üks mu lemmikviise sõpradega õhtut veeta.",
+      "Loen ärist, elulugudest, tehnoloogiast ja lapsevanemaks olemisest. Kirjutamine aitab kontrollida, kas ma mõttest aru saan või meeldib mulle lihtsalt selle kõla. Ambitsioonikad plaanid on mul endiselt, kuid ma ei taha head aastat hinnata ainult kohtumiste, lendude või ettevõtte järgmise verstaposti järgi. Tahan ka lõbutseda ja olla olemas inimestele, kellest hoolin."
+    ],
+    "motto": "Dream, Risk, Have Fun, and Never Regret.",
+    "readingTitle": "Veel veidi sellest, kuidas mõtlen",
+    "readingIntro": "Olen kirjutanud otsustest, katsetest, keerulistest lõpetamistest ning muutustest igapäevaelus. Need lood avavad põhjalikumalt minu töö taga olevaid ärilisi küsimusi ja isiklikke õppetunde.",
+    "reading": [
+      {
+        "slug": "10-opportunities-emerged-after-shutting-down-shipitwise",
+        "reason": "Müügiprotsessi ebakindel vahepeatus: mida olime ehitanud, miks üksi lõpuni ei jõudnud ja millised võimalused pärast avalikku peatamisteadet tekkisid."
+      },
+      {
+        "slug": "how-to-do-better-marketing-outsource-vs-in-house",
+        "reason": "Miks näen oma tiimi ja väliseid partnereid võimalike kombinatsioonidena, mitte vastandlike põhimõtetena, ning miks tasub märgata kanalieelistusest tulenevat kallutatust."
+      },
+      {
+        "slug": "what-i-learned-while-building-a-semantic-search-engine",
+        "reason": "Isiklikult kogetud probleem, uuritud tooteidee ning hinna ja eristumise küsimused, mis sundisid meid plaani ümber hindama."
+      },
+      {
+        "slug": "commerce-in-the-agentic-web",
+        "reason": "Kuidas muutuvad toodete leidmine, tooteandmed ja väärtuse vahetamine, kui ostjat aitab AI, ning mida see tähendab päris kaubandusettevõttele."
+      },
+      {
+        "slug": "my-personal-review-of-the-year-2025",
+        "reason": "Aasta, mil tulin tagasi lugemise, kokkamise, praktilise ehitamise ja inimestega koos veedetud aja juurde. Perxify plaanid kuuluvad sellesse hetke, enne 2026. aasta oktoobri pausi."
+      },
+      {
+        "slug": "100-things-to-do-with-our-daughter-before-she-gets-18-years-old",
+        "reason": "Millele tahtsin lapsevanemana ruumi teha: koos mängimisele, ehitamisele ja maailma avastamisele, lapse huve ette ära määramata."
+      }
+    ],
+    "pressTitle": "Vestlused väljaspool minu enda blogi",
+    "pressIntro": "Minu töö ja mõtted on jõudnud aruteludesse robootikast, tööstusest, ettevõtlusest ja AI-st. Siin on mõned näited; täielik pressiülevaade koondab rohkem intervjuusid, kajastusi ja avaldatud arvamusi.",
+    "press": [
+      {
+        "title": "Robotex – Estonian robotics education company – expanded to 15 countries, in less than a year",
+        "url": "https://www.koda.ee/en/news/robotex-estonian-robotics-education-company-expanded-15-countries-less-year",
+        "publisher": "Koda"
+      },
+      {
+        "title": "Eesti ettevõtjad ei oska ehitada maailma ulatuvaid brände",
+        "url": "https://www.toostusuudised.ee/uudised/2018/11/06/eesti-ettevotjad-ei-oska-ehitada-maailma-ulatuvaid-brande",
+        "publisher": "Tööstusuudised"
+      },
+      {
+        "title": "Shipitwise ei pruugi tegevust lõpetada: pakkumisi tuleb uksest ja aknast",
+        "url": "https://geenius.delfi.ee/artikkel/120511434/shipitwise-ei-pruugi-tegevust-lopetada-pakkumisi-tuleb-uksest-ja-aknast",
+        "publisher": "Geenius"
+      },
+      {
+        "title": "Sander Gansen: tehisaru võtab töö ära inimestelt, kes on ämbrid lekkiva katuse all",
+        "url": "https://arileht.delfi.ee/artikkel/120621369/sander-gansen-tehisaru-votab-too-ara-inimestelt-kes-on-ambrid-lekkiva-katuse-all",
+        "publisher": "Delfi Ärileht"
+      }
+    ],
+    "closingTitle": "Kas teil on küsimus, mida koos läbi töötada?",
+    "closingBody": "Kirjeldage toodet, äriotsust või juhtimisülesannet, mille puhul abi vajate. Saame arutada töö ulatust, inimesi ja olemasolevat aega ning otsustada, kas piiritletud ülesanne, ajutine juhtimisroll või ettevalmistatud töötuba oleks kasulik."
+  }
+}

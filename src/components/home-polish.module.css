@@ -1,0 +1,46 @@
+.signalPreview { min-width: 0; border: 1px solid #ffffff40; border-radius: 6px; padding: 1.8rem; background: #ffffff05; }
+.signalSteps { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; }
+.signalSteps li { display: grid; grid-template-columns: 2.4rem minmax(0,1fr); align-items: start; gap: .8rem; }
+.signalSteps li > span { color: var(--pink); font-size: .75rem; padding-top: .3rem; }
+.signalSteps a { display: block; border-bottom: 1px solid #ffffff30; padding-bottom: .9rem; font-size: 1.05rem; line-height: 1.5; text-decoration: none; color: var(--paper); }
+.signalSteps a:hover { color: var(--pink); }
+.signalSteps a:focus-visible { outline: 2px solid var(--pink); outline-offset: 5px; }
+.signalNote { font-size: .82rem; line-height: 1.75; color: #c7d1d8; margin-bottom: 0; }
+.workContext { max-width: 75ch; line-height: 1.75; margin: -1rem 0 2rem; color: var(--muted); }
+.workContext a { color: var(--wine); }
+.readingImage { width: 100%; height: 190px; object-fit: contain; background: var(--beige); border-radius: 4px; margin-bottom: 1.2rem; }
+.readingCard { min-width: 0; display: flex; flex-direction: column; }
+.readingCard :global(.text-link) { margin-top: auto; }
+.readingLinks { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; margin-top: 1.8rem; font-size: .88rem; }
+.heroAbout { margin-top: 1rem; font-size: .82rem; color: var(--paper); }
+.heroAbout a { color: inherit; }
+@media(max-width:700px) { .signalPreview { padding: 1.35rem; } .signalSteps a { font-size: .96rem; } .readingImage { height: 210px; } }
+
+@media (max-width: 700px) {
+  .heroActions:global(.hero-actions) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    align-items: stretch;
+    width: 100%;
+  }
+  .heroActions:global(.hero-actions) > :global(a.button) {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 52px;
+    padding: 14px 18px;
+    font-size: .84rem;
+    line-height: 1.4;
+    text-align: center;
+    white-space: normal;
+  }
+  .heroAudience:global(.hero-caption) {
+    display: block;
+    margin: 20px 0 0;
+    font-size: .72rem;
+    line-height: 1.55;
+    letter-spacing: 0;
+  }
+  .heroAbout { margin-top: 10px; font-size: .76rem; line-height: 1.5; }
+}
