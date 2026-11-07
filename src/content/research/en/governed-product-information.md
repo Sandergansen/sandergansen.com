@@ -22,13 +22,13 @@ imageDarkBackground: false
 
 A furniture finish is not merely a colour name. It is associated with a product family, a supplier, textures, image assets, markets and approved combinations. When three regional SKU records describe the same underlying material differently, a buyer, dealer or assistant can receive a plausible but inconsistent answer. Faster writing does not resolve which record is correct.
 
-Akeneo’s Steelcase customer story describes spreadsheet-based surface-material work, manual image and texture associations, and three regional records per SKU. O2 Commerce led the Product Cloud implementation, configured Supplier Data Manager, automated asset linking and aligned taxonomy and governance across internal and external users. The operating changes—not an isolated model prompt—are the useful executive lesson. [Read the source case](https://www.akeneo.com/customer-story/steelcase/).
+Akeneo’s Steelcase customer story describes spreadsheet-based surface-material work, manual image and texture associations, and three regional records per SKU. O2 Commerce led the Product Cloud implementation, configured Supplier Data Manager, automated asset linking and aligned taxonomy and governance across internal and external users. The operating changes - not an isolated model prompt - are the useful executive lesson. [Read the source case](https://www.akeneo.com/customer-story/steelcase/).
 
 ## Keep each reported result in its own unit
 
 The case reports annual supplier-data loading falling from 33.36 to 12.14 hours, described as a 62% reduction. Time per product family fell from 22 to 8 minutes, described as 63.64%. Product-release work fell from 16.68 to 6.07 hours per release.
 
-These are provider-published operational outcomes. The source does not give a measurement period, sample count, control or independent audit. Annual load hours are not hours saved every week. Product-release time is not customer conversion, and a reduction in one task cannot be extrapolated across an entire department. The case is useful precisely because the tasks are specific enough to discuss—not because it proves a universal revenue improvement.
+These are provider-published operational outcomes. The source does not give a measurement period, sample count, control or independent audit. Annual load hours are not hours saved every week. Product-release time is not customer conversion, and a reduction in one task cannot be extrapolated across an entire department. The case is useful precisely because the tasks are specific enough to discuss - not because it proves a universal revenue improvement.
 
 ## One source of truth is often the wrong slogan
 

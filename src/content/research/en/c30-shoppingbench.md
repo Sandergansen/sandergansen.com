@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c30-shoppingbench.webp"
-imageAlt: "ShoppingBench — organisation mark from arxiv.org"
+imageAlt: "ShoppingBench - organisation mark from arxiv.org"
 imageWidth: 800
 imageHeight: 360
 imageSourceUrl: "https://arxiv.org/html/2508.04266v4"
@@ -56,9 +56,9 @@ The public repository improves inspectability and includes the corpus, tests and
 
 ## Sources and next reading
 
-- [Official ShoppingBench repository](https://github.com/yjwjy/ShoppingBench) — public evaluator and data access path, not a hosted shopping agent.
-- [AAAI proceedings paper](https://ojs.aaai.org/index.php/AAAI/article/view/40640) — peer-reviewed paper and conference record.
-- [AAAI 2026 presentation page](https://underline.io/lecture/142684-shoppingbench-a-real-world-intent-grounded-shopping-benchmark-for-llm-based-agents) — presentation resource, not a deployed agent.
+- [Official ShoppingBench repository](https://github.com/yjwjy/ShoppingBench) - public evaluator and data access path, not a hosted shopping agent.
+- [AAAI proceedings paper](https://ojs.aaai.org/index.php/AAAI/article/view/40640) - peer-reviewed paper and conference record.
+- [AAAI 2026 presentation page](https://underline.io/lecture/142684-shoppingbench-a-real-world-intent-grounded-shopping-benchmark-for-llm-based-agents) - presentation resource, not a deployed agent.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

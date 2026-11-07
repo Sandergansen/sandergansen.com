@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f39-avoca.webp"
-imageAlt: "Avoca — organisation mark from www.avoca.ai"
+imageAlt: "Avoca - organisation mark from www.avoca.ai"
 imageWidth: 800
 imageHeight: 198
 imageSourceUrl: "https://www.avoca.ai/"

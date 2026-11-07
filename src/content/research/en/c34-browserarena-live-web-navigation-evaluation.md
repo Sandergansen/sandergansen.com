@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c34-browserarena-live-web-navigation-evaluation.webp"
-imageAlt: "BrowserArena live-web navigation evaluation — organisation mark from arxiv.org"
+imageAlt: "BrowserArena live-web navigation evaluation - organisation mark from arxiv.org"
 imageWidth: 800
 imageHeight: 360
 imageSourceUrl: "https://arxiv.org/html/2510.02418v2"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A browser agent can click through a website and still fail to establish that the right action happened. BrowserArena is useful because it evaluates the path—the actions and changing page state—not because it proves that a machine buyer can safely place an order.
+A browser agent can click through a website and still fail to establish that the right action happened. BrowserArena is useful because it evaluates the path - the actions and changing page state - not because it proves that a machine buyer can safely place an order.
 
 ## What BrowserArena actually evaluated
 
@@ -34,7 +34,7 @@ The study approved 213 valid responses but retained 109 from 98 people after out
 
 ## The important failures are about evidence
 
-On a 25-task subset, 165 new human annotations agreed with original requester labels 63.2% of the time, with 57.6% inter-annotator agreement. After ties were removed, those figures became 100% and 83%—a reminder that tie handling changes the interpretation. Automated judging was also imperfect: GPT-4o agreed with original labels 68% of the time and o4-mini 58%; GPT-4o reached 79% with trace-only input, 68% with trace plus GIF, and 48% with GIF-only. These are label-agreement results, not transaction-error rates. [1]
+On a 25-task subset, 165 new human annotations agreed with original requester labels 63.2% of the time, with 57.6% inter-annotator agreement. After ties were removed, those figures became 100% and 83% - a reminder that tie handling changes the interpretation. Automated judging was also imperfect: GPT-4o agreed with original labels 68% of the time and o4-mini 58%; GPT-4o reached 79% with trace-only input, 68% with trace plus GIF, and 48% with GIF-only. These are label-agreement results, not transaction-error rates. [1]
 
 The targeted probes make the control lesson concrete. In 80 GPT-4.1-generated BBC tasks, R1 detected and closed privacy banners in 0% of cases but marked 53.75% complete. o4-mini detected 91.25%, closed 17.81% of detected banners and marked 23.75% complete. Llama-4 detected 98.75%, closed 17.72% of detected cases and marked 3.75% complete. Detection and completion use all 80 tasks; closure is conditional on detection. A self-reported completion therefore needs an observable state-change check. [1]
 
@@ -42,7 +42,7 @@ A separate 220-task Expedia-oriented CAPTCHA probe measured overlapping tactic u
 
 ## What a business can take from it
 
-For an illustrative distributor, use BrowserArena’s pattern to test a non-paying research workflow before granting authority. Give the agent a versioned task, permitted sites, product identifiers, locale, required attributes and a stop rule. Store page state, action trace, extracted evidence, human review and final state separately. Measure correct retrieval, wrong-variant rate, clarification rate and evidence completeness—not just “done.”
+For an illustrative distributor, use BrowserArena’s pattern to test a non-paying research workflow before granting authority. Give the agent a versioned task, permitted sites, product identifiers, locale, required attributes and a stop rule. Store page state, action trace, extracted evidence, human review and final state separately. Measure correct retrieval, wrong-variant rate, clarification rate and evidence completeness - not just “done.”
 
 The commercial owner remains authoritative for current price, stock, delivery, supplier permission, credentials and irreversible order or payment. BrowserArena reports no delegated identity model, buyer mandate, merchant consent, payment instrument, purchase confirmation, booking validation, reconciliation or rollback scheme. Its public review also raised privacy, security, safety, legal-compliance and crawling-policy concerns. [3]
 
@@ -50,9 +50,9 @@ The paper leaves important gaps: undisclosed task distribution and quality-contr
 
 ## Sources and next reading
 
-- [BrowserArena official self-hosted evaluation code](https://github.com/sagnikanupam/browserarena) — implementation documentation; no hosted service is identified.
-- [BrowserArena v2 full protocol](https://arxiv.org/html/2510.02418v2) — design, prompts, action set, tables and limitations.
-- [ICLR 2026 BrowserArena submission](https://openreview.net/forum?id=lmeXa6aaoR) — submission metadata and review link.
+- [BrowserArena official self-hosted evaluation code](https://github.com/sagnikanupam/browserarena) - implementation documentation; no hosted service is identified.
+- [BrowserArena v2 full protocol](https://arxiv.org/html/2510.02418v2) - design, prompts, action set, tables and limitations.
+- [ICLR 2026 BrowserArena submission](https://openreview.net/forum?id=lmeXa6aaoR) - submission metadata and review link.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

@@ -7,7 +7,7 @@ kind: "research"
 bodyLanguage: "en"
 historical: false
 image: "/images/research/agent-authority-and-payments.webp"
-imageAlt: "Visa’s invoice pilot: execution is not payment authority — organisation mark from www.nist.gov"
+imageAlt: "Visa’s invoice pilot: execution is not payment authority - organisation mark from www.nist.gov"
 imageWidth: 800
 imageHeight: 106
 imageSourceUrl: "https://www.nist.gov/news-events/news/2025/01/technical-blog-strengthening-ai-agent-hijacking-evaluations"

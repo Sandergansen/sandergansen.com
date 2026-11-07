@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i20-fraunhofer-ipa-industrial-ai-validation-services.webp"
-imageAlt: "Fraunhofer IPA industrial AI validation services — organisation icon from www.ipa.fraunhofer.de"
+imageAlt: "Fraunhofer IPA industrial AI validation services - organisation icon from www.ipa.fraunhofer.de"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.ipa.fraunhofer.de/en/current-research/image-and-signal-processing/AI_for_quality_assurance_automation.html"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A bespoke manufacturer can have cameras, machine data and experienced inspectors yet still lack a reliable answer to a basic question: is this quality or process problem measurable well enough to automate? Fraunhofer IPA is an applied-research and test partner covering optical and three-dimensional inspection, sensor and machine-control data, feasibility studies, demonstrators and production integration—not a complete request-for-quote, pricing, contracting or invoicing platform. [1] [2]
+A bespoke manufacturer can have cameras, machine data and experienced inspectors yet still lack a reliable answer to a basic question: is this quality or process problem measurable well enough to automate? Fraunhofer IPA is an applied-research and test partner covering optical and three-dimensional inspection, sensor and machine-control data, feasibility studies, demonstrators and production integration - not a complete request-for-quote, pricing, contracting or invoicing platform. [1] [2]
 
 ## A bounded validation workflow
 

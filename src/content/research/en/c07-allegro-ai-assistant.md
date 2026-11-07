@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c07-allegro-ai-assistant.webp"
-imageAlt: "Allegro AI Assistant — organisation mark from media.allegro.pl"
+imageAlt: "Allegro AI Assistant - organisation mark from media.allegro.pl"
 imageWidth: 710
 imageHeight: 88
 imageSourceUrl: "https://media.allegro.pl/432990-odswiezona-aplikacja-allegro-juz-dostepna-pierwsi-allegrowicze-moga-testowac-wyszukiwanie-z-asystentem-ai"
@@ -36,7 +36,7 @@ The evidence draws a clear authority boundary. In May, Allegro described one-sel
 
 This makes the case useful precisely because it is narrower than “AI shopping.” It is deployed AI-assisted discovery with human-controlled transaction steps.
 
-## What the numbers do—and do not—show
+## What the numbers do - and do not - show
 
 Allegro’s 7 May release says more than 600,000 people made purchases with the Assistant during testing, then describes the same number as active users in the test phase. It gives no test window, eligible-user denominator, unique-user rule or purchase-attribution method. The figure is therefore an ambiguous company-reported test measure, not a conversion rate or proof of incremental orders. [2]
 
@@ -54,8 +54,8 @@ Start with a versioned query set drawn from real buyer language, including ambig
 
 ## Sources and next reading
 
-- [Allegro official mobile-app page](https://allegro.pl/kampania/aplikacja-mobilna) — consumer access channel; device, app version, region and account state may govern access.
-- [Allegro Sales Center](https://salescenter.allegro.com/) — separate merchant tool requiring an eligible seller account and sign-in.
+- [Allegro official mobile-app page](https://allegro.pl/kampania/aplikacja-mobilna) - consumer access channel; device, app version, region and account state may govern access.
+- [Allegro Sales Center](https://salescenter.allegro.com/) - separate merchant tool requiring an eligible seller account and sign-in.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

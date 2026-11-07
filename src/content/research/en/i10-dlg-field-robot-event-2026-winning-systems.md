@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i10-dlg-field-robot-event-2026-winning-systems.webp"
-imageAlt: "DLG Field Robot Event 2026 winning systems — organisation mark from www.dlg.org"
+imageAlt: "DLG Field Robot Event 2026 winning systems - organisation mark from www.dlg.org"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://www.dlg.org/en/detail/-field-robot-event-2026-winners-announced-international-FRE"
@@ -22,13 +22,13 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A farm robot can identify a plant and still fail if it cannot stay between rows, signal the finding, reach the right spot or recover safely. The 23rd DLG Field Robot Event tests that complete request-to-action loop in a maize field—while showing how far a competition result is from a buyer-ready product.
+A farm robot can identify a plant and still fail if it cannot stay between rows, signal the finding, reach the right spot or recover safely. The 23rd DLG Field Robot Event tests that complete request-to-action loop in a maize field - while showing how far a competition result is from a buyer-ready product.
 
 ## What the event actually tested
 
 From 16–18 June 2026 at DLG Feldtage in Bernburg, Germany, 16 university teams from 10 countries and 135 participants competed with self-built autonomous robots. DLG describes three days and 13 hours of in-field competition. Team Acorn, associated with Osnabrück University of Applied Sciences and the University of Osnabrück, finished first; Robatic Bullseye of Wageningen University was second and FREDT of TU Braunschweig third. [1] [5]
 
-The constructed test used maize rows, coloured disease markers, artificial insect stations and coloured soil spots. Most runs lasted three minutes. Tasks 1–4 equally determined the overall result: row navigation, unhealthy-plant detection, insect classification and soil-spot treatment. Task 5 freestyle was judged separately. Crop or marker damage was penalised, making this more than a software demonstration—but it was still a bounded event, not a multi-farm production trial. [2]
+The constructed test used maize rows, coloured disease markers, artificial insect stations and coloured soil spots. Most runs lasted three minutes. Tasks 1–4 equally determined the overall result: row navigation, unhealthy-plant detection, insect classification and soil-spot treatment. Task 5 freestyle was judged separately. Crop or marker damage was penalised, making this more than a software demonstration - but it was still a bounded event, not a multi-farm production trial. [2]
 
 ## Three autonomy trade-offs
 
@@ -38,7 +38,7 @@ The Osnabrück account adds that a second robot, Bcorn, carried a precision arm 
 
 Robatic Bullseye was a 40 × 130 × 75 cm, 65 kg platform with four-wheel drive, a stated maximum speed of 6 m/s, 40 cm turning radius, two lidars and two ZED 2i stereo cameras. FREDT’s Helios Evo was 35 × 69 × 40 cm and 30 kg, with four-wheel drive, all-wheel Ackermann steering, 3.5 m/s stated speed, dual-height lidar and RealSense cameras. Its public design emphasised fast reaction and row geometry. These are team-provided specifications; no independent uptime or per-task score sheet is published. [7] [8]
 
-## What the results do—and do not—show
+## What the results do - and do not - show
 
 The event supports a concrete integration lesson: performance depended on sensor placement and calibration, row following, detection or classification, visible or digital signalling, physical action and repeated testing. But the public record does not publish winner-versus-runner-up score margins, raw telemetry, crop-damage counts, confusion matrices or run-by-run variance.
 
@@ -46,7 +46,7 @@ A participant report provides a useful counterexample. LCASTOR finished joint ei
 
 ## An illustrative buyer-side test
 
-For an illustrative agricultural-equipment manufacturer, start with one crop, row geometry and intervention. Version the sensor, software and task rules; preserve the detection log and physical action; and define who can approve treatment or stop the machine. Test wet soil, glare, occlusion, battery limits, recovery and crop damage—not only the curated fixture.
+For an illustrative agricultural-equipment manufacturer, start with one crop, row geometry and intervention. Version the sensor, software and task rules; preserve the detection log and physical action; and define who can approve treatment or stop the machine. Test wet soil, glare, occlusion, battery limits, recovery and crop damage - not only the curated fixture.
 
 The authoritative decision remains with the agronomist, safety owner or farm operator, not the model. Measure repeatability, false actions, recovery time, uptime and agronomic effect separately. A robot that wins a three-minute task has demonstrated capability under those rules; it has not demonstrated price, serviceability, compliance, farmer willingness to pay, production deployment or return on investment.
 

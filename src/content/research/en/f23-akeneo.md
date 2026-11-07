@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f23-akeneo.webp"
-imageAlt: "Akeneo — organisation mark from www.akeneo.com"
+imageAlt: "Akeneo - organisation mark from www.akeneo.com"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://www.akeneo.com/press-release/press-release-akeneo-raises-46-million-to-expand-its-leadership-in-product-experience-management/"

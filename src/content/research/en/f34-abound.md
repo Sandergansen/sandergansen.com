@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f34-abound.webp"
-imageAlt: "Abound — source illustration from helloabound.com"
+imageAlt: "Abound - source illustration from helloabound.com"
 imageWidth: 1200
 imageHeight: 630
 imageSourceUrl: "https://helloabound.com/"
@@ -24,7 +24,7 @@ imageDarkBackground: true
 
 Independent retailers have traditionally found products through trade shows or representatives, while emerging brands struggled to reach retail buyers. Abound addressed that problem as a New York-headquartered, two-sided wholesale marketplace founded in 2019 by Niklas de la Motte, Bill Shope and Drew Sfugaras. It brought discovery, ordering, returns, payment terms and retailer–brand connection online. [1] [2] [5]
 
-## What Abound built—and what it did not
+## What Abound built - and what it did not
 
 Retailers searched curated consumer products and placed wholesale orders online; brands supplied catalog information and gained retail placements. Categories included baby and kids, beauty, food and drink, home and living, jewelry and accessories. The offer included wholesale prices advertised up to 50% below retail, free returns and Net 60 terms for some qualified retailers. Abound earned commission on sales. [1] [2] [5]
 
@@ -50,13 +50,13 @@ This is an illustrative application, not a reported Abound deployment. A distrib
 
 For custom industrial work, add capability, material and tolerance, released drawing revision, equipment and capacity, lead time and the distinction between an indicative estimate and an approved binding offer. Keep discovery separate from a sale: a found product is not a confirmed price, stock or authorised order. Measure wrong-item and stale-data rates, correction time, exception-review effort and downstream order accuracy rather than treating scale or funding as return on investment. Human owners remain authoritative for commercial terms, fulfilment commitments and consequential actions.
 
-Abound is therefore a historical case about marketplace data and channel workflow—not a live 2026 wholesale, artificial-intelligence discovery or industrial RFQ product. No named retailer or brand has a publicly disclosed, independently measured before/after result attributable to Abound, and no verified current pricing, application programming interface or repository remains available.
+Abound is therefore a historical case about marketplace data and channel workflow - not a live 2026 wholesale, artificial-intelligence discovery or industrial RFQ product. No named retailer or brand has a publicly disclosed, independently measured before/after result attributable to Abound, and no verified current pricing, application programming interface or repository remains available.
 
 ## Sources and next reading
 
-[Former Abound domain / current Carro Merchant Services](https://helloabound.com/) — public landing page only; the original Abound marketplace is not available there.
+[Former Abound domain / current Carro Merchant Services](https://helloabound.com/) - public landing page only; the original Abound marketplace is not available there.
 
-[Carro current platform](https://getcarro.com/) — public product information for current Carro, not a verified Abound application or price page.
+[Carro current platform](https://getcarro.com/) - public product information for current Carro, not a verified Abound application or price page.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

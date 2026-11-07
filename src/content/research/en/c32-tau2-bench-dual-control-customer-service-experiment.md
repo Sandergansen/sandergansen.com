@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c32-tau2-bench-dual-control-customer-service-experiment.webp"
-imageAlt: "tau2-bench dual-control customer-service experiment — organisation mark from arxiv.org"
+imageAlt: "tau2-bench dual-control customer-service experiment - organisation mark from arxiv.org"
 imageWidth: 800
 imageHeight: 360
 imageSourceUrl: "https://arxiv.org/html/2506.07982v1"
@@ -34,7 +34,7 @@ The central design is authority. In dual-control mode, the agent must explain an
 
 ## Measured results, not customer outcomes
 
-Four API models were tested—GPT-4.1, GPT-4.1-mini, o4-mini and Claude 3.7 Sonnet—with GPT-4.1 acting as the simulated user. Each task ran four times at temperature 0. On Telecom, reported pass^1 was 34% for GPT-4.1, 42% for o4-mini and 49% for Claude 3.7 Sonnet; GPT-4.1-mini is described as around 50%. GPT-4.1's Telecom result contrasts with 74% in Retail and 56% in Airline. These are benchmark successes with a mocked state and model-simulated user, not customer-resolution rates or service KPIs. [1]
+Four API models were tested - GPT-4.1, GPT-4.1-mini, o4-mini and Claude 3.7 Sonnet - with GPT-4.1 acting as the simulated user. Each task ran four times at temperature 0. On Telecom, reported pass^1 was 34% for GPT-4.1, 42% for o4-mini and 49% for Claude 3.7 Sonnet; GPT-4.1-mini is described as around 50%. GPT-4.1's Telecom result contrasts with 74% in Retail and 56% in Airline. These are benchmark successes with a mocked state and model-simulated user, not customer-resolution rates or service KPIs. [1]
 
 Moving from No-User to default dual control reduced pass^1 by 18 percentage points for GPT-4.1 and 25 points for o4-mini. Default-mode success was close to zero for tasks requiring more than seven actions. Within this synthetic distribution, coordination and long action sequences added substantial failure beyond tool selection alone. The result cannot be converted into a forecast for a buyer, supplier or service workflow. [1]
 
@@ -50,7 +50,7 @@ The 2026 v2.0 release changed 50 English Telecom tasks, prompts and personas, co
 
 This is an illustrative application, not a reported deployment. A manufacturer or distributor could let an agent retrieve governed product attributes, draft a compatible option and prepare a quote, while the buyer, technical owner or finance owner retains authority over fit facts, substitutions, exceptions and payment release. Test the same scenario with all tools and with dual control, checking the commercial end state and approval trail.
 
-Keep the product record, quote version, required evidence, actor permissions and final confirmations machine-readable. Measure wrong-variant and unsupported-claim rates, clarification loops, abandoned hand-offs and review time—not just fluent conversation or a successful demo. Human testing should cover unclear instructions, incorrect inputs, consent and exception recovery. The benchmark's useful lesson is an authority map; it is not evidence of savings, conversion, payment reliability or live autonomy.
+Keep the product record, quote version, required evidence, actor permissions and final confirmations machine-readable. Measure wrong-variant and unsupported-claim rates, clarification loops, abandoned hand-offs and review time - not just fluent conversation or a successful demo. Human testing should cover unclear instructions, incorrect inputs, consent and exception recovery. The benchmark's useful lesson is an authority map; it is not evidence of savings, conversion, payment reliability or live autonomy.
 
 ## Sources and next reading
 

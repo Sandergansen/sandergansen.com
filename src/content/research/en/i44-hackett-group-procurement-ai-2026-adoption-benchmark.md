@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i44-hackett-group-procurement-ai-2026-adoption-benchmark.webp"
-imageAlt: "Hackett Group procurement AI 2026 adoption benchmark — organisation mark from www.thehackettgroup.com"
+imageAlt: "Hackett Group procurement AI 2026 adoption benchmark - organisation mark from www.thehackettgroup.com"
 imageWidth: 800
 imageHeight: 92
 imageSourceUrl: "https://www.thehackettgroup.com/the-hackett-group-reports-rapid-progress-in-procurements-ai-agenda/"
@@ -26,7 +26,7 @@ A procurement team can have an artificial-intelligence feature in its platform a
 
 ## What the 2026 study actually shows
 
-The Hackett Group’s Procurement Key Issues Study, reported on 17 March 2026, says 43% of organisations were actively pursuing AI deployment in procurement—nearly twice the prior-year figure—while only 12% reported large-scale implementation. Most remained in pilots or single-use-case deployments. These are self-reported procurement-leader stage statistics, not a representative census, and the public release does not disclose respondent count, response rate, weighting, country split or the precise definition of “large-scale.” [1]
+The Hackett Group’s Procurement Key Issues Study, reported on 17 March 2026, says 43% of organisations were actively pursuing AI deployment in procurement - nearly twice the prior-year figure - while only 12% reported large-scale implementation. Most remained in pilots or single-use-case deployments. These are self-reported procurement-leader stage statistics, not a representative census, and the public release does not disclose respondent count, response rate, weighting, country split or the precise definition of “large-scale.” [1]
 
 The same release says 69% accessed AI through capabilities embedded in existing procurement platforms, particularly transactional processes. That indicates a route to adoption, not evidence of good data, integration with engineering or quality, effective governance or commercial impact. Hackett’s warning is practical: identify measurable value first, then decide whether an embedded, AI-native or custom solution fits.
 
@@ -42,7 +42,7 @@ Hackett’s separate July 2026 AI World Class Procurement announcement claims up
 
 ## An illustrative bounded procurement workflow
 
-For a manufacturer, an illustrative—not reported—application could run from request or intake through procurement records, AI-assisted search, classification, contract extraction, market intelligence, price comparison or spend analytics, then human procurement, finance, legal and technical review before a sourcing, quote, contract or purchase action.
+For a manufacturer, an illustrative - not reported - application could run from request or intake through procurement records, AI-assisted search, classification, contract extraction, market intelligence, price comparison or spend analytics, then human procurement, finance, legal and technical review before a sourcing, quote, contract or purchase action.
 
 A custom, non-catalogue request needs more than a text summary. The working record should retain drawings or project files and their revisions, capability and equipment, engineering constraints, material and tolerance compatibility, certificates, capacity, lead time and commercial assumptions. Supplier identity, site, qualification, certificate expiry, sanctions and permissions should remain distinct. Units, currencies, taxes and Incoterms need provenance and effective dates. The AI can prepare evidence-linked candidates; the named owners remain authoritative for technical fit, price, quality, terms and release.
 
@@ -50,7 +50,7 @@ A custom, non-catalogue request needs more than a text summary. The working reco
 
 Start with one request-to-quote, contract or spend workflow and a versioned evaluation set. Measure cycle time, first-pass completeness, exceptions, supplier response and quote conversion where the channel permits. Log source and revision, timestamp, model or tool path, reviewer, override and final action. Include stale records, conflicting prices, missing drawings, expired certificates and unsupported delivery assumptions.
 
-This benchmark does not document a Hackett customer journey from a non-SKU drawing through technical validation, RFQ or configure-price-quote, approval, order, quality, logistics and revenue. It is therefore an indirect adoption signal—not evidence that Hackett solves custom industrial quotation. Its strongest lesson is narrower and more useful: broad experimentation makes the approval and measurement boundary more important, not less.
+This benchmark does not document a Hackett customer journey from a non-SKU drawing through technical validation, RFQ or configure-price-quote, approval, order, quality, logistics and revenue. It is therefore an indirect adoption signal - not evidence that Hackett solves custom industrial quotation. Its strongest lesson is narrower and more useful: broad experimentation makes the approval and measurement boundary more important, not less.
 
 ## Sources and next reading
 

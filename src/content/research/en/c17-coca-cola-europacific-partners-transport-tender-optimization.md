@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c17-coca-cola-europacific-partners-transport-tender-optimization.webp"
-imageAlt: "Coca-Cola Europacific Partners transport tender optimization — organisation mark from www.keelvar.com"
+imageAlt: "Coca-Cola Europacific Partners transport tender optimization - organisation mark from www.keelvar.com"
 imageWidth: 800
 imageHeight: 150
 imageSourceUrl: "https://www.keelvar.com/videos/coca-cola-europacific-partners-on-using-sourcing-optimizer-for-transport-tenders"
@@ -62,12 +62,12 @@ A useful test would ask whether the system expands valid tender coverage and red
 
 ## Sources and next reading
 
-[Keelvar Sourcing Optimizer](https://www.keelvar.com/sourcing-optimization-software) — Public product reading page; current features do not establish CCEP’s 2023 configuration.
+[Keelvar Sourcing Optimizer](https://www.keelvar.com/sourcing-optimization-software) - Public product reading page; current features do not establish CCEP’s 2023 configuration.
 
-[Keelvar application login](https://app.keelvar.com/auth/login) — Official authenticated entry point; no login or trial was used.
+[Keelvar application login](https://app.keelvar.com/auth/login) - Official authenticated entry point; no login or trial was used.
 
-[CCEP transport-tender customer interview](https://www.keelvar.com/videos/coca-cola-europacific-partners-on-using-sourcing-optimizer-for-transport-tenders) — Public vendor-hosted case account, not an application to bid, negotiate or validate CCEP results.
+[CCEP transport-tender customer interview](https://www.keelvar.com/videos/coca-cola-europacific-partners-on-using-sourcing-optimizer-for-transport-tenders) - Public vendor-hosted case account, not an application to bid, negotiate or validate CCEP results.
 
-[CCEP Supplier Information](https://www.cocacolaep.com/company/supplier-information/) — Public supplier-process context; later access was CAPTCHA-blocked.
+[CCEP Supplier Information](https://www.cocacolaep.com/company/supplier-information/) - Public supplier-process context; later access was CAPTCHA-blocked.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)

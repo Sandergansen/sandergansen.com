@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f15-didero.webp"
-imageAlt: "Didero — organisation mark from www.didero.ai"
+imageAlt: "Didero - organisation mark from www.didero.ai"
 imageWidth: 800
 imageHeight: 143
 imageSourceUrl: "https://www.didero.ai/blog/introducing-didero-ai-procurement"
@@ -46,15 +46,15 @@ Consider this as an illustrative application, not a reported deployment: start w
 
 Didero’s guidance recommends a narrow task with read access, action triggers and defined escalation paths. It says focused deployments can go live in weeks and the homepage says under three weeks; these are vendor implementation claims, not independent benchmarks. The company has not publicly disclosed a connector catalogue, API specification, export schema, supported-system matrix beyond the evidenced Dynamics 365 and generic email/ERP descriptions, or list pricing. [3] [6] [8] [9]
 
-A responsible pilot should begin in recommendation or sandbox mode with immutable audit trails and duplicate-action controls. Compare baseline and after-state cycle time, exception rate, false extraction rate, duplicate actions, review effort and realised—not modelled—savings. The system can prepare and coordinate the work; procurement, engineering, quality and commercial owners must remain authoritative where an error changes what may be bought, supplied or promised.
+A responsible pilot should begin in recommendation or sandbox mode with immutable audit trails and duplicate-action controls. Compare baseline and after-state cycle time, exception rate, false extraction rate, duplicate actions, review effort and realised - not modelled - savings. The system can prepare and coordinate the work; procurement, engineering, quality and commercial owners must remain authoritative where an error changes what may be bought, supplied or promised.
 
 ## Sources and next reading
 
-[Didero product homepage and demo entry](https://www.didero.ai/) — commercial enterprise product; public overview and demo/contact path, with no public self-serve access.
+[Didero product homepage and demo entry](https://www.didero.ai/) - commercial enterprise product; public overview and demo/contact path, with no public self-serve access.
 
-[AGC Chemicals case study](https://www.didero.ai/case-studies/agc-chemicals) — public case study; no login required.
+[AGC Chemicals case study](https://www.didero.ai/case-studies/agc-chemicals) - public case study; no login required.
 
-[Didero launch/product announcement](https://www.didero.ai/blog/introducing-didero-ai-procurement) — public product and workflow description; no login required.
+[Didero launch/product announcement](https://www.didero.ai/blog/introducing-didero-ai-procurement) - public product and workflow description; no login required.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

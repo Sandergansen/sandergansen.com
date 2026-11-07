@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c08-siemens-supplier-scouting-with-scoutbee.webp"
-imageAlt: "Siemens supplier scouting with Scoutbee — organisation mark from blog.scoutbee.com"
+imageAlt: "Siemens supplier scouting with Scoutbee - organisation mark from blog.scoutbee.com"
 imageWidth: 576
 imageHeight: 168
 imageSourceUrl: "https://blog.scoutbee.com/case-studies/resources/case-studies/how-scoutbee-s-ai-powered-supplier-scouting-helps-siemens-procurement-reduce-time-and-workload"
@@ -52,7 +52,7 @@ Keep discovery and evidence collection separate from award authority. A supplier
 
 ## Sources and next reading
 
-[Scoutbee buyer route](https://www.scoutbee.com/buyers) — a public commercial contact route, not evidence of Siemens’ continuing use. [Siemens Supplier Hub](https://www.siemens.com/en-us/ecosystem/supplier/) — public supplier context with no Scoutbee reference in the retained record.
+[Scoutbee buyer route](https://www.scoutbee.com/buyers) - a public commercial contact route, not evidence of Siemens’ continuing use. [Siemens Supplier Hub](https://www.siemens.com/en-us/ecosystem/supplier/) - public supplier context with no Scoutbee reference in the retained record.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

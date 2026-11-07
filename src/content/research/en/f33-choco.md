@@ -1,6 +1,6 @@
 ---
 title: "Choco: order capture needs customer context, not just transcription"
-summary: "Choco's shift from restaurant ordering to distributor-side AI shows where messy inbound orders can create value—and why customer-specific product data, human review and local measurement still govern the result."
+summary: "Choco's shift from restaurant ordering to distributor-side AI shows where messy inbound orders can create value - and why customer-specific product data, human review and local measurement still govern the result."
 date: "2026-11-04"
 tags: ["Agentic commerce", "Product information", "B2B commerce", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f33-choco.webp"
-imageAlt: "Choco — organisation icon from choco.com"
+imageAlt: "Choco - organisation icon from choco.com"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://choco.com/us/press/choco-achieves-unicorn-status"
@@ -30,7 +30,7 @@ Choco began as a mobile ordering and messaging layer connecting restaurants and 
 
 The current proposition is distributor-side workflow automation. OrderAgent accepts email, SMS, images and documents, extracts order details, maps customer-specific catalogue terms and sends a structured order toward the distributor's enterprise resource planning (ERP) system. VoiceAgent addresses telephone ordering through OpenAI's Realtime API. Choco describes confidence thresholds, human review for edge cases, ground-truth datasets, monitoring and A/B testing; optional Autopilot is presented as bounded execution, not unrestricted autonomy. [6]
 
-## What the reported results do—and do not—show
+## What the reported results do - and do not - show
 
 The 2026 OpenAI customer case reports more than 8.8 million annual orders, up to 50% lower manual order entry and 2x sales-team productivity without added headcount. It also reports 21,000 distributors and 100,000 buyers across the US, UK, Europe and the Gulf Cooperation Council. These are provider/OpenAI case-study claims: the publication does not provide the cohort, baseline, geography split or causal design, so they are not universal productivity or return-on-investment results. [6]
 
@@ -46,7 +46,7 @@ This is a useful data-and-workflow pattern for distributors. It is not evidence 
 
 ## An illustrative distributor pilot
 
-For an illustrative packaging or fastener distributor, begin in shadow mode with customer identity, authorised requester, customer aliases, seller SKU, pack-versus-each quantity, price-list version, substitutions, delivery window, inventory context and credit authority. Preserve the original message, extracted fields, confidence, ERP response, reviewer correction and timestamp. The order-desk or commercial owner—not the model or inbound message—remains authoritative for new SKUs, unusual quantities, stale prices, margin deviations, delivery changes, credit holds and substitutions.
+For an illustrative packaging or fastener distributor, begin in shadow mode with customer identity, authorised requester, customer aliases, seller SKU, pack-versus-each quantity, price-list version, substitutions, delivery window, inventory context and credit authority. Preserve the original message, extracted fields, confidence, ERP response, reviewer correction and timestamp. The order-desk or commercial owner - not the model or inbound message - remains authoritative for new SKUs, unusual quantities, stale prices, margin deviations, delivery changes, credit holds and substitutions.
 
 Measure straight-through rate, exact-line and quantity accuracy, price and unit accuracy, duplicate and missed orders, review minutes, cycle time, margin leakage and customer escalations. Split results by input channel, customer, item complexity and exception type. A representative ground-truth set of 10–20 orders can start the benchmark, but a production sample is needed before broader write access. Include idempotency checks, role-based permissions, confidence thresholds and rollback before any Autopilot action.
 
@@ -58,10 +58,10 @@ The evidence supports a credible operating B2B food-distribution vendor, not a c
 
 ## Sources and next reading
 
-- [Choco distributor platform](https://choco.com/us/) — Public overview; demo/request access for commercial use.
-- [Choco restaurant ordering app on Apple App Store](https://apps.apple.com/us/app/choco/id1385672901) — Public listing; availability and regional terms may vary.
-- [Choco restaurant ordering app on Google Play](https://play.google.com/store/apps/details?id=app.choco.chocoapp&hl=en_US) — Public listing; availability and regional terms may vary.
-- [Dot Foods Choco partner page](https://www.dotfoods.com/choco/) — Public product information; Dot customer commercial access and discounts.
+- [Choco distributor platform](https://choco.com/us/) - Public overview; demo/request access for commercial use.
+- [Choco restaurant ordering app on Apple App Store](https://apps.apple.com/us/app/choco/id1385672901) - Public listing; availability and regional terms may vary.
+- [Choco restaurant ordering app on Google Play](https://play.google.com/store/apps/details?id=app.choco.chocoapp&hl=en_US) - Public listing; availability and regional terms may vary.
+- [Dot Foods Choco partner page](https://www.dotfoods.com/choco/) - Public product information; Dot customer commercial access and discounts.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

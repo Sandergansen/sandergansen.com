@@ -13,7 +13,7 @@ image: "/images/writing/supplied/the-impact-of-ai-on-jobs-and-thoughts-on-what-s
 imageAlt: "The impact of AI on jobs and thoughts on what should be done in Estonia right now."
 imageWidth: 634
 imageHeight: 546
-gallery: [{"src": "/images/writing/supplied/the-impact-of-ai-on-jobs-and-thoughts-on-what-should-be-done-in-estonia-right-now-2.webp", "alt": "The impact of AI on jobs and thoughts on what should be done in Estonia right now. — image 2", "width": 601, "height": 499}]
+gallery: [{"src": "/images/writing/supplied/the-impact-of-ai-on-jobs-and-thoughts-on-what-should-be-done-in-estonia-right-now-2.webp", "alt": "The impact of AI on jobs and thoughts on what should be done in Estonia right now. - image 2", "width": 601, "height": 499}]
 ---
 
 During a recent conversation, a representative of a large corporation told me rather bluntly that the first jobs to disappear are the ones that should never have existed in their current form.

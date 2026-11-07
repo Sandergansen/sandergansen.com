@@ -46,7 +46,7 @@ export function HomePage({ locale }: { locale: Locale }) {
       <div className="container">
         <div className="section-heading split">
           <div><p className="eyebrow">{en ? 'Three ways to work together' : 'Kolm koostööviisi'}</p><h2 id="home-engagements-title">{en ? <>Your team knows the business.<br /><em>I take my part.</em></> : <>Sinu tiim tunneb äri.<br /><em>Mina võtan oma osa.</em></>}</h2></div>
-          <p>{en ? 'A different level of involvement for a different need. These are standalone engagements—not a funnel you have to work through.' : 'Erinev vajadus nõuab erinevat panust. Need on iseseisvad koostöövormid, mitte kohustuslik järjestikune müügiteekond.'}</p>
+          <p>{en ? 'A different level of involvement for a different need. These are standalone engagements - not a funnel you have to work through.' : 'Erinev vajadus nõuab erinevat panust. Need on iseseisvad koostöövormid, mitte kohustuslik järjestikune müügiteekond.'}</p>
         </div>
         <div className="service-grid">{services.map((service, index) => <Link className="service-card" href={pathFor(locale, `/services/${service.slug}`)} key={service.slug}>
           <span className="index">0{index + 1}</span><p className="eyebrow">{service.kicker}</p><h3>{service.shortTitle}</h3><p>{service.summary}</p>

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c26-mastercard-agent-pay-authenticated-agentic-transactions.webp"
-imageAlt: "Mastercard Agent Pay authenticated agentic transactions — organisation mark from www.mastercard.com"
+imageAlt: "Mastercard Agent Pay authenticated agentic transactions - organisation mark from www.mastercard.com"
 imageWidth: 800
 imageHeight: 495
 imageSourceUrl: "https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-accelerates-ai-powered-commerce-with-australia-s-first-authenticated-agentic-transactions-using-agent-pay/"
@@ -44,7 +44,7 @@ This was a multi-party integration: CBA and Westpac supplied cards; Event Cinema
 
 For a manufacturer, distributor or retailer, separate discovery from authority. Before an agent invokes a payment credential, the product layer should preserve seller, canonical product or service identifier, configuration, price and currency basis, availability or lead time, timestamp and expiry. The final merchant offer still needs deterministic validation. A model-generated recommendation is not payment permission.
 
-An illustrative application—not a reported deployment—would let an agent prepare a replenishment basket. The mandate should specify the authorised requester and agent, eligible seller or category, item constraints, maximum all-in amount, currency and tax treatment, quantity, time window, confirmation point, revocation and escalation owner. Keep interpretation and proposal separate from the authority that validates price, stock, credit and release. Log source facts, changes, declines and human interventions, not only successful orders.
+An illustrative application - not a reported deployment - would let an agent prepare a replenishment basket. The mandate should specify the authorised requester and agent, eligible seller or category, item constraints, maximum all-in amount, currency and tax treatment, quantity, time window, confirmation point, revocation and escalation owner. Keep interpretation and proposal separate from the authority that validates price, stock, credit and release. Log source facts, changes, declines and human interventions, not only successful orders.
 
 A credible next test would compare the agent with manual purchasing across representative attempts. Measure wrong-item and changed-offer rates, final-price mismatches, authorisation and false-decline rates, intervention time, refunds, disputes and total cost. The two Australian examples provide no baseline. Mastercard’s later US testing of an agent-initiation probability score shows continuing product development, not Australian-pilot operation. Agent Pay for Machines is a separate machine-to-machine HTTP 402 early-access pilot explicitly not commercially available. [7] [8]
 
@@ -52,13 +52,13 @@ A credible next test would compare the agent with manual purchasing across repre
 
 CBA described participation as an early, controlled trial, and Mastercard’s February follow-up called Australia a pilot. No public Australian consumer enrolment route, merchant coverage list, production API terms or general-availability date was disclosed by 23 October 2026. Maincode’s later public beta does not establish the pilot’s model version, payment authority or availability. [1] [9] [10]
 
-Were the cardholders public customers or controlled participants? What was the full attempted-transaction denominator? What product and availability data did Matilda use? Which authentication method and mandate were recorded? Who handles a changed, failed, refunded or disputed order? Until those answers and outcome measures are published, Agent Pay is best understood as a payment-identity and consent proof—not evidence of autonomous procurement.
+Were the cardholders public customers or controlled participants? What was the full attempted-transaction denominator? What product and availability data did Matilda use? Which authentication method and mandate were recorded? Who handles a changed, failed, refunded or disputed order? Until those answers and outcome measures are published, Agent Pay is best understood as a payment-identity and consent proof - not evidence of autonomous procurement.
 
 ## Sources and next reading
 
-- [Mastercard Agent Pay product page](https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html) — programme overview; not a public Australian enrolment or merchant activation route.
-- [Mastercard Agent Pay developer documentation](https://developer.mastercard.com/mastercard-checkout-solutions/documentation/use-cases/agent-pay/) — integration sequence and registration requirements; no disclosed Australian production onboarding path.
-- [Matilda by Maincode](https://maincode.com/matilda-chat) — public entry point; it does not establish Agent Pay access or the pilot model/version.
+- [Mastercard Agent Pay product page](https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html) - programme overview; not a public Australian enrolment or merchant activation route.
+- [Mastercard Agent Pay developer documentation](https://developer.mastercard.com/mastercard-checkout-solutions/documentation/use-cases/agent-pay/) - integration sequence and registration requirements; no disclosed Australian production onboarding path.
+- [Matilda by Maincode](https://maincode.com/matilda-chat) - public entry point; it does not establish Agent Pay access or the pilot model/version.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

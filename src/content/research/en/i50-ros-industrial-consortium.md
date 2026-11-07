@@ -1,6 +1,6 @@
 ---
 title: "ROS-Industrial: open robotics support is not a turnkey production cell"
-summary: "The ROS-Industrial Consortium shows how shared open-source engineering, training and member-funded projects can support industrial automation—while integration, safety, commercial data and warranty remain with the responsible companies."
+summary: "The ROS-Industrial Consortium shows how shared open-source engineering, training and member-funded projects can support industrial automation - while integration, safety, commercial data and warranty remain with the responsible companies."
 date: "2026-11-04"
 tags: ["Manufacturing", "Robotics", "B2B commerce"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i50-ros-industrial-consortium.webp"
-imageAlt: "ROS-Industrial Consortium — source illustration from rosindustrial.org"
+imageAlt: "ROS-Industrial Consortium - source illustration from rosindustrial.org"
 imageWidth: 320
 imageHeight: 151
 imageSourceUrl: "https://rosindustrial.org/ric-eu"
@@ -32,7 +32,7 @@ This model can reduce duplicated research and improve access to expertise. It is
 
 ## What the evidence says about industrial use
 
-Fraunhofer reports that several hundred industrial robots using ROS were in industrial use across its developments, including automated guided vehicles moving vehicle bodies between automotive assembly stations since 2016 and work on a global automotive supplier’s production line. It also reports 90 companies in the worldwide initiative. These are institutional, historical statements—not a controlled ROS-Industrial census, current membership count or measured return on investment. Exact robot denominators, customer names, baselines, throughput and overall equipment effectiveness are not supplied. [13]
+Fraunhofer reports that several hundred industrial robots using ROS were in industrial use across its developments, including automated guided vehicles moving vehicle bodies between automotive assembly stations since 2016 and work on a global automotive supplier’s production line. It also reports 90 companies in the worldwide initiative. These are institutional, historical statements - not a controlled ROS-Industrial census, current membership count or measured return on investment. Exact robot denominators, customer names, baselines, throughput and overall equipment effectiveness are not supplied. [13]
 
 The February 2026 recap of the November 2025 Europe conference records concerns around drivers, real-time control, maintainability, fieldbuses, safety and documentation. This shows an active engineering agenda, not a consortium-wide outcome study. No retained source establishes improvement in throughput, scrap, deployment time, support response, quote conversion, revenue or ROI. [6] [7]
 
@@ -50,7 +50,7 @@ Fraunhofer also describes consulting and training on licensing, liability and cu
 
 ## An illustrative manufacturer test
 
-For an illustrative custom automation project, use ROS-Industrial to discover candidate drivers, planning components, simulations and expert support—not to approve a cell automatically. Preserve the released drawing or process revision, robot/controller firmware, exact ROS distribution and commit, URDF or scene version, tool and fixture identity, units, coordinate frames, material and tolerance constraints, and approval history. Keep price, capacity, lead time, taxes, delivery terms, certification and warranty in authoritative integrator, OEM or procurement systems.
+For an illustrative custom automation project, use ROS-Industrial to discover candidate drivers, planning components, simulations and expert support - not to approve a cell automatically. Preserve the released drawing or process revision, robot/controller firmware, exact ROS distribution and commit, URDF or scene version, tool and fixture identity, units, coordinate frames, material and tolerance constraints, and approval history. Keep price, capacity, lead time, taxes, delivery terms, certification and warranty in authoritative integrator, OEM or procurement systems.
 
 Test reachable and unreachable trajectories, stale revisions, mismatched frames, unsupported drivers and changed hardware. Measure retrieval, integration defects, review time and hardware validation separately from production output. Engineering and safety owners decide cell acceptance; commercial owners decide scope, price and contractual authority. Open-source code and artificial intelligence assistance can improve discovery, but neither substitutes for that decision chain.
 

@@ -1,6 +1,6 @@
 ---
 title: "AI-MATTERS: subsidised validation before an industrial purchase"
-summary: "AI-MATTERS gives European companies request-led access to manufacturing AI and robotics testing, but its public evidence supports validation and quotation—not a guaranteed grant, order or deployment."
+summary: "AI-MATTERS gives European companies request-led access to manufacturing AI and robotics testing, but its public evidence supports validation and quotation - not a guaranteed grant, order or deployment."
 date: "2026-11-04"
 tags: ["Manufacturing", "Robotics", "Procurement", "B2B commerce"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i52-ai-matters-financial-aid-access-for-european-companies.webp"
-imageAlt: "AI-MATTERS financial-aid access for European companies — organisation mark from ai-matters.eu"
+imageAlt: "AI-MATTERS financial-aid access for European companies - organisation mark from ai-matters.eu"
 imageWidth: 360
 imageHeight: 206
 imageSourceUrl: "https://ai-matters.eu/"
@@ -48,7 +48,7 @@ A separate CoordinaTEF case reports Efalia and CEA using a private closed-loop l
 
 For an illustrative component manufacturer, AI-MATTERS could be used before selecting a bin-picking, inspection or predictive-maintenance supplier. Define the problem, part or data scope, current process, acceptance threshold and decision owner before the experiment. Preserve the relevant drawing or dataset revision and record what the node tested, what failed and which recommendations are conditional. The technical owner should decide whether the result is safe and suitable; commercial owners should separately approve any quotation, implementation or purchase.
 
-Measure more than whether a demonstration worked. Track repeatable cycle time, recognition or inspection errors, recovery behaviour, operator effort, integration work and the cost of unresolved exceptions. Treat a “no-go” as a valid result when it prevents an unsuitable investment. AI-MATTERS can reduce technical and financial risk before a purchase, but the public record does not show that it performs supplier selection, quotation approval, contracting, logistics, invoicing or aftersales maintenance. Its value is a governed path from question to evidence—not autonomous fulfilment.
+Measure more than whether a demonstration worked. Track repeatable cycle time, recognition or inspection errors, recovery behaviour, operator effort, integration work and the cost of unresolved exceptions. Treat a “no-go” as a valid result when it prevents an unsuitable investment. AI-MATTERS can reduce technical and financial risk before a purchase, but the public record does not show that it performs supplier selection, quotation approval, contracting, logistics, invoicing or aftersales maintenance. Its value is a governed path from question to evidence - not autonomous fulfilment.
 
 ## Sources and next reading
 

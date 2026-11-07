@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i04-ros-industrial.webp"
-imageAlt: "ROS-Industrial — source illustration from rosindustrial.org"
+imageAlt: "ROS-Industrial - source illustration from rosindustrial.org"
 imageWidth: 320
 imageHeight: 151
 imageSourceUrl: "https://rosindustrial.org/"

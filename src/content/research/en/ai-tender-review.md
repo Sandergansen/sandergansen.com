@@ -7,7 +7,7 @@ kind: "research"
 bodyLanguage: "en"
 historical: false
 image: "/images/research/ai-tender-review.webp"
-imageAlt: "ROBEL’s tender case: the agent prepares, departments approve — organisation mark from atira.ai"
+imageAlt: "ROBEL’s tender case: the agent prepares, departments approve - organisation mark from atira.ai"
 imageWidth: 1200
 imageHeight: 479
 imageSourceUrl: "https://atira.ai/customers/robel"

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c21-taobao-catalogue-connection-to-qwen-shopping-assistant.webp"
-imageAlt: "Taobao catalogue connection to Qwen shopping assistant — source illustration from daxue.taobao.com"
+imageAlt: "Taobao catalogue connection to Qwen shopping assistant - source illustration from daxue.taobao.com"
 imageWidth: 96
 imageHeight: 96
 imageSourceUrl: "https://daxue.taobao.com/information/detail.jhtml?id=1440"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A shopper may know the outcome they want—a waterproof trail shoe within a budget—but not the exact product, variant, seller or current offer. A conversational assistant can clarify that need, compare products and manage an order. It still needs authoritative catalogue, inventory, payment and service records before a helpful conversation becomes a consequential transaction.
+A shopper may know the outcome they want - a waterproof trail shoe within a budget - but not the exact product, variant, seller or current offer. A conversational assistant can clarify that need, compare products and manage an order. It still needs authoritative catalogue, inventory, payment and service records before a helpful conversation becomes a consequential transaction.
 
 ## What Alibaba launched in China
 
@@ -44,7 +44,7 @@ Taobao says each delegated purchase uses one instruction and one authorization, 
 
 ## What the evidence does not show
 
-The buyer-side connection is broad on paper—catalogue, reviews, order history, promotions, payment and order, logistics and after-sales tools. Merchant-side governance is less visible. No named seller outcome, eligibility or opt-out policy, correction route, ranking rule, agent-order attribution, sales result or return result was disclosed. Alibaba’s adjacent Dianxiaomi merchant-service investment is not evidence that sellers use or control the Qwen catalogue assistant. [1]
+The buyer-side connection is broad on paper - catalogue, reviews, order history, promotions, payment and order, logistics and after-sales tools. Merchant-side governance is less visible. No named seller outcome, eligibility or opt-out policy, correction route, ranking rule, agent-order attribution, sales result or return result was disclosed. Alibaba’s adjacent Dianxiaomi merchant-service investment is not evidence that sellers use or control the Qwen catalogue assistant. [1]
 
 TMTPost reported one launch-day hands-on experience combining recommendation, selection, one-click ordering/payment, logistics lookup and after-sales, with screenshots, but no reproducible test or payment verification. Jiemian reported that specific AI-shopping usage and conversion data had not been released as of 13 May. There is therefore no disclosed completed-order rate, conversion lift, price saving, recommendation accuracy, return rate, merchant revenue impact or external field evaluation for the May deployment. [5] [7]
 
@@ -58,11 +58,11 @@ The lesson is that catalogue retrieval, fulfilment, after-sales and payment can 
 
 ## Sources and next reading
 
-[Qwen official public web application](https://www.qianwen.com/) — Public route; the retained release describes the shopping flow for users in China and does not establish account or payment eligibility.
+[Qwen official public web application](https://www.qianwen.com/) - Public route; the retained release describes the shopping flow for users in China and does not establish account or payment eligibility.
 
-[Taobao Qwen Shopping Assistant route](https://www.alibabagroup.com/document-1991231293551017984) — Alibaba’s release says the assistant is reached through the Taobao App’s Messages tab; no public rollout matrix is disclosed.
+[Taobao Qwen Shopping Assistant route](https://www.alibabagroup.com/document-1991231293551017984) - Alibaba’s release says the assistant is reached through the Taobao App’s Messages tab; no public rollout matrix is disclosed.
 
-[Taobao AI Price Help instructions](https://daxue.taobao.com/information/detail.jhtml?id=1440) — Official instructions for the described delegated purchase flow, including the stated RMB 1,000 per-task cap.
+[Taobao AI Price Help instructions](https://daxue.taobao.com/information/detail.jhtml?id=1440) - Official instructions for the described delegated purchase flow, including the stated RMB 1,000 per-task cap.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

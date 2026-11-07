@@ -1,6 +1,6 @@
 ---
 title: "Choco: order capture needs customer context, not just transcription"
-summary: "Choco's shift from restaurant ordering to distributor-side AI shows where messy inbound orders can create value—and why customer-specific product data, human review and local measurement still govern the result."
+summary: "Choco's shift from restaurant ordering to distributor-side AI shows where messy inbound orders can create value - and why customer-specific product data, human review and local measurement still govern the result."
 date: "2026-11-04"
 tags: ["Agentic commerce", "Product information", "B2B commerce", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f33-choco.webp"
-imageAlt: "Choco — organisation icon from choco.com"
+imageAlt: "Choco - organisation icon from choco.com"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://choco.com/us/press/choco-achieves-unicorn-status"
@@ -54,7 +54,7 @@ This is a useful distributor data-and-workflow pattern. It is not evidence of an
 
 For an illustrative packaging or fastener distributor, begin in shadow mode, not automatic order release. Map customer account, authorised requester, customer alias, seller SKU, pack-versus-each quantity, price-list version, tax basis, stock or available-to-promise, delivery history and window, substitution permission, credit limit, credit hold and credit authority. Compare extracted lines with the original message and an approved ground-truth set. A representative set of 10–20 orders can start a benchmark, but a production sample is needed before broader write access. This is a proposed evaluation approach, not a reported Choco deployment result.
 
-Flag unexpected units, unusual quantities, expired prices and unapproved replacements. The order-desk or commercial owner—not the model or inbound message—remains authoritative for new SKUs, nonstandard conditions, margin deviations, delivery changes, credit holds and substitutions. Assign a named reviewer. A draft can be useful without permission to release an order; telephone capture does not remove that distinction.
+Flag unexpected units, unusual quantities, expired prices and unapproved replacements. The order-desk or commercial owner - not the model or inbound message - remains authoritative for new SKUs, nonstandard conditions, margin deviations, delivery changes, credit holds and substitutions. Assign a named reviewer. A draft can be useful without permission to release an order; telephone capture does not remove that distinction.
 
 Preserve the source message, extracted fields, confidence, rule version, timestamp, reviewer correction, ERP response and acceptance acknowledgement. An apparently successful extraction is not proof of downstream acceptance. Include idempotency checks, role-based permissions, confidence thresholds and rollback before any Autopilot action.
 

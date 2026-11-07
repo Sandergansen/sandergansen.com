@@ -13,7 +13,7 @@ image: "/images/writing/supplied/the-pressure-on-european-producers-and-retailer
 imageAlt: "The pressure on European producers and retailers is real."
 imageWidth: 452
 imageHeight: 555
-gallery: [{"src": "/images/writing/supplied/the-pressure-on-european-producers-and-retailers-is-real-2.webp", "alt": "The pressure on European producers and retailers is real. — image 2", "width": 1056, "height": 710}, {"src": "/images/writing/supplied/the-pressure-on-european-producers-and-retailers-is-real-3.webp", "alt": "The pressure on European producers and retailers is real. — image 3", "width": 828, "height": 635}]
+gallery: [{"src": "/images/writing/supplied/the-pressure-on-european-producers-and-retailers-is-real-2.webp", "alt": "The pressure on European producers and retailers is real. - image 2", "width": 1056, "height": 710}, {"src": "/images/writing/supplied/the-pressure-on-european-producers-and-retailers-is-real-3.webp", "alt": "The pressure on European producers and retailers is real. - image 3", "width": 828, "height": 635}]
 ---
 
 Last week, I heard rumours that one of Estonia’s oldest furniture showrooms was closing. Now it’s confirmed: ELKE Mööbel is shutting down.

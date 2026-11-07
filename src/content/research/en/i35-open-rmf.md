@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i35-open-rmf.webp"
-imageAlt: "Open-RMF — organisation mark from www.open-rmf.org"
+imageAlt: "Open-RMF - organisation mark from www.open-rmf.org"
 imageWidth: 700
 imageHeight: 231
 imageSourceUrl: "https://www.open-rmf.org/"
@@ -48,7 +48,7 @@ The failure chain is direct: a wrong map frame or unit can produce a bad path; s
 
 ## An illustrative industrial pilot
 
-Illustratively, start with one site and one fleet plus shared infrastructure, or two fleets with a narrow workflow. Define versioned capability schemas, map ownership, safety overrides, human dispatch approval and persistent audit logs. Test valid, stale and conflicting data. Measure completion and exception rates, waiting time, intervention, deadlock and recovery—not just whether a simulated robot reaches a destination. Keep commercial and engineering authorities outside the orchestration layer.
+Illustratively, start with one site and one fleet plus shared infrastructure, or two fleets with a narrow workflow. Define versioned capability schemas, map ownership, safety overrides, human dispatch approval and persistent audit logs. Test valid, stale and conflicting data. Measure completion and exception rates, waiting time, intervention, deadlock and recovery - not just whether a simulated robot reaches a destination. Keep commercial and engineering authorities outside the orchestration layer.
 
 Open-RMF is credible infrastructure for shared-space robot coordination after robots and workflows have been selected. It is not evidenced as supplier discovery, RFQ or configure-price-quote software, an engineering-record system, a contracting and invoicing layer, or a maintenance back office. Its Apache 2.0 core is free to use commercially, but deployment cost and support pricing are undisclosed and normally include modelling, adapters, integration, cybersecurity, commissioning and support. [5]
 
@@ -58,7 +58,7 @@ Open-RMF is credible infrastructure for shared-space robot coordination after ro
 
 ## References
 
-[1]: https://www.open-rmf.org/ "Open-RMF — A Common Language for Robot Interoperability"
+[1]: https://www.open-rmf.org/ "Open-RMF - A Common Language for Robot Interoperability"
 [2]: https://github.com/open-rmf/rmf "open-rmf/rmf: Root repository for the RMF software"
 [3]: https://github.com/open-rmf/rmf_demos "open-rmf/rmf_demos: Demonstrations of Open-RMF"
 [4]: https://github.com/open-rmf/rmf-web "open-rmf/rmf-web"

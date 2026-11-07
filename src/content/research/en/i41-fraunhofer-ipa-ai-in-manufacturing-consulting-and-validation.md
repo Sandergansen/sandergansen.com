@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i41-fraunhofer-ipa-ai-in-manufacturing-consulting-and-validation.webp"
-imageAlt: "Fraunhofer IPA AI-in-manufacturing consulting and validation — organisation icon from www.ipa.fraunhofer.de"
+imageAlt: "Fraunhofer IPA AI-in-manufacturing consulting and validation - organisation icon from www.ipa.fraunhofer.de"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.ipa.fraunhofer.de/en/about-us/guiding-themes/ai.html"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A factory can collect controller signals, inspection images and sensor readings without knowing which process change is worth making. The harder problem is turning records into a testable intervention and deciding whether it is safe enough to accept. Fraunhofer IPA presents industrial artificial intelligence (AI) as that applied project—not as a single off-the-shelf application. [1] [2]
+A factory can collect controller signals, inspection images and sensor readings without knowing which process change is worth making. The harder problem is turning records into a testable intervention and deciding whether it is safe enough to accept. Fraunhofer IPA presents industrial artificial intelligence (AI) as that applied project - not as a single off-the-shelf application. [1] [2]
 
 ## The Adient case connects data to action
 
@@ -34,7 +34,7 @@ These figures must stay in their proper units. The 8.6% is analysed potential, n
 
 Fraunhofer IPA’s public model spans feasibility, workshops, prototypes, implementation, commissioning and rollout. Its operationalisation offer describes adapting existing AI, integrating edge, on-premises, cloud or hybrid environments and building organisational acceptance over **6–12 months**. [1] [2] [3]
 
-The quality-control service describes 2D/3D inspection, force, temperature, vibration and current analysis, predictive scrap-probability models and an agent that searches manuals and inspection reports. It lists a customised proof of concept from **EUR 14,400**—a starting project price, not a production price or return-on-investment result. The adjacent energy-management agent starts at EUR 45,000, but that is not the quality-control price. [4] [5]
+The quality-control service describes 2D/3D inspection, force, temperature, vibration and current analysis, predictive scrap-probability models and an agent that searches manuals and inspection reports. It lists a customised proof of concept from **EUR 14,400** - a starting project price, not a production price or return-on-investment result. The adjacent energy-management agent starts at EUR 45,000, but that is not the quality-control price. [4] [5]
 
 Research examples are technical signals, not commercial guarantees. IPA reports 75% correlation for laser-cut-edge roughness, 85% for burrs and a claimed robust 100% in-process inspection result for adaptive surface inspection. No dataset size, defect prevalence, error rates, uptime or realised scrap reduction is provided. Correlation is not classification accuracy, and coverage is not customer benefit. [8]
 

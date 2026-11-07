@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i32-vividworks-3d-furniture-configuration-platform.webp"
-imageAlt: "VividWorks 3D furniture configuration platform — organisation mark from www.vividworks.com"
+imageAlt: "VividWorks 3D furniture configuration platform - organisation mark from www.vividworks.com"
 imageWidth: 800
 imageHeight: 189
 imageSourceUrl: "https://www.vividworks.com/solutions/3d-configurator"
@@ -50,7 +50,7 @@ VividWorks fits a finite, governed catalogue of shelving, sofas, fixtures or sim
 
 For an illustrative furniture exporter, start with one representative family. Govern canonical product and component identifiers, permitted connections, dimensions, finishes, exclusions, price and tax rules, currency, revision and BOM mapping. Let the product owner approve the catalogue, the commercial owner approve price and discount, and the dealer or manager approve the quote. Missing revision, unavailable material, ambiguous measurement or capacity conflict should route to review.
 
-Replay valid and invalid combinations and compare the visual assembly, cart, quote and downstream acknowledgement. Measure configuration errors, staff-assistance time, quote cycle time, correction and rework, abandoned configurations and accepted orders. Keep the source configuration and rule version with every handoff. The lesson is disciplined visual selling inside a known rule boundary—not replacement of engineering, ERP governance or commercial approval.
+Replay valid and invalid combinations and compare the visual assembly, cart, quote and downstream acknowledgement. Measure configuration errors, staff-assistance time, quote cycle time, correction and rework, abandoned configurations and accepted orders. Keep the source configuration and rule version with every handoff. The lesson is disciplined visual selling inside a known rule boundary - not replacement of engineering, ERP governance or commercial approval.
 
 ## Sources and next reading
 

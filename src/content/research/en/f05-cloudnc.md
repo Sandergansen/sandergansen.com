@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f05-cloudnc.webp"
-imageAlt: "CloudNC — organisation mark from www.cloudnc.com"
+imageAlt: "CloudNC - organisation mark from www.cloudnc.com"
 imageWidth: 800
 imageHeight: 203
 imageSourceUrl: "https://www.cloudnc.com/"
@@ -32,7 +32,7 @@ CAM Assist works inside supported computer-aided manufacturing (CAM) systems. Th
 
 The boundary is commercially important. Quote Agent produces a draft estimate, not a binding offer; CAM Assist does not authorize a CNC job. Capacity, price, delivery, quality, simulation, post-processing and machine release still require their named owners. Quote Agent is a standalone cloud application and is advertised across mills, lathes, mill-turns, Swiss lathes, grinding, finishing, electrical discharge machining, cutting/forming and inspection. It is English-only at the cutoff. CloudNC says not to upload export-controlled data at this time. [1] [2] [3]
 
-## What the reported outcomes do—and do not—show
+## What the reported outcomes do - and do not - show
 
 The strongest customer evidence is provider-published testimony. Spectrum CNC reports about a 60% reduction in quoting time and an associated 30% increase in customers. Xeon NC reports programming falling from up to one hour per part to 12 minutes, described as a 60–80% reduction. CloudNC reports more than 1,000 machine shops or machinists using CAM Assist. These figures are useful signals, but the sources disclose no quote-count denominator, measurement period, sample design, independent replication, retention, paid-seat detail or production-yield evidence. The customer-growth claim is an association, not proof that software caused the increase. [6] [7] [8]
 

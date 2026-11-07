@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i24-eurohpc-ai-gigafactories-call-2026.webp"
-imageAlt: "EuroHPC AI Gigafactories call 2026 — organisation mark from www.eurohpc-ju.europa.eu"
+imageAlt: "EuroHPC AI Gigafactories call 2026 - organisation mark from www.eurohpc-ju.europa.eu"
 imageWidth: 800
 imageHeight: 240
 imageSourceUrl: "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A manufacturer may have valuable records but lack the compute, governed access and managed tooling to use them at scale. The European High Performance Computing Joint Undertaking (EuroHPC JU) is addressing that infrastructure problem—not by launching a quoting product, but through a public procurement for AI Gigafactories (AIGFs).
+A manufacturer may have valuable records but lack the compute, governed access and managed tooling to use them at scale. The European High Performance Computing Joint Undertaking (EuroHPC JU) is addressing that infrastructure problem - not by launching a quoting product, but through a public procurement for AI Gigafactories (AIGFs).
 
 ## A tender, not an operating service
 
@@ -40,7 +40,7 @@ The specification scores supply chain, construction readiness, power, connectivi
 
 Core data, metadata, logs and surrogate data are intended to remain stored and processed in an EU Member State, with controls against unauthorised third-country access and extraterritorial interference. Critical operations remain subject to the required EU accountability structure; sensitive or dual-use workloads require additional safeguards and alignment with the Network and Information Security Directive 2. [3] [11]
 
-Phase 1 EU contributions are EUR 100 million per Lot 1 project and EUR 200 million per Lot 2 project, each at least matched by participating states and subject to the lower of that amount or 17% of information-technology capital expenditure. Bidders submit hourly Layer 2 and Layer 3 prices by chip technology, normalised for performance and service mix. No winning tariff or customer-region price was public by the cutoff. Existing AI Factories provide a precedent—free industrial-innovation access for AI SMEs and pay-per-use commercial access for other industrial applications—but that policy is not an awarded AIGF tariff. [3] [7] [10]
+Phase 1 EU contributions are EUR 100 million per Lot 1 project and EUR 200 million per Lot 2 project, each at least matched by participating states and subject to the lower of that amount or 17% of information-technology capital expenditure. Bidders submit hourly Layer 2 and Layer 3 prices by chip technology, normalised for performance and service mix. No winning tariff or customer-region price was public by the cutoff. Existing AI Factories provide a precedent - free industrial-innovation access for AI SMEs and pay-per-use commercial access for other industrial applications - but that policy is not an awarded AIGF tariff. [3] [7] [10]
 
 LUMI-AI is a useful implementation comparator, not an AIGF. EuroHPC announced a Finland-led contract with a EUR 387.8 million acquisition, delivery, installation and maintenance budget, split 50/50 between EuroHPC and the consortium, with availability expected in 2027. Its planned tenfold capacity comparison with current LUMI is not a measured revenue or productivity result. [8]
 
@@ -64,7 +64,7 @@ The retained evidence is strong on procurement design, technical thresholds, fun
 
 [1]: https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en "The EuroHPC Joint Undertaking launches the AI Gigafactories call", 30 July 2026.
 [2]: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en "Call for tenders for the selection of Artificial Intelligence Gigafactory Consortia and the establishment of AI Gigafactories", 30 July 2026.
-[3]: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications_V1.pdf "Tender Specifications — Call for Tenders for AI Gigafactories", 28 July 2026.
+[3]: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications_V1.pdf "Tender Specifications - Call for Tenders for AI Gigafactories", 28 July 2026.
 [4]: https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en "AI Gigafactories", European Commission, accessed 27 October 2026.
 [5]: https://digital-strategy.ec.europa.eu/en/news/overwhelming-response-76-respondents-express-interest-european-ai-gigafactories-initiative "Overwhelming response as 76 respondents express interest in European AI Gigafactories initiative", 30 June 2025.
 [6]: https://www.eurohpc-ju.europa.eu/ai-gigafactories_en "AI Gigafactories", EuroHPC JU, accessed 27 October 2026.

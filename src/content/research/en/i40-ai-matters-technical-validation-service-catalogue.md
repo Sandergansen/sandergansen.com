@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i40-ai-matters-technical-validation-service-catalogue.webp"
-imageAlt: "AI-MATTERS technical validation service catalogue — organisation mark from ai-matters.eu"
+imageAlt: "AI-MATTERS technical validation service catalogue - organisation mark from ai-matters.eu"
 imageWidth: 360
 imageHeight: 206
 imageSourceUrl: "https://ai-matters.eu/"
@@ -40,7 +40,7 @@ The Q3 2025 newsletter claims that TRYGONS cut assembly time by 20–25%, rework
 
 ## An illustrative manufacturer test
 
-For an illustrative custom-component manufacturer, AI-MATTERS could be used before selecting a vision supplier or funding a cell redesign. This is not a reported deployment. The request should include the released drawing and revision, variants, material and tolerance envelope, defect or pose criteria, lighting, target cycle time, robot constraints, data permissions and edge cases. The test plan should define false picks, pose errors, missed defects, recovery time and uptime—not one unqualified “accuracy” number.
+For an illustrative custom-component manufacturer, AI-MATTERS could be used before selecting a vision supplier or funding a cell redesign. This is not a reported deployment. The request should include the released drawing and revision, variants, material and tolerance envelope, defect or pose criteria, lighting, target cycle time, robot constraints, data permissions and edge cases. The test plan should define false picks, pose errors, missed defects, recovery time and uptime - not one unqualified “accuracy” number.
 
 The facility report can inform a human engineering and commercial decision, but it does not become an approved quote, capacity reservation, contract, order, certification or deployment authority. AI-MATTERS is request/proposal based; no general price list, standard service-level agreement or universal subsidy rule is established. A Czech node example says eligible small and medium-sized enterprises may receive up to 100% of invoiced service costs, while large companies use market terms; that call’s deadline was 30 June 2026 and should not be generalised across the network. [1] [13]
 

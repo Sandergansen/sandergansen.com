@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f11-tacto.webp"
-imageAlt: "Tacto — organisation icon from www.tacto.ai"
+imageAlt: "Tacto - organisation icon from www.tacto.ai"
 imageWidth: 256
 imageHeight: 256
 imageSourceUrl: "https://www.tacto.ai/us"
@@ -60,7 +60,7 @@ Tacto is therefore a credible candidate for a governed procurement pilot, not ev
 
 ## References
 
-[1]: https://www.tacto.ai/us "Tacto — The AI for Industrial Procurement"
+[1]: https://www.tacto.ai/us "Tacto - The AI for Industrial Procurement"
 [2]: https://www.tacto.ai/us/intelligence "Tacto Intelligence"
 [3]: https://www.tacto.ai/en/resources-posts/tacto-secures-50-million-to-build-future-proof-supply-chains-for-the-mid-market "Tacto Secures €50 Million to Build Future-Proof Supply Chains for the Mid-Market"
 [4]: https://www.tacto.ai/en/resources-posts/tacto-raises-53-million-to-digitalize-industrial-supply-chains-in-the-mid-market "Tacto Raises €5.3 Million to Digitalize Industrial Supply Chains in the Mid-Market"
@@ -68,4 +68,4 @@ Tacto is therefore a credible candidate for a governed procurement pilot, not ev
 [6]: https://www.tacto.ai/en/resources-posts/customer-story-hubtex "4 Weeks from First Meeting to Usage and Savings Without IT Effort"
 [7]: https://www.munich-startup.de/en/news/ai-startup-tacto-secures-50-million-euros "AI startup Tacto secures 50 million euros"
 [8]: https://www.capterra.com/p/10023900/Tacto/ "Tacto Software Pricing, Reviews & Features"
-[9]: https://www.tacto.ai/de "Tacto — Die KI für den Einkauf der Industrie"
+[9]: https://www.tacto.ai/de "Tacto - Die KI für den Einkauf der Industrie"

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i29-european-commission-furniture-dpp-2028-preparation.webp"
-imageAlt: "European Commission furniture DPP 2028 preparation — organisation mark from commission.europa.eu"
+imageAlt: "European Commission furniture DPP 2028 preparation - organisation mark from commission.europa.eu"
 imageWidth: 800
 imageHeight: 393
 imageSourceUrl: "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en"

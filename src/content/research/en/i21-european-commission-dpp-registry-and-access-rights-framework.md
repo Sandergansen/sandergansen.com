@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i21-european-commission-dpp-registry-and-access-rights-framework.webp"
-imageAlt: "European Commission DPP Registry and access-rights framework — organisation icon from single-market-economy.ec.europa.eu"
+imageAlt: "European Commission DPP Registry and access-rights framework - organisation icon from single-market-economy.ec.europa.eu"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A manufacturer can have technical, repair and end-of-life information without reliably identifying the right product, exposing the right fields or showing who changed what. The European Union's Digital Product Passport (DPP) framework addresses that coordination problem. Its registry is a registration and discovery layer—not a central product-data lake, product approval, quote engine or order system.
+A manufacturer can have technical, repair and end-of-life information without reliably identifying the right product, exposing the right fields or showing who changed what. The European Union's Digital Product Passport (DPP) framework addresses that coordination problem. Its registry is a registration and discovery layer - not a central product-data lake, product approval, quote engine or order system.
 
 ## What the Commission registry now does
 
@@ -48,17 +48,17 @@ That workflow can support compliance discovery, repair triage, residual-value as
 
 Test more than whether registration succeeds: replay records with stale revisions, wrong units, missing certificates and over-broad permissions. Measure registration failures, correction time, authoritative-record retrieval and unauthorised exposure, while retaining the version hash and change log. Repair, engineering, supplier, price and order decisions remain with named authorities.
 
-## What the evidence does—and does not—show
+## What the evidence does - and does not - show
 
 The evidence is legal implementation-status evidence, not an independent customer study. Registry operational from 20 July 2026, but no public adoption denominator, registration count, API volume, uptime, failed-registration rate or independent security audit was identified. No independently measured repair-time, recycling-yield, quote-conversion or revenue outcome was found; service prices are undisclosed. [1] [3] [5] [6]
 
 ## Sources and next reading
 
-[EU DPP overview and timeline](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) — public Commission guidance.
+[EU DPP overview and timeline](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) - public Commission guidance.
 
-[DPP Registry launch and testing](https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en) — public launch page; authenticated registration functions were not tested.
+[DPP Registry launch and testing](https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-now-live-2026-07-20_en) - public launch page; authenticated registration functions were not tested.
 
-[Battery DPP FAQ](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en) — public official guidance; final restricted-access act was pending at the cutoff.
+[Battery DPP FAQ](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en) - public official guidance; final restricted-access act was pending at the cutoff.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

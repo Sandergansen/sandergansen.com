@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i02-bmw-leipzig-humanoid-robot-battery-assembly-pilot.webp"
-imageAlt: "BMW Leipzig humanoid-robot battery-assembly pilot — source illustration from www.press.bmwgroup.com"
+imageAlt: "BMW Leipzig humanoid-robot battery-assembly pilot - source illustration from www.press.bmwgroup.com"
 imageWidth: 1200
 imageHeight: 800
 imageSourceUrl: "https://www.press.bmwgroup.com/global/article/detail/T0455864EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en"
@@ -42,7 +42,7 @@ German occupational-safety guidance says that a collaborative application must a
 
 ## An illustrative manufacturer test
 
-Consider an illustrative battery or electrical-component manufacturer evaluating a similar pilot. Start with one named operation, approved variants and a released work instruction. The production engineer and safety authority—not the robot or a language model—remain responsible for the task boundary, high-voltage conditions, interlocks and recovery. The system should receive versioned work-order, component, tool and workstation-state data, then record the unit, action, exception and quality result against the authoritative production record.
+Consider an illustrative battery or electrical-component manufacturer evaluating a similar pilot. Start with one named operation, approved variants and a released work instruction. The production engineer and safety authority - not the robot or a language model - remain responsible for the task boundary, high-voltage conditions, interlocks and recovery. The system should receive versioned work-order, component, tool and workstation-state data, then record the unit, action, exception and quality result against the authoritative production record.
 
 Test separated gates: successful task completion, cycle time against a human or existing-automation baseline, first-pass quality, intervention rate, recovery time, uptime, ergonomic effect and cost per productive hour. Include wrong variants, stale revisions, incompatible tools, missing electrical-state information and dropped-part scenarios. A unified production data model can support the workflow, but it does not guarantee a correct AI action; deterministic interlocks, traceability and human authority remain necessary. BMW’s Spartanburg experience suggests involving production IT, occupational safety, process management and shop-floor logistics early, but those lessons are not proof that Leipzig has passed the same controls. [1] [2]
 

@@ -5,7 +5,7 @@ export const workshopInterest = {
   title: 'Kellelt ostab masin?',
   subtitle: 'Kas ostja või tema agent leiab teie pakkumise?',
   englishTitle: 'Who does the machine buy from?',
-  englishSubtitle: 'Can the buyer—or their agent—find your offer?',
+  englishSubtitle: 'Can the buyer - or their agent - find your offer?',
   hosts: 'Sander Gansen & Matis Metsala',
   visibleUntil: '2026-12-01T00:00:00+02:00',
   timing: { en: 'Late November 2026', et: '2026. aasta novembri lõpus' },

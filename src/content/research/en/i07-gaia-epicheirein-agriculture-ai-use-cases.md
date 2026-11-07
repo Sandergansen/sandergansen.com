@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i07-gaia-epicheirein-agriculture-ai-use-cases.webp"
-imageAlt: "GAIA EPICHEIREIN agriculture AI use cases — organisation mark from app.gaiasense.gr"
+imageAlt: "GAIA EPICHEIREIN agriculture AI use cases - organisation mark from app.gaiasense.gr"
 imageWidth: 300
 imageHeight: 70
 imageSourceUrl: "https://app.gaiasense.gr/en/gaiasense/"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A farm can collect weather, soil and crop information without turning it into a trusted field decision. The difficult step is joining records from different sources, translating them into an agronomic signal and making sure someone qualified reviews that signal before irrigation, fertilisation or crop-protection work changes. GAIA EPICHEIREIN is useful here as a bounded evidence case—but not as a documented proof of every AI use case associated with the 2026 event.
+A farm can collect weather, soil and crop information without turning it into a trusted field decision. The difficult step is joining records from different sources, translating them into an agronomic signal and making sure someone qualified reviews that signal before irrigation, fertilisation or crop-protection work changes. GAIA EPICHEIREIN is useful here as a bounded evidence case - but not as a documented proof of every AI use case associated with the 2026 event.
 
 ## What the public record actually names
 
@@ -42,7 +42,7 @@ The Agriculture with Intelligence project describes an infrastructure scope of 3
 
 ## An illustrative application for a food business
 
-Consider an illustrative olive grower, cooperative or food distributor—not a reported GAIA deployment. Start with one crop and a bounded decision such as whether an adviser should review an irrigation alert. Preserve parcel identity, crop and variety, sensor calibration, units, timestamps, weather source, model version and the final adviser decision. The farmer or certified adviser remains authoritative; an alert prepares a decision and does not authorise a field action by itself.
+Consider an illustrative olive grower, cooperative or food distributor - not a reported GAIA deployment. Start with one crop and a bounded decision such as whether an adviser should review an irrigation alert. Preserve parcel identity, crop and variety, sensor calibration, units, timestamps, weather source, model version and the final adviser decision. The farmer or certified adviser remains authoritative; an alert prepares a decision and does not authorise a field action by itself.
 
 Test the workflow against missing readings, sensor drift, stale forecasts, revised parcel boundaries and conflicting farmer records. Measure alert precision for the chosen hazard, review time, unnecessary interventions, missed interventions and the rate at which advisers reject or correct the initial advice. Keep model output, source data, reviewer reasoning and the final action linked. Better data cleaning is not the same as agronomic accuracy, and historical interoperability work is not proof that a named commercial system is currently connected.
 

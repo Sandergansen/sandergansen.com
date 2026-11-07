@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f38-happyrobot.webp"
-imageAlt: "HappyRobot — organisation mark from www.happyrobot.ai"
+imageAlt: "HappyRobot - organisation mark from www.happyrobot.ai"
 imageWidth: 1200
 imageHeight: 196
 imageSourceUrl: "https://www.happyrobot.ai/blog/series-b-announcement"

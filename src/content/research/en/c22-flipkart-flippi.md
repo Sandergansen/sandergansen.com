@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c22-flipkart-flippi.webp"
-imageAlt: "Flipkart Flippi — organisation mark from stories.flipkart.com"
+imageAlt: "Flipkart Flippi - organisation mark from stories.flipkart.com"
 imageWidth: 800
 imageHeight: 430
 imageSourceUrl: "https://stories.flipkart.com/technology-smart-shopping-flipkart-app"
@@ -38,11 +38,11 @@ For decision assistance, the system retrieved catalogue specifications, selected
 
 The controls were useful but incomplete. Follow-up values were intended to match real assortment facets, yet the paper notes missing or limited facets and an example where the LLM could suggest an irrelevant premium brand for a low-budget request. It did not prove factual correctness, price freshness or neutral ranking.
 
-## What was measured—and what was not
+## What was measured - and what was not
 
 Financial Express, with Times Now reporting the same company-reported trend, said more than **four million users engaged with Flippi in October 2023**, its launch month. That is reported market use, not customer benefit; no exposed-user denominator, engagement definition, sales, satisfaction or retention measure is supplied. [5] [6]
 
-The authors describe A/B deployment and testing across Search, Browse and Category Landing Pages during an unnamed major sales event, later reducing touchpoints to about 15% of the initial scope. Their production table reports **1.3 million Engaged MAU**—a unique user initiating at least one query in a month—**about 1.0% last-touch conversion** and **68% thumbs-up share**. It also reports a **32% session-answerability improvement**. Missing dates, populations, controls, definitions and uncertainty make these descriptive KPIs, not demonstrated causal lift or return on investment. [2]
+The authors describe A/B deployment and testing across Search, Browse and Category Landing Pages during an unnamed major sales event, later reducing touchpoints to about 15% of the initial scope. Their production table reports **1.3 million Engaged MAU** - a unique user initiating at least one query in a month - **about 1.0% last-touch conversion** and **68% thumbs-up share**. It also reports a **32% session-answerability improvement**. Missing dates, populations, controls, definitions and uncertainty make these descriptive KPIs, not demonstrated causal lift or return on investment. [2]
 
 Offline diagnostics show why aggregate accuracy needs context. Human evaluation reported **92.34% query-modification accuracy** and **95.23% product-disambiguation accuracy**; GPT-4 evaluation reported **89.49% query-modification accuracy**. Query-modification accuracy fell from **98.65% at turn one to 83.96% at turn five**, while support fell from 4,000 to 449 turns. Overall intent accuracy was **97.34%**, but macro F1 was **82.04%**, product-question F1 **58.82%** and comparison F1 **70.75%**. Human summary factuality was **88.47%**, and GPT-4 comparison-verdict correctness **88.18%**. These are offline component tests, not market error rates or purchase outcomes. [2]
 
@@ -56,9 +56,9 @@ Flippi’s later status remains unresolved. Economic Times reported SLAP in Janu
 
 ## Sources and next reading
 
-[Flipkart Online Shopping App — Google Play](https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en_IN) — official Android listing; no current Flippi entry point is shown. Access requires a compatible device, account and regional availability.
+[Flipkart Online Shopping App - Google Play](https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en_IN) - official Android listing; no current Flippi entry point is shown. Access requires a compatible device, account and regional availability.
 
-[SLAP: AI Shopping, Chat & Find — Apple App Store India](https://apps.apple.com/in/app/slap-ai-shopping-chat-find/id6754876665) — official successor listing; India App Store, iPhone and English, with beta early access and limited spots.
+[SLAP: AI Shopping, Chat & Find - Apple App Store India](https://apps.apple.com/in/app/slap-ai-shopping-chat-find/id6754876665) - official successor listing; India App Store, iPhone and English, with beta early access and limited spots.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

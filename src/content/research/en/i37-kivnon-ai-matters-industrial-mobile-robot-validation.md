@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i37-kivnon-ai-matters-industrial-mobile-robot-validation.webp"
-imageAlt: "Kivnon/AI-MATTERS industrial mobile-robot validation — organisation mark from ai-matters.eu"
+imageAlt: "Kivnon/AI-MATTERS industrial mobile-robot validation - organisation mark from ai-matters.eu"
 imageWidth: 360
 imageHeight: 206
 imageSourceUrl: "https://ai-matters.eu/"
@@ -50,7 +50,7 @@ Measure mission completion, travel and queue time, deadlocks, replanning, manual
 
 AI-MATTERS is a request-based, Digital Europe/member-state co-funded facility. European-established companies may seek facilities, use cases, experts, experimentation and possible financial aid subject to eligibility, but no Kivnon-specific price or Spanish-node tariff is public. Kivnon offers tailored engineering and claims support and lower total cost of ownership, yet purchase price, service terms, energy assumptions, maintenance numerator, operating-hours denominator, downtime method and payback are undisclosed. No numeric return-on-investment or total-cost conclusion should be inferred. [1] [9]
 
-The practical conclusion is narrow but valuable: AI-MATTERS is a credible route for testing mobile-robot performance and safety before investment, and Kivnon exposes a concrete product target. Until a dated report names the model, facility, baseline, fleet size, safety authority, results and cost method, treat the alleged linkage as an unverified lead—not a customer outcome, certification or commissioning benchmark.
+The practical conclusion is narrow but valuable: AI-MATTERS is a credible route for testing mobile-robot performance and safety before investment, and Kivnon exposes a concrete product target. Until a dated report names the model, facility, baseline, fleet size, safety authority, results and cost method, treat the alleged linkage as an unverified lead - not a customer outcome, certification or commissioning benchmark.
 
 ## Sources and next reading
 

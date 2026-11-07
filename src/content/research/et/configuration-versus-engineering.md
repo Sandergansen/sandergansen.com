@@ -7,7 +7,7 @@ kind: "research"
 bodyLanguage: "et"
 historical: false
 image: "/images/research/configuration-versus-engineering.webp"
-imageAlt: "Supra Cabinets: bounded configuration is not bespoke engineering — organisation mark from www.vividworks.com"
+imageAlt: "Supra Cabinets: bounded configuration is not bespoke engineering - organisation mark from www.vividworks.com"
 imageWidth: 800
 imageHeight: 189
 imageSourceUrl: "https://www.vividworks.com/customer-story/supra-cabinets"

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f49-rundoo.webp"
-imageAlt: "Rundoo — organisation mark from rundoo.ai"
+imageAlt: "Rundoo - organisation mark from rundoo.ai"
 imageWidth: 1200
 imageHeight: 213
 imageSourceUrl: "https://rundoo.ai/"
@@ -60,14 +60,14 @@ Measure migration corrections, exception rates, review minutes, stock-outs, marg
 
 ## References
 
-[1]: https://rundoo.ai/ "Rundoo — Technology for independent supply stores"
+[1]: https://rundoo.ai/ "Rundoo - Technology for independent supply stores"
 [2]: https://rundoo.ai/industries/lbm/ "Lumber & building materials software"
 [3]: https://rundoo.ai/pricing/ "Rundoo pricing"
 [4]: https://rundoo.ai/faq/ "Rundoo common questions"
 [5]: https://rundoo.ai/insights/try-ai-first/ "Try AI First"
 [6]: https://rundoo.ai/b/press-release/ "Rundoo Announces $48 Million in Financing"
 [7]: https://www.businesswire.com/news/home/20260819537737/en/Rundoo-the-AI-First-Platform-for-Independent-Supply-Stores-Announces-%2448-Million-in-Financing "Rundoo, the AI-First Platform for Independent Supply Stores, Announces $48 Million in Financing"
-[8]: https://rundoo.ai/careers/account-executive/ "Account Executive — About Rundoo and fundraising"
+[8]: https://rundoo.ai/careers/account-executive/ "Account Executive - About Rundoo and fundraising"
 [9]: https://www.lbmjournal.com/resources/partner-content/article/15837051/rundoo-the-aifirst-pos-built-for-independent-lumber-yards "The AI-First POS Built for Independent Lumberyards"
 [10]: https://rundoo.ai/clients/missouri-river-lumber/ "20 Hours a Week Back: Missouri River Lumber"
 [11]: https://rundoo.ai/clients/allpro-paint/ "How an Atlanta paint store used Dooey to win customers back"

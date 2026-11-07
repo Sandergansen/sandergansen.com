@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i28-ai-matters-textile-furniture-manufacturing-validation-node.webp"
-imageAlt: "AI-MATTERS textile/furniture manufacturing validation node — organisation mark from ai-matters.eu"
+imageAlt: "AI-MATTERS textile/furniture manufacturing validation node - organisation mark from ai-matters.eu"
 imageWidth: 360
 imageHeight: 206
 imageSourceUrl: "https://ai-matters.eu/"
@@ -44,7 +44,7 @@ A sensible workflow is to scope the request, permission the records, define draw
 
 A custom-work experiment also needs machines and tooling, dimensions, joinery or seam constraints, materials and substitutions, tolerances, capacity, lead-time assumptions, operator qualifications and certification evidence. Public AI-MATTERS material does not promise to maintain those records, calculate price, apply tax or trade terms, reconcile revisions or guarantee a model recommendation. Human approval remains authoritative.
 
-## What the outcomes do—and do not—show
+## What the outcomes do - and do not - show
 
 FBK reports machine vision and digital twins as application areas and describes a Robotizr example involving formal-methods validation of robotic-system reliability and safety. Fraunhofer describes human-robot collaboration, mobile robots, computer vision and AI-assisted process optimisation and quality control. MADE describes demonstrations, prototypes, proof-of-concepts and real-system simulations. None supplies a named textile or furniture manufacturer, reproducible textile data, or a measured defect, training-time, throughput, scrap, quote-conversion or revenue result. [3] [4] [9]
 

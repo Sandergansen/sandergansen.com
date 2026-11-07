@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f07-higharc.webp"
-imageAlt: "Higharc — organisation icon from www.higharc.com"
+imageAlt: "Higharc - organisation icon from www.higharc.com"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.higharc.com/company/about"
@@ -44,7 +44,7 @@ The enterprise resource planning path includes comma-separated-value or file imp
 
 This is an illustrative application, not a reported deployment. Choose one live community and encode its canonical plan, options, material identities, price version, code rules, lot conditions and approved exclusions. Compare the existing process with Higharc while retaining human design, code, estimating and commercial approvals. Measure time per closing plan and permit set, revision and rework rates, quantity discrepancies, change orders, conversion and gross margin with named denominators. Test stale prices, incompatible options, unit mappings, permissions, export completeness and rollback before scaling.
 
-Higharc’s funding history—$21 million Series A and $25.8 million cumulative capital in 2021, $53 million Series B and $78.7 million cumulative in 2024, then a $95 million Series C and more than $170 million cumulative in June 2026—signals expansion, not adoption, profitability or proven return on investment. The 2024 disclosure says customers represented more than 40,000 homes and $19 billion in new-home sales volume; that is company-reported reach, not causal evidence. [3] [4] [11]
+Higharc’s funding history - $21 million Series A and $25.8 million cumulative capital in 2021, $53 million Series B and $78.7 million cumulative in 2024, then a $95 million Series C and more than $170 million cumulative in June 2026 - signals expansion, not adoption, profitability or proven return on investment. The 2024 disclosure says customers represented more than 40,000 homes and $19 billion in new-home sales volume; that is company-reported reach, not causal evidence. [3] [4] [11]
 
 ## Sources and next reading
 

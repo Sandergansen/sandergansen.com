@@ -13,7 +13,7 @@ image: "/images/writing/supplied/my-personal-review-of-the-year-2022.webp"
 imageAlt: "My personal review of the year 2022"
 imageWidth: 1100
 imageHeight: 825
-gallery: [{"src": "/images/writing/supplied/my-personal-review-of-the-year-2022-2.webp", "alt": "My personal review of the year 2022 — image 2", "width": 1100, "height": 825}, {"src": "/images/writing/supplied/my-personal-review-of-the-year-2022-3.webp", "alt": "My personal review of the year 2022 — image 3", "width": 440, "height": 587}]
+gallery: [{"src": "/images/writing/supplied/my-personal-review-of-the-year-2022-2.webp", "alt": "My personal review of the year 2022 - image 2", "width": 1100, "height": 825}, {"src": "/images/writing/supplied/my-personal-review-of-the-year-2022-3.webp", "alt": "My personal review of the year 2022 - image 3", "width": 440, "height": 587}]
 ---
 
 This year has been all about getting more involved with the web3 community and continuing to build new products while growing the family and buying our first home.

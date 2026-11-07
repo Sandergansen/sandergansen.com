@@ -13,7 +13,7 @@ image: "/images/writing/supplied/my-personal-review-of-the-year-2023.webp"
 imageAlt: "My personal review of the year 2023"
 imageWidth: 782
 imageHeight: 587
-gallery: [{"src": "/images/writing/supplied/my-personal-review-of-the-year-2023-1.webp", "alt": "My personal review of the year 2023 — image 2", "width": 1100, "height": 825}, {"src": "/images/writing/supplied/my-personal-review-of-the-year-2023-2.webp", "alt": "My personal review of the year 2023 — image 3", "width": 640, "height": 853}]
+gallery: [{"src": "/images/writing/supplied/my-personal-review-of-the-year-2023-1.webp", "alt": "My personal review of the year 2023 - image 2", "width": 1100, "height": 825}, {"src": "/images/writing/supplied/my-personal-review-of-the-year-2023-2.webp", "alt": "My personal review of the year 2023 - image 3", "width": 640, "height": 853}]
 ---
 
 This year started with a downward cycle, but by the end, its course changed again with the help of some new Internet frens, and I managed to travel a lot, this time also with Lele.

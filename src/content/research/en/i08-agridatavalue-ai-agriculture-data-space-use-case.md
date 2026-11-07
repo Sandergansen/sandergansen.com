@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i08-agridatavalue-ai-agriculture-data-space-use-case.webp"
-imageAlt: "AgriDataValue AI agriculture data-space use case — organisation mark from agridatavalue.eu"
+imageAlt: "AgriDataValue AI agriculture data-space use case - organisation mark from agridatavalue.eu"
 imageWidth: 1200
 imageHeight: 318
 imageSourceUrl: "https://agridatavalue.eu/index.php/2025/03/17/enhancing-agricultural-data-models-and-semantic-interoperability/"
@@ -56,15 +56,15 @@ The practical lesson is therefore precise. AgriDataValue is a credible standards
 
 ## References
 
-[1]: https://cordis.europa.eu/project/id/101086461 "Smart Farm and Agri-environmental Big Data Space — CORDIS project 101086461"
-[2]: https://agridatavalue.eu/index.php/usecases/ "Use Cases — AgriDataValue"
+[1]: https://cordis.europa.eu/project/id/101086461 "Smart Farm and Agri-environmental Big Data Space - CORDIS project 101086461"
+[2]: https://agridatavalue.eu/index.php/usecases/ "Use Cases - AgriDataValue"
 [3]: https://nma.lrv.lt/en/news/vision-shared-at-agridatavalue-liaison-webinar-data-spaces-and-interoperability-in-agriculture-R71 "Vision Shared at AgriDataValue Liaison Webinar: Data Spaces and Interoperability in Agriculture"
 [4]: https://agridatavalue.eu/index.php/2025/03/17/enhancing-agricultural-data-models-and-semantic-interoperability/ "Enhancing Agricultural Data Models and Semantic Interoperability"
 [5]: https://agridatavalue.eu/index.php/2026/07/15/from-semantic-interoperability-to-operational-intelligence/ "From Semantic Interoperability To Operational Intelligence"
 [6]: https://agridatavalue.eu/index.php/2026/08/04/practical-ai-meets-data-sovereignty-inside-agridatavalues-integrated-agricultural-platform/ "Practical AI Meets Data Sovereignty: Inside AgriDataValue’s Integrated Agricultural Platform"
 [7]: https://github.com/sentinel-hub/eo-learn-examples/tree/main/AgriDataValue "eo-learn-examples/AgriDataValue"
 [8]: https://agridatavalue.eu/wp-content/uploads/2026/01/D6.12-Practice-Abstract-Volume-2.pdf "Deliverable D6.12: Practice Abstract Volume 2"
-[9]: https://agridatavalue.eu/index.php/usecasecluster-6/ "Use Case Cluster #6 — CAP Realization"
+[9]: https://agridatavalue.eu/index.php/usecasecluster-6/ "Use Case Cluster #6 - CAP Realization"
 [10]: https://digital-strategy.ec.europa.eu/en/library/first-structured-sectoral-dialogue-under-apply-ai-agriculture-leads-way "First structured sectoral dialogue under Apply AI – Agriculture leads the way"
 
 ## Additional retained sources

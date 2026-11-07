@@ -7,7 +7,7 @@ kind: research
 bodyLanguage: en
 historical: false
 image: "/images/research/search-before-agentic-checkout.webp"
-imageAlt: "Kesko's search case: product discovery before agentic checkout — organisation mark from www.lupasearch.com"
+imageAlt: "Kesko's search case: product discovery before agentic checkout - organisation mark from www.lupasearch.com"
 imageWidth: 800
 imageHeight: 158
 imageSourceUrl: "https://www.lupasearch.com/case-studies/kesko-senukai/"

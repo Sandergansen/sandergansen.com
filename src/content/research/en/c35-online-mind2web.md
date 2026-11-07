@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c35-online-mind2web.webp"
-imageAlt: "Online-Mind2Web — organisation mark from arxiv.org"
+imageAlt: "Online-Mind2Web - organisation mark from arxiv.org"
 imageWidth: 800
 imageHeight: 360
 imageSourceUrl: "https://arxiv.org/html/2504.01382v4"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A browser agent can follow instructions on a live website and still fail the business question behind the task: applying the wrong price or date filter, confusing a product with an accessory, or explaining an incorrect action convincingly. Online-Mind2Web tests that navigation problem directly—but it is not a shopping, request-for-quote, negotiation, payment or product-data service.
+A browser agent can follow instructions on a live website and still fail the business question behind the task: applying the wrong price or date filter, confusing a product with an accessory, or explaining an incorrect action convincingly. Online-Mind2Web tests that navigation problem directly - but it is not a shopping, request-for-quote, negotiation, payment or product-data service.
 
 ## What the benchmark tests
 
@@ -38,23 +38,23 @@ The paper attributes 57.7% of Operator errors to filtering or sorting and 19.6% 
 
 Online-Mind2Web v2 records action, thought, screenshot and URL per step. WebJudge derives task key points, selects screenshots and makes a binary judgment from evidence and action history; official guidance rejects final agent prose because it may hallucinate. Against human labels, o4-mini WebJudge reached 85.7% agreement with a 3.8-point average success-rate gap, while WebJudge-7B reached 87.0% and a 3.9-point gap. This supports iteration, not ground truth. [1] [2]
 
-Maintenance is part of measurement: the repository records 36 invalid or CAPTCHA tasks replaced on 3 November 2025—12% of 300—with later updates through 15 May 2026. Report task version, run date, unavailability policy, model or harness and evaluator beside every score. [2] [3]
+Maintenance is part of measurement: the repository records 36 invalid or CAPTCHA tasks replaced on 3 November 2025 - 12% of 300 - with later updates through 15 May 2026. Report task version, run date, unavailability policy, model or harness and evaluator beside every score. [2] [3]
 
-Browser Use reported 291/300, or 97%, and separately 291/298, or 97.7%, after excluding two tasks it called impossible. This is a vendor self-evaluation scored by its Claude final-response judge, using a different evidence standard from official v2—not demonstrated official human evaluation or customer performance. Careerflow describes more-than-one reviewer, quality assurance and final review, but publishes no denominator, agreement, adjudication policy or validated score. [2] [4] [5] [6]
+Browser Use reported 291/300, or 97%, and separately 291/298, or 97.7%, after excluding two tasks it called impossible. This is a vendor self-evaluation scored by its Claude final-response judge, using a different evidence standard from official v2 - not demonstrated official human evaluation or customer performance. Careerflow describes more-than-one reviewer, quality assurance and final review, but publishes no denominator, agreement, adjudication policy or validated score. [2] [4] [5] [6]
 
 ## An illustrative business test
 
 For an illustrative distributor, apply the benchmark pattern to one product family before granting an agent access to supplier messages or carts. Create versioned tasks to identify the correct variant, apply unit and fit constraints, compare current prices and dates, and abstain when a fact is missing. Store SKU, source URL, timestamp, action evidence, task version and correction owner. Keep product and quote truth separate from browser navigation; the catalogue, commercial system or named technical owner remains authoritative.
 
-Replay clean, stale, ambiguous and near-duplicate cases. Measure constraint application, wrong-item rate, source-linked accuracy, freshness, clarification and reviewer correction—not just completion. Use automatic judging for iteration, while requiring human approval before supplier messages, cart changes, commitments or payment. Online-Mind2Web is a pre-production realism gate, not a safety, market-readiness or return-on-investment certificate.
+Replay clean, stale, ambiguous and near-duplicate cases. Measure constraint application, wrong-item rate, source-linked accuracy, freshness, clarification and reviewer correction - not just completion. Use automatic judging for iteration, while requiring human approval before supplier messages, cart changes, commitments or payment. Online-Mind2Web is a pre-production realism gate, not a safety, market-readiness or return-on-investment certificate.
 
 ## Sources and next reading
 
-[Official repository](https://github.com/OSU-NLP-Group/Online-Mind2Web) — code, task updates, v2 schema and WebJudge guidance. Public browsing; research infrastructure only.
+[Official repository](https://github.com/OSU-NLP-Group/Online-Mind2Web) - code, task updates, v2 schema and WebJudge guidance. Public browsing; research infrastructure only.
 
-[Dataset card](https://huggingface.co/datasets/osunlp/Online-Mind2Web) — task fields and maintenance policy. Files require logged-in acceptance; English and no regional coverage claim.
+[Dataset card](https://huggingface.co/datasets/osunlp/Online-Mind2Web) - task fields and maintenance policy. Files require logged-in acceptance; English and no regional coverage claim.
 
-[Official leaderboard](https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard) — project-linked application; no placement is asserted.
+[Official leaderboard](https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard) - project-linked application; no placement is asserted.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

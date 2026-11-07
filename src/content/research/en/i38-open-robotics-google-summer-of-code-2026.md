@@ -1,6 +1,6 @@
 ---
 title: "Open Robotics GSoC: deterministic robotics infrastructure, not an autonomous quote-to-order system"
-summary: "The 2026 Open Robotics Google Summer of Code work shows where open-source simulation, control and fleet orchestration can support industrial robotics—and where engineering, safety and commercial authority still remain outside the stack."
+summary: "The 2026 Open Robotics Google Summer of Code work shows where open-source simulation, control and fleet orchestration can support industrial robotics - and where engineering, safety and commercial authority still remain outside the stack."
 date: "2026-11-04"
 tags: ["Robotics", "Manufacturing", "Infrastructure", "Agentic commerce"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i38-open-robotics-google-summer-of-code-2026.webp"
-imageAlt: "Open Robotics Google Summer of Code 2026 — organisation icon from discourse.openrobotics.org"
+imageAlt: "Open Robotics Google Summer of Code 2026 - organisation icon from discourse.openrobotics.org"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://discourse.openrobotics.org/t/osrf-google-summer-of-code-2026/53266"
@@ -26,7 +26,7 @@ A machinery business may have robots, mobile equipment and simulation models but
 
 ## What the 2026 programme actually covers
 
-Open Robotics announced 13 Google Summer of Code projects across five areas—Robot Operating System (ROS), Gazebo simulation, Open-RMF fleet coordination, ros2_control and ROS Infrastructure—on 16 March 2026. This is a contributor-development programme producing upstream work under maintainer review, not one deployable business application. The public programme page exposes selected projects, while the wider list is linked separately. [1] [2]
+Open Robotics announced 13 Google Summer of Code projects across five areas - Robot Operating System (ROS), Gazebo simulation, Open-RMF fleet coordination, ros2_control and ROS Infrastructure - on 16 March 2026. This is a contributor-development programme producing upstream work under maintainer review, not one deployable business application. The public programme page exposes selected projects, while the wider list is linked separately. [1] [2]
 
 For an industrial integrator, the useful interpretation is a technical substrate. An external system could hold the request, drawing or machine record; adapters could turn approved state into ROS interfaces; simulation could test a model; controllers could execute a bounded trajectory; and a fleet layer could coordinate robots and infrastructure. The programme itself does not ingest drawings, infer manufacturability, search supplier capacity, issue an RFQ, calculate a price, approve an offer, invoice or provide maintenance.
 
@@ -48,7 +48,7 @@ Its next-generation design proposes replaceable modules for traffic planning, ta
 
 Consider a manufacturer coordinating mobile robots, workcells and lifts. Store approved machine and task records in the existing product-lifecycle or enterprise system. Version the robot model, coordinate frames, units, controller limits and capability claims. Test the bridge in Gazebo, execute bounded trajectories through ros2_control, and let Open-RMF coordinate shared infrastructure. Require the engineering or safety owner to approve release; let the ERP or customer system record the commercial result.
 
-Test stale revisions, wrong namespaces, incompatible message types, omitted joints, sparse waypoints and stale fleet state—not only clean demonstrations. Measure bridge failures, trajectory violations, intervention rate, recovery time and repeatability. Do not treat a successful simulation as proof of a safe factory action, or open-source availability as zero total cost of ownership. Open-RMF and ros2_control repositories are Apache License 2.0, but integration, support, safety validation and deployment services have no verified 2026 price in the record. [10] [11]
+Test stale revisions, wrong namespaces, incompatible message types, omitted joints, sparse waypoints and stale fleet state - not only clean demonstrations. Measure bridge failures, trajectory violations, intervention rate, recovery time and repeatability. Do not treat a successful simulation as proof of a safe factory action, or open-source availability as zero total cost of ownership. Open-RMF and ros2_control repositories are Apache License 2.0, but integration, support, safety validation and deployment services have no verified 2026 price in the record. [10] [11]
 
 The evidence supports Open Robotics GSoC as a credible contributor roadmap and integration building block. The ros2_control demonstration is concrete; automated bridging and next-generation Open-RMF stages remain proposed or developing. Nothing establishes quote acceptance, procurement, contracting, invoicing, EU machinery conformity, cybersecurity certification or autonomous production.
 

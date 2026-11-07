@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i14-estonian-oil-shale-process-digitalisation-opportunity.webp"
-imageAlt: "Estonian oil-shale process digitalisation opportunity — organisation mark from www.enefit.com"
+imageAlt: "Estonian oil-shale process digitalisation opportunity - organisation mark from www.enefit.com"
 imageWidth: 800
 imageHeight: 174
 imageSourceUrl: "https://www.enefit.com/en/-/investori-uudised/eesti-energia-kontserni-auditeerimata-2026-aasta-ii-kvartali-tulemused"
@@ -44,7 +44,7 @@ The related Kaggle competition forecast prosumer consumption and production, ope
 
 For an illustrative application, a process manufacturer could begin with one emissions-relevant asset or bounded maintenance question. Assemble versioned drawings, equipment tags, historian, laboratory, maintenance and permit data. Use a deterministic mass, energy and emissions baseline alongside a conservative anomaly or forecasting model. A plant operator, maintenance engineer or environmental authority remains authoritative; the system should produce a traceable recommendation, not a set-point change or supplier commitment.
 
-Test in read-only or shadow mode against a defined pre-period. Measure false alarms, avoided downtime, energy per tonne, emissions and cost, retaining source versions behind recommendations. Mixed units or wet/dry bases, stale calibration, wrong revisions, missing failure labels and commissioning-period capacity changes can produce unsafe answers. Supplier lead times, taxes, certificates and permits also need current authoritative records. The opportunity is a governed engineering brief, maintenance insight or technical request for quotation—not evidence that an external agent may write to plant systems or approve procurement.
+Test in read-only or shadow mode against a defined pre-period. Measure false alarms, avoided downtime, energy per tonne, emissions and cost, retaining source versions behind recommendations. Mixed units or wet/dry bases, stale calibration, wrong revisions, missing failure labels and commissioning-period capacity changes can produce unsafe answers. Supplier lead times, taxes, certificates and permits also need current authoritative records. The opportunity is a governed engineering brief, maintenance insight or technical request for quotation - not evidence that an external agent may write to plant systems or approve procurement.
 
 ## What remains unproven
 

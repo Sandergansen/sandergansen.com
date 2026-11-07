@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f10-fictiv.webp"
-imageAlt: "Fictiv — organisation mark from www.fictiv.com"
+imageAlt: "Fictiv - organisation mark from www.fictiv.com"
 imageWidth: 800
 imageHeight: 260
 imageSourceUrl: "https://www.fictiv.com/articles/fictiv-introduces-instant-injection-molding-quotes"
@@ -24,7 +24,7 @@ imageDarkBackground: false
 
 ## The custom-part problem is delay and uncertainty
 
-A buyer with a released computer-aided design (CAD) file can still lose days coordinating suppliers, clarifying manufacturability, comparing processes and chasing inspection evidence. Fictiv addresses that gap with a digital quote-to-order front end backed by manufacturing engineers, production partners and logistics. It is aimed particularly at prototypes, bridge production, maintenance and repair, and low-volume custom work—not an undifferentiated catalogue of commodity parts. An independent 2021 report described a historical sweet spot of roughly 1,000–10,000 units. [3] [4]
+A buyer with a released computer-aided design (CAD) file can still lose days coordinating suppliers, clarifying manufacturability, comparing processes and chasing inspection evidence. Fictiv addresses that gap with a digital quote-to-order front end backed by manufacturing engineers, production partners and logistics. It is aimed particularly at prototypes, bridge production, maintenance and repair, and low-volume custom work - not an undifferentiated catalogue of commodity parts. An independent 2021 report described a historical sweet spot of roughly 1,000–10,000 units. [3] [4]
 
 The workflow starts with a 3D model or drawing, quantity, delivery requirements and special instructions. Eligible work can receive automated design-for-manufacture (DFM) feedback and pricing; complex work goes through a request for quotation (RFQ) and human engineering review. Fictiv says ordinary quotes generally arrive within two business days, while its March 2026 injection-moulding announcement adds immediate price and lead-time visibility for qualifying designs. Complex or non-qualifying jobs remain engineer-reviewed. [1] [2]
 
@@ -54,14 +54,14 @@ The customer retains ownership of uploaded specifications but grants Fictiv and 
 
 For an illustrative robotics or industrial-equipment manufacturer, select one revision-controlled part family with usable CAD, drawing, material, finish, tolerance, quantity and delivery data. Compare an incumbent route with Fictiv on delivered cost, lead time, exception labour, first-article results, inspection evidence, defects and freight or customs charges. Require engineering review for ambiguous geometry, capacity confirmation and two-person approval before a binding order.
 
-Keep the source revision, quote assumptions, partner and inspection records, and distinguish a draft recommendation from an approved commercial offer. A useful pilot tests wrong revisions, incompatible materials, stale prices and non-qualifying geometries—not only clean instant quotes. The decision summary from this case is practical: Fictiv may reduce sourcing friction for CAD-defined custom work, but speed claims and modeled savings should be validated against the buyer’s own quality and cost baseline.
+Keep the source revision, quote assumptions, partner and inspection records, and distinguish a draft recommendation from an approved commercial offer. A useful pilot tests wrong revisions, incompatible materials, stale prices and non-qualifying geometries - not only clean instant quotes. The decision summary from this case is practical: Fictiv may reduce sourcing friction for CAD-defined custom work, but speed claims and modeled savings should be validated against the buyer’s own quality and cost baseline.
 
 ## Sources and next reading
 
-- [Fictiv platform](https://www.fictiv.com/) — public site; account required to upload, quote or order.
-- [Fictiv digital platform workflow](https://www.fictiv.com/our-platform) — public workflow overview.
-- [Materials.AI](https://www.fictiv.com/ai/materials) — public landing page; interactive use requires access.
-- [Fictiv quality assurance](https://www.fictiv.com/quality-assurance) — public partner and quality-control description.
+- [Fictiv platform](https://www.fictiv.com/) - public site; account required to upload, quote or order.
+- [Fictiv digital platform workflow](https://www.fictiv.com/our-platform) - public workflow overview.
+- [Materials.AI](https://www.fictiv.com/ai/materials) - public landing page; interactive use requires access.
+- [Fictiv quality assurance](https://www.fictiv.com/quality-assurance) - public partner and quality-control description.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

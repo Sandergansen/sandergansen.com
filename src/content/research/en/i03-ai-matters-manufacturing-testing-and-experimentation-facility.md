@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i03-ai-matters-manufacturing-testing-and-experimentation-facility.webp"
-imageAlt: "AI-MATTERS manufacturing Testing and Experimentation Facility — organisation mark from ai-matters.eu"
+imageAlt: "AI-MATTERS manufacturing Testing and Experimentation Facility - organisation mark from ai-matters.eu"
 imageWidth: 360
 imageHeight: 206
 imageSourceUrl: "https://ai-matters.eu/"
@@ -32,7 +32,7 @@ The Czech node lists testbeds and datasets covering data governance, digital twi
 
 ## What the named cases actually report
 
-SMAUT Technology used the RICAIP Testbed Prague for autonomous-mowing prototyping, data recording and AI development. The work combined satellite-denied localisation with LiDAR, camera, radar and ultrasonic sensor fusion, mapping, obstacle recognition, route optimisation, system integration and cyber-resilience testing. Reported outputs were a functional prototype, new datasets, integrated algorithms and a deployment/security audit. SMAUT’s statement that its machines maintain more than 80,000 hectares annually, mostly solar parks, is an operating claim—not an AI-MATTERS uplift or independently verified result. [6]
+SMAUT Technology used the RICAIP Testbed Prague for autonomous-mowing prototyping, data recording and AI development. The work combined satellite-denied localisation with LiDAR, camera, radar and ultrasonic sensor fusion, mapping, obstacle recognition, route optimisation, system integration and cyber-resilience testing. Reported outputs were a functional prototype, new datasets, integrated algorithms and a deployment/security audit. SMAUT’s statement that its machines maintain more than 80,000 hectares annually, mostly solar parks, is an operating claim - not an AI-MATTERS uplift or independently verified result. [6]
 
 In the CASP/LMS case, robotic manipulators, industrial sensors and a digital twin were used for multi-robot planning and resource orchestration. The case page reports minor reconfiguration falling from 1–2 months to 5.5 hours, complete transitions taking a few days, 100% collision avoidance, 85% resource utilisation, 96% motion-planning accuracy and 100% uptime during testing. These are provider/customer pilot claims: the test period, run count, denominators, definitions and environment coverage are not published. “100%” therefore describes the reported test set, not general production safety or reliability. [7]
 
@@ -42,13 +42,13 @@ The BUMET/Affix Engineering bin-picking feasibility study provides an equally im
 
 ## An illustrative manufacturer test
 
-Consider an illustrative metal-component manufacturer considering robotic picking. It could submit representative part families, released drawings, revisions, materials, tolerances, lighting, calibration data, cycle-time targets and recovery requirements. The technical owner—not an assistant or testbed—should define acceptable false picks, pose errors, downtime and operator intervention. Compare digital-twin predictions with shop-floor observations across variants, retain dataset sources and revisions, and set a capital gate before treating a demonstration as deployable.
+Consider an illustrative metal-component manufacturer considering robotic picking. It could submit representative part families, released drawings, revisions, materials, tolerances, lighting, calibration data, cycle-time targets and recovery requirements. The technical owner - not an assistant or testbed - should define acceptable false picks, pose errors, downtime and operator intervention. Compare digital-twin predictions with shop-floor observations across variants, retain dataset sources and revisions, and set a capital gate before treating a demonstration as deployable.
 
 AI-MATTERS states that participating companies retain data ownership and control, with contractual intellectual-property terms and controlled access. That is a governance position, not proof of identical controls at every node. Units, coordinate frames, timestamps, calibration, permissions, certificates, maintenance state and capacity still need project-specific ownership. Human technical, quality and commercial authorities remain responsible for acceptance. [3]
 
 ## Read the evidence at the right scale
 
-AI-MATTERS is stated to run through the end of 2027. The homepage describes 22 partners and EUR30 million in European Union funding; other official pages describe 24 or 25 institutions and, in the Fraunhofer account, EUR60 million total funding. These figures should not be collapsed without identifying the applicable grant version. [2] [5] [10] No public price list, aid amount, reproducible protocol, raw dataset, independent audit, signed order, revenue uplift or production-scale deployment result was found. The strongest demonstrated value is disciplined technical experimentation—including discovering that a promising route is not ready—not autonomous procurement or guaranteed commercial success.
+AI-MATTERS is stated to run through the end of 2027. The homepage describes 22 partners and EUR30 million in European Union funding; other official pages describe 24 or 25 institutions and, in the Fraunhofer account, EUR60 million total funding. These figures should not be collapsed without identifying the applicable grant version. [2] [5] [10] No public price list, aid amount, reproducible protocol, raw dataset, independent audit, signed order, revenue uplift or production-scale deployment result was found. The strongest demonstrated value is disciplined technical experimentation - including discovering that a promising route is not ready - not autonomous procurement or guaranteed commercial success.
 
 ## Sources and next reading
 

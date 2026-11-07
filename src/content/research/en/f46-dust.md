@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f46-dust.webp"
-imageAlt: "Dust — organisation mark from dust.tt"
+imageAlt: "Dust - organisation mark from dust.tt"
 imageWidth: 1200
 imageHeight: 675
 imageSourceUrl: "https://dust.tt/blog/series-b-multiplayer-ai"
@@ -58,18 +58,18 @@ Dust is credible for governed retrieval, shared workflows and tool-connected dra
 
 ## Sources and next reading
 
-- [Dust web app and product overview](https://dust.tt/) — public overview; an account is required for workspace use.
-- [Dust pricing and self-serve plans](https://dust.tt/home/pricing) — public pricing; Business is self-serve and Enterprise is sales-led.
-- [Dust sales-agent workflows](https://dust.tt/home/solutions/sales) — public demos; live use requires an account and data connections.
-- [Dust developer data-source documentation](https://docs.dust.tt/docs/developer-platform/core-concepts/datasources) — public API documentation; execution requires an API key and workspace.
-- [Dust enterprise deployment overview](https://dust.tt/home/enterprise) — public overview; deployment and custom terms require vendor engagement.
+- [Dust web app and product overview](https://dust.tt/) - public overview; an account is required for workspace use.
+- [Dust pricing and self-serve plans](https://dust.tt/home/pricing) - public pricing; Business is self-serve and Enterprise is sales-led.
+- [Dust sales-agent workflows](https://dust.tt/home/solutions/sales) - public demos; live use requires an account and data connections.
+- [Dust developer data-source documentation](https://docs.dust.tt/docs/developer-platform/core-concepts/datasources) - public API documentation; execution requires an API key and workspace.
+- [Dust enterprise deployment overview](https://dust.tt/home/enterprise) - public overview; deployment and custom terms require vendor engagement.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 
 ## References
 
 [1]: https://dust.tt/blog/series-b-multiplayer-ai "Dust raises $40M Series B to scale multiplayer AI for human-agent collaboration"
-[2]: https://dust.tt/ "Dust — Multiplayer AI for human-agent collaboration"
+[2]: https://dust.tt/ "Dust - Multiplayer AI for human-agent collaboration"
 [3]: https://dust.tt/home/pricing "Dust pricing"
 [4]: https://docs.dust.tt/docs/user-documentation/admins/billing/subscriptions-and-payments "Subscriptions & Payments"
 [5]: https://techcrunch.com/2024/06/27/dust-grabs-another-16-million-for-its-enterprise-ai-assistants-connected-to-internal-data/ "Dust grabs another $16M for its enterprise AI assistants connected to internal data"

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f01-caddi.webp"
-imageAlt: "CADDi — organisation mark from caddi.com"
+imageAlt: "CADDi - organisation mark from caddi.com"
 imageWidth: 800
 imageHeight: 275
 imageSourceUrl: "https://caddi.com/en-us/company/history/"
@@ -46,7 +46,7 @@ This is an illustrative application, not a reported CADDi deployment. A manufact
 
 A historical quote is evidence, not a current price; a similar drawing is not proof of capacity. Keep role-based permissions, multi-factor authentication, single sign-on and audit logs around confidential drawings, and test malicious or stale retrieved instructions. Engineering approves technical fit; sourcing approves supplier selection and terms; authorised commercial owners approve any binding offer or purchase commitment. Public pricing is undisclosed and demo-based, so budget for extraction, integration, semantic mapping, migration, training and exception handling. [2] [3] [11]
 
-CADDi is a credible candidate for drawing and RFQ retrieval in custom manufacturing, with named deployments and measurable but provider-reported search outcomes. It should be evaluated as governed decision support—not yet as an autonomous purchasing agent, binding configure-price-quote system or universal ERP replacement. CADDi reports a $114 million Series D at a $1.2 billion valuation and $234 million total funding; earlier Series B and C disclosures should not be added to that current official total. [4] [5] [6]
+CADDi is a credible candidate for drawing and RFQ retrieval in custom manufacturing, with named deployments and measurable but provider-reported search outcomes. It should be evaluated as governed decision support - not yet as an autonomous purchasing agent, binding configure-price-quote system or universal ERP replacement. CADDi reports a $114 million Series D at a $1.2 billion valuation and $234 million total funding; earlier Series B and C disclosures should not be added to that current official total. [4] [5] [6]
 
 ## Sources and next reading
 

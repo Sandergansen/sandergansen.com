@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i51-european-commission-ai-act-model-contractual-clauses-for-procurement.webp"
-imageAlt: "European Commission AI Act model contractual clauses for procurement — source illustration from public-buyers-community.ec.europa.eu"
+imageAlt: "European Commission AI Act model contractual clauses for procurement - source illustration from public-buyers-community.ec.europa.eu"
 imageWidth: 740
 imageHeight: 498
 imageSourceUrl: "https://public-buyers-community.ec.europa.eu/communities/procurement-ai"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A procurement team can require an AI supplier to document a system and still know too little about whether its output fits a real industrial decision. The European Commission-supported Model Contractual Clauses for AI (MCC-AI) address that gap. They are a public-buyer clause library for intended use, data rights, documentation, oversight, incidents and audits—not a supplier-search engine, quoting system or compliance certificate.
+A procurement team can require an AI supplier to document a system and still know too little about whether its output fits a real industrial decision. The European Commission-supported Model Contractual Clauses for AI (MCC-AI) address that gap. They are a public-buyer clause library for intended use, data rights, documentation, oversight, incidents and audits - not a supplier-search engine, quoting system or compliance certificate.
 
 ## What the Commission package provides
 
@@ -42,7 +42,7 @@ Annex B and Articles 15–17 offer a way to reduce supplier dependency. Public-o
 
 Human oversight is explicit but not autonomous. Authorised people should understand limitations, detect anomalies, override or reverse output and stop the system safely. A manufacturer’s named owners must still approve a drawing revision, material, quote, supplier choice or quality result. The AI Act’s binding obligations and current timelines must be checked before signature: the Commission FAQ records extensions to 2 December 2027 for standalone high-risk systems and 2 August 2028 for AI embedded in regulated products. [5] [6] [7]
 
-## What the evidence does—and does not—show
+## What the evidence does - and does not - show
 
 The package is publicly available as three English artefacts, with translations announced in 24 EU languages. No public quantified savings, accuracy lift, cycle-time improvement, defect reduction, incident reduction, quote-conversion result or revenue outcome attributable to the updated MCC-AI was identified through 27 October 2026. No public adoption denominator or named customer implementation with a contract, audit or production KPI was found. Availability is not adoption. [1] [2] [3] [4]
 
@@ -62,13 +62,13 @@ Keep quote release, engineering feasibility, material selection, quality accepta
 
 ## References
 
-[1]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai "Procurement of AI — Public Buyers Community — European Commission"
+[1]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai "Procurement of AI - Public Buyers Community - European Commission"
 [2]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/updated-eu-ai-model-contractual-clauses "Updated EU AI model contractual clauses"
 [3]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai/news/translations-eu-ai-model-contractual-clauses-now-available-24 "Translations of EU AI model contractual clauses now available in 24 languages"
 [4]: https://public-buyers-community.ec.europa.eu/system/files/2025-05/Commentary.pdf "Commentary to the MCC-AI"
 [5]: https://public-buyers-community.ec.europa.eu/system/files/2025-05/Model%20Clauses%20High%20Risk.docx "Model Clauses High Risk"
-[6]: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727 "Consolidated text of Regulation (EU) 2024/1689 — 27 July 2026"
-[7]: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act "Navigating the AI Act — Questions and answers"
+[6]: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727 "Consolidated text of Regulation (EU) 2024/1689 - 27 July 2026"
+[7]: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act "Navigating the AI Act - Questions and answers"
 [8]: https://cruxdigits.nl/blog/mcc-ai-inkoopvoorwaarden-nederland/ "AI Procurement Clauses: Where the EU Models Fall Short"
 [9]: https://cdp.cooley.com/model-contractual-clauses-for-ai-procurement-in-the-eu-key-takeaways-for-ai-companies/ "Model Contractual Clauses for AI Procurement in the EU: Key Takeaways for AI Companies"
 [10]: https://buyingai.open-contracting.org/chapter/15-contract-clauses "Contract clauses"

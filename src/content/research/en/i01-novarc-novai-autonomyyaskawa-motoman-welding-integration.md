@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i01-novarc-novai-autonomyyaskawa-motoman-welding-integration.webp"
-imageAlt: "Novarc NovAI Autonomy–Yaskawa Motoman welding integration — organisation mark from www.novarctech.com"
+imageAlt: "Novarc NovAI Autonomy–Yaskawa Motoman welding integration - organisation mark from www.novarctech.com"
 imageWidth: 800
 imageHeight: 150
 imageSourceUrl: "https://www.novarctech.com/company/press-releases/novarc-and-yaskawa-enter-strategic-memorandum-of-understanding-to-advance-ai-powered-autonomous-welding-automation/"
@@ -22,7 +22,7 @@ imageDarkBackground: true
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A custom fabricator can have a capable robot and still lose time when root openings, gaps, tack placement or fit-up change from one joint to the next. Reprogramming, overwelding, grinding and rework are practical consequences of treating variable work like a fixed product. Novarc’s announced NovAI Autonomy integration with Yaskawa Motoman robots is aimed at that weld-cell problem—not at supplier discovery, quoting or autonomous order release.
+A custom fabricator can have a capable robot and still lose time when root openings, gaps, tack placement or fit-up change from one joint to the next. Reprogramming, overwelding, grinding and rework are practical consequences of treating variable work like a fixed product. Novarc’s announced NovAI Autonomy integration with Yaskawa Motoman robots is aimed at that weld-cell problem - not at supplier discovery, quoting or autonomous order release.
 
 ## What the named integration established
 
@@ -48,7 +48,7 @@ The data risks are equally concrete: a stale drawing, wrong material or thicknes
 
 ## An illustrative pilot, not a reported deployment
 
-For a structural or equipment fabricator, an illustrative first pilot would freeze the drawing, material and qualified procedure revisions for one weld family on a defined YRC1000 cell. The quality owner—not the adaptive system—would approve hold and release decisions. Record weld inches or metres per shift, cycle and arc-on time, first-pass acceptance, rework and grinding, scrap, interventions, stoppages and traceability completeness against the current programmed or manual process.
+For a structural or equipment fabricator, an illustrative first pilot would freeze the drawing, material and qualified procedure revisions for one weld family on a defined YRC1000 cell. The quality owner - not the adaptive system - would approve hold and release decisions. Record weld inches or metres per shift, cycle and arc-on time, first-pass acceptance, rework and grinding, scrap, interventions, stoppages and traceability completeness against the current programmed or manual process.
 
 The decision gate should require a named production site, weld-family scope, denominator, baseline, post-integration result and auditable quality records. Until then, NovAI–Yaskawa is a credible announced integration and demonstration. The SWR figures may inform pilot questions, but transferring them to this integration would overstate the public record.
 

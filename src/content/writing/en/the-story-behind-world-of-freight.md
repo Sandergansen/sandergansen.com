@@ -13,7 +13,7 @@ image: "/images/writing/supplied/the-story-behind-world-of-freight.gif"
 imageAlt: "The Story Behind World of Freight"
 imageWidth: 784
 imageHeight: 784
-gallery: [{"src": "/images/writing/supplied/the-story-behind-world-of-freight-2.webp", "alt": "The Story Behind World of Freight — image 2", "width": 600, "height": 400}]
+gallery: [{"src": "/images/writing/supplied/the-story-behind-world-of-freight-2.webp", "alt": "The Story Behind World of Freight - image 2", "width": 600, "height": 400}]
 ---
 
 Trucks, Trains, Ships, Planes, Rockets, Spaceships…

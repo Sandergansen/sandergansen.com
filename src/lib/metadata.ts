@@ -6,7 +6,7 @@ function absoluteRoute(locale: Locale, path: string) { const route = pathFor(loc
 type LocalePathOptions = Partial<Record<Locale,string>>
 export function pageMetadata(locale: Locale,path: string,title: string,description: string,alternatePaths?: LocalePathOptions): Metadata {
   const englishUrl=absoluteRoute('en',alternatePaths?.en??path);const estonianUrl=absoluteRoute('et',alternatePaths?.et??path);const canonical=absoluteRoute(locale,path)
-  return { title,description,alternates:{canonical,languages:{'en-GB':englishUrl,'et-EE':estonianUrl,'x-default':englishUrl}},openGraph:{type:'website',url:canonical,title:`${title} — Sander Gansen`,description,locale:locale==='en'?'en_GB':'et_EE',alternateLocale:locale==='en'?['et_EE']:['en_GB'],siteName:'Sander Gansen',images:[{url:'/share-card.png',width:1200,height:630,alt:'Sander Gansen — Product, AI & Market Leadership'}]},twitter:{card:'summary_large_image',title:`${title} — Sander Gansen`,description,images:['/share-card.png']} }
+  return { title,description,alternates:{canonical,languages:{'en-GB':englishUrl,'et-EE':estonianUrl,'x-default':englishUrl}},openGraph:{type:'website',url:canonical,title:`${title} - Sander Gansen`,description,locale:locale==='en'?'en_GB':'et_EE',alternateLocale:locale==='en'?['et_EE']:['en_GB'],siteName:'Sander Gansen',images:[{url:'/share-card.png',width:1200,height:630,alt:'Sander Gansen - Product, AI & Market Leadership'}]},twitter:{card:'summary_large_image',title:`${title} - Sander Gansen`,description,images:['/share-card.png']} }
 }
 export function articleMetadata(locale: Locale,base: string,post: WritingPost): Metadata {
   const consolidation = base === '/research' ? researchConsolidationFor(post.slug) : undefined

@@ -13,7 +13,7 @@ image: "/images/writing/supplied/how-far-does-world-of-freight-go.webp"
 imageAlt: "How Far Does World of Freight Go?"
 imageWidth: 1125
 imageHeight: 1090
-gallery: [{"src": "/images/writing/supplied/how-far-does-world-of-freight-go-2.webp", "alt": "How Far Does World of Freight Go? — image 2", "width": 3002, "height": 996}, {"src": "/images/writing/supplied/how-far-does-world-of-freight-go-3.webp", "alt": "How Far Does World of Freight Go? — image 3", "width": 4800, "height": 1999}]
+gallery: [{"src": "/images/writing/supplied/how-far-does-world-of-freight-go-2.webp", "alt": "How Far Does World of Freight Go? - image 2", "width": 3002, "height": 996}, {"src": "/images/writing/supplied/how-far-does-world-of-freight-go-3.webp", "alt": "How Far Does World of Freight Go? - image 3", "width": 4800, "height": 1999}]
 ---
 
 To infinity and beyond!

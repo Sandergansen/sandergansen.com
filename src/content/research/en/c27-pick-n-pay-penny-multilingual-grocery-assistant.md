@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c27-pick-n-pay-penny-multilingual-grocery-assistant.webp"
-imageAlt: "Pick n Pay Penny multilingual grocery assistant — organisation icon from www.pnp.co.za"
+imageAlt: "Pick n Pay Penny multilingual grocery assistant - organisation icon from www.pnp.co.za"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.pnp.co.za/pnp-asap-terms-and-conditions"
@@ -40,9 +40,9 @@ Penny can add or delete basket items, but the customer must choose delivery, app
 
 The same terms place payment with a third party after the customer submits an order. If stock is unavailable, the customer chooses a refund or another substitute; delivery timing is an estimate. No retained source establishes Penny authority to charge a card, reserve stock, choose substitutions, negotiate, schedule delivery or escalate to a human. The useful distinction is preparation versus commitment.
 
-## What the reported usage shows—and does not show
+## What the reported usage shows - and does not show
 
-Retail Brief Africa reported Pick n Pay’s analysis of hundreds of thousands of Penny conversations. More than 40% were product search or discovery, nearly 20% involved recipes or meal planning, and about 15% involved budget shopping. More than one in five conversations resulted in products being added to a basket. These are retailer-reported production observations with conversations—not unique customers, paid orders or fulfilled orders—as the denominator. [6]
+Retail Brief Africa reported Pick n Pay’s analysis of hundreds of thousands of Penny conversations. More than 40% were product search or discovery, nearly 20% involved recipes or meal planning, and about 15% involved budget shopping. More than one in five conversations resulted in products being added to a basket. These are retailer-reported production observations with conversations - not unique customers, paid orders or fulfilled orders - as the denominator. [6]
 
 The same report says Penny users shopped more categories and built larger baskets than the app average, but gives no exact count, interval, matched cohort, control group, basket-to-payment rate, gross merchandise value, margin or independent audit. The observation therefore indicates live use beyond novelty prompts, not causal commercial impact, conversion or return on investment. The app listing’s 30,000-plus products, 400-plus delivery destinations, 1M-plus downloads and roughly 50.7K reviews describe the wider app, not Penny adoption or performance. [8]
 
@@ -56,9 +56,9 @@ The technical or product owner should remain authoritative for fit, safety and a
 
 ## Sources and next reading
 
-- [Pick n Pay asap web shopping](https://www.pnp.co.za/) — official shopping channel; purchase requires an account and designated South African delivery coverage.
-- [Pick n Pay asap and SmartShopper Android app](https://play.google.com/store/apps/details?id=za.co.pnp.smartshopper) — official app listing; actual shopping requires an account, address and applicable South African coverage.
-- [Pick n Pay asap terms](https://www.pnp.co.za/pnp-asap-terms-and-conditions) — official AI and transaction boundaries; user must be 18 and delivery is limited to designated areas.
+- [Pick n Pay asap web shopping](https://www.pnp.co.za/) - official shopping channel; purchase requires an account and designated South African delivery coverage.
+- [Pick n Pay asap and SmartShopper Android app](https://play.google.com/store/apps/details?id=za.co.pnp.smartshopper) - official app listing; actual shopping requires an account, address and applicable South African coverage.
+- [Pick n Pay asap terms](https://www.pnp.co.za/pnp-asap-terms-and-conditions) - official AI and transaction boundaries; user must be 18 and delivery is limited to designated areas.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

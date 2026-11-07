@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f45-browser-use.webp"
-imageAlt: "Browser Use — organisation mark from browser-use.com"
+imageAlt: "Browser Use - organisation mark from browser-use.com"
 imageWidth: 800
 imageHeight: 801
 imageSourceUrl: "https://browser-use.com/posts/seed-round"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A buyer may need to search supplier portals, download a drawing or certificate, compare availability and turn scattered web facts into a request for quotation. The difficulty is not only navigation: a browser can expose a stale price, wrong revision, incompatible material or duplicate order. Browser Use is therefore a browser-action layer at the edge of a controlled buying process—not the product master, configure-price-quote system or approval authority.
+A buyer may need to search supplier portals, download a drawing or certificate, compare availability and turn scattered web facts into a request for quotation. The difficulty is not only navigation: a browser can expose a stale price, wrong revision, incompatible material or duplicate order. Browser Use is therefore a browser-action layer at the edge of a controlled buying process - not the product master, configure-price-quote system or approval authority.
 
 ## What Browser Use does
 
@@ -44,17 +44,17 @@ The company’s evaluation post reports 87% alignment between its judge and 200 
 
 ## An illustrative controlled pilot
 
-For an illustrative manufacturer buying a recurring component, start with read-only credentials on a small set of portals. Ask the agent to locate the exact supplier, part and revision, capture units, currency, availability, validity date and source evidence, then prepare—not send—an RFQ. The buyer or technical owner remains authoritative for compatibility, capacity, price acceptance and delivery commitment. Only after repeatable read-only performance should one reversible write action be considered, with domain and action allowlists, deterministic duplicate checks, named approval and rollback.
+For an illustrative manufacturer buying a recurring component, start with read-only credentials on a small set of portals. Ask the agent to locate the exact supplier, part and revision, capture units, currency, availability, validity date and source evidence, then prepare - not send - an RFQ. The buyer or technical owner remains authoritative for compatibility, capacity, price acceptance and delivery commitment. Only after repeatable read-only performance should one reversible write action be considered, with domain and action allowlists, deterministic duplicate checks, named approval and rollback.
 
-Measure completion, rework, wrong-entity and wrong-revision rates, blocked sites, duplicate submits, time and staff/model/browser/proxy cost separately for read-only and write-enabled flows. Public evidence includes 50,000 GitHub stars and 15,000-plus developers in the 2025 funding announcement—but no named customer-authored production case, measured industrial denominator or attributable return on investment.[1] [3] Browser access can shorten evidence collection when authority and consequential actions remain governed; a benchmark score does not authorise a purchase.
+Measure completion, rework, wrong-entity and wrong-revision rates, blocked sites, duplicate submits, time and staff/model/browser/proxy cost separately for read-only and write-enabled flows. Public evidence includes 50,000 GitHub stars and 15,000-plus developers in the 2025 funding announcement - but no named customer-authored production case, measured industrial denominator or attributable return on investment.[1] [3] Browser access can shorten evidence collection when authority and consequential actions remain governed; a benchmark score does not authorise a purchase.
 
 ## Sources and next reading
 
-- [Open-source GitHub repository](https://github.com/browser-use/browser-use) — Public local library and MIT-licensed source.
-- [Browser Use Cloud pricing](https://browser-use.com/pricing) — Public browser, model, credit and proxy pricing.
-- [Cloud quickstart/API documentation](https://docs.browser-use.com/cloud/quickstart) — Hosted browser and agent API access.
-- [Public benchmark repository](https://github.com/browser-use/benchmark) — Public runner and encrypted benchmark assets.
-- [Current benchmark comparison](https://browser-use.com/benchmarks/agents) — Provider-reported scores and cost comparison.
+- [Open-source GitHub repository](https://github.com/browser-use/browser-use) - Public local library and MIT-licensed source.
+- [Browser Use Cloud pricing](https://browser-use.com/pricing) - Public browser, model, credit and proxy pricing.
+- [Cloud quickstart/API documentation](https://docs.browser-use.com/cloud/quickstart) - Hosted browser and agent API access.
+- [Public benchmark repository](https://github.com/browser-use/benchmark) - Public runner and encrypted benchmark assets.
+- [Current benchmark comparison](https://browser-use.com/benchmarks/agents) - Provider-reported scores and cost comparison.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

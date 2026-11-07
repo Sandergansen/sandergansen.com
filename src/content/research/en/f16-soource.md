@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f16-soource.webp"
-imageAlt: "Soource — organisation mark from soource.com"
+imageAlt: "Soource - organisation mark from soource.com"
 imageWidth: 1200
 imageHeight: 254
 imageSourceUrl: "https://soource.com/"
@@ -46,7 +46,7 @@ The system should preserve source and revision lineage, flag unit or material in
 
 Consider an illustrative machinery or robotics producer seeking a non-catalogue component. This is not a reported Soource deployment. Start with one category and compare its candidate set with a known-good supplier set. Require evidence-backed matches for capability, material, tolerance, equipment and capacity. Run an approved request-for-information sequence, measure valid responses, false positives and reviewer time, then test export or write-back without corrupting the supplier master.
 
-Keep indicative estimates separate from binding offers. The procurement owner remains authoritative for supplier selection, negotiation and release. A useful result would be a faster, traceable starting point for qualified human work—not proof that the platform can buy, create a purchase order, pay or guarantee savings.
+Keep indicative estimates separate from binding offers. The procurement owner remains authoritative for supplier selection, negotiation and release. A useful result would be a faster, traceable starting point for qualified human work - not proof that the platform can buy, create a purchase order, pay or guarantee savings.
 
 ## Commercial fit and limits
 

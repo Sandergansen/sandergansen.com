@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c31-tau-bench.webp"
-imageAlt: "tau-bench — organisation mark from taubench.com"
+imageAlt: "tau-bench - organisation mark from taubench.com"
 imageWidth: 200
 imageHeight: 200
 imageSourceUrl: "https://taubench.com/"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A service agent can retrieve the right product yet make the wrong state change. τ-bench evaluates an agent that must converse, inspect data, follow policy and call tools—not merely answer a question. It is a laboratory benchmark, not a live customer-service deployment, payment product or procurement case.
+A service agent can retrieve the right product yet make the wrong state change. τ-bench evaluates an agent that must converse, inspect data, follow policy and call tools - not merely answer a question. It is a laboratory benchmark, not a live customer-service deployment, payment product or procurement case.
 
 ## What τ-bench actually tested
 
@@ -46,15 +46,15 @@ There is an unresolved source-control conflict: the paper reports 115 retail tas
 
 The independent SABER follow-up audited the tasks into τ-Bench Verified. On its revised Airline set, a Qwen3-Thinking-235B system rose from 58.5% to 78.2% in a three-run average using mutation-gated verification, targeted reflection and context cleaning. It used a Claude Sonnet 4 simulated user and 30-turn cap. Its trace analysis associated an additional mutating-action deviation with a 57–82% lower odds of task success, compared with 7–15% for a non-mutating deviation. This is a benchmark association, not a field causal estimate, and does not show that confirmation overhead works for real customers. [5]
 
-For an illustrative equipment or distributor workflow, create versioned fixtures for product identity, fit history, price policy, customer authority, tool schema and permitted state changes. Separate reads from quote, order, refund, supplier-contact and payment writes. Replay ambiguous and compound requests; measure both `pass^1` and all-runs-success; retain the trajectory and policy/data versions. The product or commercial owner—not the agent—must approve binding prices, orders or payments. A real-user pilot with a baseline is still required for adoption, accuracy, latency, customer burden or return-on-investment claims.
+For an illustrative equipment or distributor workflow, create versioned fixtures for product identity, fit history, price policy, customer authority, tool schema and permitted state changes. Separate reads from quote, order, refund, supplier-contact and payment writes. Replay ambiguous and compound requests; measure both `pass^1` and all-runs-success; retain the trajectory and policy/data versions. The product or commercial owner - not the agent - must approve binding prices, orders or payments. A real-user pilot with a baseline is still required for adoption, accuracy, latency, customer burden or return-on-investment claims.
 
 ## Sources and next reading
 
-[τ-bench official site and leaderboard](https://taubench.com/) — Public evaluation resource.
+[τ-bench official site and leaderboard](https://taubench.com/) - Public evaluation resource.
 
-[Original τ-bench code and data](https://github.com/sierra-research/tau-bench) — Public materials; original tasks are marked outdated.
+[Original τ-bench code and data](https://github.com/sierra-research/tau-bench) - Public materials; original tasks are marked outdated.
 
-[Current τ³-bench repository](https://github.com/sierra-research/tau2-bench) — Public current code; scores are not identical to 2024.
+[Current τ³-bench repository](https://github.com/sierra-research/tau2-bench) - Public current code; scores are not identical to 2024.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

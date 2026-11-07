@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f35-convoy.webp"
-imageAlt: "Convoy — organisation mark from convoy.com"
+imageAlt: "Convoy - organisation mark from convoy.com"
 imageWidth: 800
 imageHeight: 270
 imageSourceUrl: "https://convoy.com/brokers/"
@@ -24,7 +24,7 @@ imageDarkBackground: false
 
 Convoy is useful because its original Seattle brokerage closed in October 2023, while its technology was acquired, relaunched and later sold. The successor Platform is not evidence that the former brokerage survived.
 
-## What Convoy built—and what failed
+## What Convoy built - and what failed
 
 Founded in 2015, Convoy reported growth from hundreds of loads per week in 2016 to tens of thousands by 2019, with matching handled automatically. By 2022, it described more than 400,000 trucks and major shippers. Its historical products included automated reloads, Instant Bidding, Convoy Go, Convoy Connect and QuickPay; these claims do not prove every feature remained active at closure. [7] [8]
 
@@ -53,11 +53,11 @@ The retained funding lead lists Series C at $185 million, Series D at $400 milli
 
 ## Sources and next reading
 
-- [Convoy Platform broker workflow](https://convoy.com/brokers/) — public product information; sign-up/contact gate for use.
-- [Convoy Platform API documentation](https://docs.convoy.com/docs/overview) — public documentation; authorized broker access required.
-- [Convoy Platform production API](https://developer.convoy.com/broker) — authorized integration endpoint.
-- [Convoy Platform demo API](https://demo-developer.convoy.com/broker) — documented demo endpoint; authorization required.
-- [Convoy carrier app](https://play.google.com/store/apps/details?id=com.convoy.driver) — public app listing; carrier account requirements may apply.
+- [Convoy Platform broker workflow](https://convoy.com/brokers/) - public product information; sign-up/contact gate for use.
+- [Convoy Platform API documentation](https://docs.convoy.com/docs/overview) - public documentation; authorized broker access required.
+- [Convoy Platform production API](https://developer.convoy.com/broker) - authorized integration endpoint.
+- [Convoy Platform demo API](https://demo-developer.convoy.com/broker) - documented demo endpoint; authorization required.
+- [Convoy carrier app](https://play.google.com/store/apps/details?id=com.convoy.driver) - public app listing; carrier account requirements may apply.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

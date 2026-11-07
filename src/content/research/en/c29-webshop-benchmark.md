@@ -1,6 +1,6 @@
 ---
 title: "WebShop: product selection is not permission to buy"
-summary: "The WebShop benchmark shows how sequential product and variant selection can be evaluated in a realistic catalogue simulation—and why its scores do not demonstrate checkout, payment authority or retail ROI."
+summary: "The WebShop benchmark shows how sequential product and variant selection can be evaluated in a realistic catalogue simulation - and why its scores do not demonstrate checkout, payment authority or retail ROI."
 date: "2026-11-04"
 tags: ["AI evaluation", "Agentic commerce", "Product discovery", "Product information"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c29-webshop-benchmark.webp"
-imageAlt: "WebShop benchmark — organisation icon from webshop-pnlp.github.io"
+imageAlt: "WebShop benchmark - organisation icon from webshop-pnlp.github.io"
 imageWidth: 48
 imageHeight: 48
 imageSourceUrl: "https://webshop-pnlp.github.io/"
@@ -44,17 +44,17 @@ For 100 sampled instructions, zero-shot imitation learning plus reinforcement le
 
 ## An illustrative business use
 
-For a manufacturer or distributor, WebShop is best treated as a pre-production regression harness for query reformulation, equipment fit and variant matching—not evidence of autonomous commerce. An illustrative test should use current merchant-provided records, canonical product and variant identifiers, structured compatibility, attributes, price and availability, plus local-language requests. A technical or commercial owner should remain authoritative for substitutions, quoted totals and irreversible order or payment steps.
+For a manufacturer or distributor, WebShop is best treated as a pre-production regression harness for query reformulation, equipment fit and variant matching - not evidence of autonomous commerce. An illustrative test should use current merchant-provided records, canonical product and variant identifiers, structured compatibility, attributes, price and availability, plus local-language requests. A technical or commercial owner should remain authoritative for substitutions, quoted totals and irreversible order or payment steps.
 
 Measure product match, variant match, quoted-total accuracy and clarification rate separately. Include near-duplicate products, missing options, stale prices and requests that should trigger a question. Then test order acceptance and post-purchase outcomes in a separately governed field study. Do not extrapolate this US-English Amazon simulation to Nordic, Baltic or wider-European commerce without local-language, legal, tax, delivery, assortment and field validation. The public project, source code and listed demo are useful for understanding access and interaction, but availability and behaviour were not tested, and none is evidence of a completed purchase. [3] [4] [5]
 
 ## Sources and next reading
 
-[WebShop official project](https://webshop-pnlp.github.io/) — public project page and simulated environment.
+[WebShop official project](https://webshop-pnlp.github.io/) - public project page and simulated environment.
 
-[WebShop source code](https://github.com/princeton-nlp/WebShop) — benchmark environment, baselines and sim-to-real scripts.
+[WebShop source code](https://github.com/princeton-nlp/WebShop) - benchmark environment, baselines and sim-to-real scripts.
 
-[Listed Amazon/eBay query demo](https://huggingface.co/spaces/webshop/amazon_shop) — product-finding demo; not a payment or ordering service.
+[Listed Amazon/eBay query demo](https://huggingface.co/spaces/webshop/amazon_shop) - product-finding demo; not a payment or ordering service.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

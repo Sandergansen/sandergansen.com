@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i23-gsma-telco-ai-state-of-the-market-q1-2026.webp"
-imageAlt: "GSMA Telco AI State of the Market Q1 2026 — organisation mark from www.gsmaintelligence.com"
+imageAlt: "GSMA Telco AI State of the Market Q1 2026 - organisation mark from www.gsmaintelligence.com"
 imageWidth: 384
 imageHeight: 109
 imageSourceUrl: "https://www.gsmaintelligence.com/research/telco-ai-state-of-the-market-q1-2026"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A telecom operator can detect a deteriorating network condition and still be unable to let an AI system change production safely. The GSMA’s Q1 2026 market study shows where telco AI is reportedly live—and where public evidence still stops short of autonomous control.
+A telecom operator can detect a deteriorating network condition and still be unable to let an AI system change production safely. The GSMA’s Q1 2026 market study shows where telco AI is reportedly live - and where public evidence still stops short of autonomous control.
 
 ## A market moving toward live use
 
@@ -32,7 +32,7 @@ A GSMA release citing its Q4 2025 study says only 16% of telecom generative-AI d
 
 ## Deutsche Telekom shows the bounded pattern
 
-The clearest European live example is Deutsche Telekom’s RAN Guardian Agent. It detects impending mobile-network strain, including large events, and assists network management with countermeasures. The company reports response time falling from several hours to about one minute. The workflow is alert or telemetry, AI detection or recommendation, network-management action, then faster mitigation—not unsupervised authority. A separate session describes it as a live deployment reached in nine months and presents MINDR as a move toward service-level agentic intelligence. [5] [6]
+The clearest European live example is Deutsche Telekom’s RAN Guardian Agent. It detects impending mobile-network strain, including large events, and assists network management with countermeasures. The company reports response time falling from several hours to about one minute. The workflow is alert or telemetry, AI detection or recommendation, network-management action, then faster mitigation - not unsupervised authority. A separate session describes it as a live deployment reached in nine months and presents MINDR as a move toward service-level agentic intelligence. [5] [6]
 
 The same company separates customer-service assistance from network optimisation. Frag Magenta handled approximately 2.6 million calls in the first half of 2026. In the United States, service calls reportedly fell 55% and AI agents handled 40% of contacts; initial service use cases reportedly reduced complaints by 30%. These are company-reported observations: controls, exact baselines, event counts, channel mix and causal designs are not public. More than 100,000 employees trained is an adoption input, not a performance outcome, while savings and revenue targets are forecasts. [5]
 
@@ -48,7 +48,7 @@ Open Telco AI is an enablement and evaluation initiative, not evidence that ever
 
 This is an illustrative application, not a reported deployment. A communications-equipment manufacturer or network-services distributor could begin with a shadow workflow for one network-alert family. Preserve the alert, KPI definition and unit, topology and service revision, relevant standards, model output, recommendation, operator decision and final action. The network-management owner remains authoritative; the AI may detect, retrieve, summarise or recommend, but should not silently reconfigure production.
 
-Test stale topology, mismatched KPI windows, missing log permissions and incompatible revisions—not only clean examples. Measure detection lead time, correct root-cause retrieval, unsafe-recommendation rate, review time and rollback success. Keep audit logs, scoped permissions and an abstention route. The evidence supports network-strain detection, bounded optimisation, customer-service assistance and documentation today. Level-five autonomy, independently replicated return on investment, autonomous closed-loop changes and bespoke RFQ or CPQ remain unproven.
+Test stale topology, mismatched KPI windows, missing log permissions and incompatible revisions - not only clean examples. Measure detection lead time, correct root-cause retrieval, unsafe-recommendation rate, review time and rollback success. Keep audit logs, scoped permissions and an abstention route. The evidence supports network-strain detection, bounded optimisation, customer-service assistance and documentation today. Level-five autonomy, independently replicated return on investment, autonomous closed-loop changes and bespoke RFQ or CPQ remain unproven.
 
 ## Sources and next reading
 

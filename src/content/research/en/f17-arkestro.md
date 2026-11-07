@@ -1,6 +1,6 @@
 ---
 title: "Arkestro: predictive sourcing is strongest when the event is bounded"
-summary: "Arkestro turns requisitions and MRP or CSV exports into supplier events, recommendations and approval-ready sourcing work. Its evidence is most useful for testing structured, repeatable spend—not for assuming unrestricted autonomous purchasing."
+summary: "Arkestro turns requisitions and MRP or CSV exports into supplier events, recommendations and approval-ready sourcing work. Its evidence is most useful for testing structured, repeatable spend - not for assuming unrestricted autonomous purchasing."
 date: "2026-11-04"
 tags: ["Procurement", "Manufacturing", "Agentic commerce"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f17-arkestro.webp"
-imageAlt: "Arkestro — organisation mark from arkestro.com"
+imageAlt: "Arkestro - organisation mark from arkestro.com"
 imageWidth: 800
 imageHeight: 161
 imageSourceUrl: "https://arkestro.com/case-studies/liquefied-costs-solid-wins-fueling-faster-sourcing-how-a-leading-independent-lng-operator-cut-costs-and-cycle-time-with-arkestro/"

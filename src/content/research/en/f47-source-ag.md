@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f47-source-ag.webp"
-imageAlt: "Source.ag — organisation mark from www.source.ag"
+imageAlt: "Source.ag - organisation mark from www.source.ag"
 imageWidth: 800
 imageHeight: 205
 imageSourceUrl: "https://www.source.ag/about-us"

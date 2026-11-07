@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i27-supra-cabinets-swedish-furniture-digital-configuration-case.webp"
-imageAlt: "Supra Cabinets Swedish furniture digital configuration case — organisation mark from www.vividworks.com"
+imageAlt: "Supra Cabinets Swedish furniture digital configuration case - organisation mark from www.vividworks.com"
 imageWidth: 800
 imageHeight: 189
 imageSourceUrl: "https://www.vividworks.com/customer-story/supra-cabinets"
@@ -34,7 +34,7 @@ The catalogue comprises modular welded-steel garage and workshop cabinets: Pro, 
 
 Bounded configuration selects approved combinations. Bespoke engineering determines a new design against function, materials, site and safety constraints. A planner can replace repetitive visual assembly and make compatibility easier to understand, but only within the rules it has been given.
 
-## What the public journey shows—and what it does not
+## What the public journey shows - and what it does not
 
 The public planner instructions describe selecting a series, adding modules, placing them in a layout, inspecting the 3D combination and dimensions, and using Summary to download a PDF containing the parts. The storefront exposes product categories, a cart and “Login to order”. Instructions for a workflow are useful evidence of its intended scope, but are not proof that an observer completed every step. [3] [6]
 
@@ -46,7 +46,7 @@ The same older note records a separate MISUMI parameter-selection observation th
 
 ## Configuration is not yet a commercial commitment
 
-The evidenced path is discovery, configuration and visual review, followed by a described parts summary and—according to VividWorks—possible quote or cart output. Ordering then proceeds through ordinary ecommerce or an approved reseller’s business-to-business webshop. That distinction matters: a visible configuration does not itself confer authority to accept an order. [1] [3] [4] [6]
+The evidenced path is discovery, configuration and visual review, followed by a described parts summary and - according to VividWorks - possible quote or cart output. Ordering then proceeds through ordinary ecommerce or an approved reseller’s business-to-business webshop. That distinction matters: a visible configuration does not itself confer authority to accept an order. [1] [3] [4] [6]
 
 The retained shipping-policy account describes dispatch from Gävle and a **2–7-day period after shipment**. It does not connect that timing to configuration data or confirm the older observation’s unresolved market-delivery questions. The period should not be silently recast as production lead time, order-to-dispatch time or verified delivery coverage. Current price, availability and delivery terms still require their authorised commercial sources. [5]
 
@@ -68,7 +68,7 @@ The customer or dealer still confirms room measurements, access and installation
 
 A first deployment should simplify the chosen buying journey while identifying situations that still need expert help. Test valid and invalid combinations, bill-of-materials and parts-summary correctness, variant identity, and agreement between the visual design and cart. Track staff-assistance time, approved-quote cycle, installation issues and returns against a defined baseline rather than treating them as already achieved results.
 
-Supra’s useful lesson is the separation of governed visual assembly from open-ended engineering and commercial approval. Keep augmented reality, PDF output and visual plausibility separate from certification, invoicing, production release, autonomous selling or demonstrated customer ROI. The retained evidence supports a bounded configurator and a customer-reported implementation story—not those stronger conclusions.
+Supra’s useful lesson is the separation of governed visual assembly from open-ended engineering and commercial approval. Keep augmented reality, PDF output and visual plausibility separate from certification, invoicing, production release, autonomous selling or demonstrated customer ROI. The retained evidence supports a bounded configurator and a customer-reported implementation story - not those stronger conclusions.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

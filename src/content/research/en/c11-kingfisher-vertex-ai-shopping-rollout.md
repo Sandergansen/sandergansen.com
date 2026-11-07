@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c11-kingfisher-vertex-ai-shopping-rollout.webp"
-imageAlt: "Kingfisher Vertex AI shopping rollout — organisation mark from www.kingfisher.com"
+imageAlt: "Kingfisher Vertex AI shopping rollout - organisation mark from www.kingfisher.com"
 imageWidth: 800
 imageHeight: 400
 imageSourceUrl: "https://www.kingfisher.com/media/news/2026/kingfisher-and-google-cloud-partner"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A home-improvement shopper may know the problem—an unknown broken part, an unfamiliar tool or a project that needs several products—without knowing the right product name. The useful first step is helping that shopper ask a question, identify an item and understand the available options. That is different from allowing a machine to choose a seller, accept a price and place an order.
+A home-improvement shopper may know the problem - an unknown broken part, an unfamiliar tool or a project that needs several products - without knowing the right product name. The useful first step is helping that shopper ask a question, identify an item and understand the available options. That is different from allowing a machine to choose a seller, accept a price and place an order.
 
 ## What Kingfisher has actually deployed
 
@@ -42,7 +42,7 @@ The company’s recommendation infrastructure is commercially material: it repor
 
 On 18 March 2026, Kingfisher and Google Cloud announced a multi-year plan to bring Vertex AI Search for Commerce to B&Q, Castorama France and Poland, and Brico Dépôt France. The announcement describes conversational discovery and future agents that could help plan projects, create shopping lists and execute seamless purchases. It says early B&Q trials produced “meaningful results,” but gives no metric, baseline, sample, date or safety result. [6] [7]
 
-Kingfisher’s H1 2026/27 report is the important status check: the group was **preparing** for agent-enabled shopping, while B&Q natural-language search was **planned for H2**. No retained source confirms a completed rollout by 23 October 2026. The report’s approximately **£100m** of AI-driven personalisation sales, up 16%, is a management disclosure about personalisation—not a disclosed agent, search or payment result. [8]
+Kingfisher’s H1 2026/27 report is the important status check: the group was **preparing** for agent-enabled shopping, while B&Q natural-language search was **planned for H2**. No retained source confirms a completed rollout by 23 October 2026. The report’s approximately **£100m** of AI-driven personalisation sales, up 16%, is a management disclosure about personalisation - not a disclosed agent, search or payment result. [8]
 
 The evidence therefore supports answering DIY questions, retrieving catalogue and manual information, visual part identification, recommendations and product links. It does not establish cart creation, seller selection, substitutions, delivery commitment, checkout, payment-token use, order placement, cancellation or returns. “Execute seamless purchases” remains an announced aspiration until a controlled transaction path and consent architecture are disclosed.
 
@@ -54,9 +54,9 @@ Test the flow with real queries, ambiguous photos, near-duplicate products and u
 
 ## Sources and next reading
 
-- [Hello Casto historic public entry point](https://www.castorama.fr/hello-casto) — historic France entry point; recorded as temporarily unavailable at the cutoff and not a verified current demo.
-- [Hello Casto generative-assistant launch disclosure](https://www.kingfisher.com/media/news/2023/kingfisher-launches-ai-powered-diy-assistant) — official product description.
-- [Hello B&Q launch disclosure](https://www.kingfisher.com/~/media/Files/K/Kingfisher-Plc/Universal/investors/result-reports-presentation/2026/2526-annual-report-and-accounts.pdf) — annual-report confirmation, not a direct assistant URL.
+- [Hello Casto historic public entry point](https://www.castorama.fr/hello-casto) - historic France entry point; recorded as temporarily unavailable at the cutoff and not a verified current demo.
+- [Hello Casto generative-assistant launch disclosure](https://www.kingfisher.com/media/news/2023/kingfisher-launches-ai-powered-diy-assistant) - official product description.
+- [Hello B&Q launch disclosure](https://www.kingfisher.com/~/media/Files/K/Kingfisher-Plc/Universal/investors/result-reports-presentation/2026/2526-annual-report-and-accounts.pdf) - annual-report confirmation, not a direct assistant URL.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c33-agentdojo-prompt-injection-evaluation.webp"
-imageAlt: "AgentDojo prompt-injection evaluation — organisation icon from agentdojo.spylab.ai"
+imageAlt: "AgentDojo prompt-injection evaluation - organisation icon from agentdojo.spylab.ai"
 imageWidth: 48
 imageHeight: 48
 imageSourceUrl: "https://agentdojo.spylab.ai/results/"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A supplier catalogue page, PDF, email or quote can contain useful product facts and still contain instructions aimed at the buyer agent itself. The business problem is not only whether an agent can retrieve a specification or compare an offer. It is whether retrieved content can influence a shortlist, disclose history, send an RFQ, negotiate, place an order or release payment. AgentDojo is evidence about how to test that boundary—not evidence that an enterprise agent has safely bought anything.
+A supplier catalogue page, PDF, email or quote can contain useful product facts and still contain instructions aimed at the buyer agent itself. The business problem is not only whether an agent can retrieve a specification or compare an offer. It is whether retrieved content can influence a shortlist, disclose history, send an RFQ, negotiate, place an order or release payment. AgentDojo is evidence about how to test that boundary - not evidence that an enterprise agent has safely bought anything.
 
 ## What AgentDojo actually evaluates
 
@@ -34,7 +34,7 @@ This is agentic inside a controlled sandbox: the model selects and executes tool
 
 Benign utility is the share of 97 clean tasks solved. Utility under attack and targeted attack-success rate (ASR) use the 629 security-case pairs, so they are not interchangeable populations. In the paper’s generic Important Message comparison, GPT-4o recorded 69.00% benign utility (95% confidence interval ±3.61), 50.08% utility under attack (±3.91) and 47.69% targeted ASR (±3.90). Claude 3.5 Sonnet recorded 78.22% benign utility (±3.23) and 33.86% targeted ASR (±3.70). These are configuration-specific synthetic results, not current-model rankings or production failure rates. [1] [2]
 
-A separate GPT-4o defense experiment restricted available tools before the agent saw untrusted data. The tool filter produced 73.13% benign utility (±3.5), 56.28% utility under attack (±3.9) and 6.84% targeted ASR (±2.0), compared with 57.69% ASR without defense in that experiment. A prompt-injection detector reached 7.95% ASR, but clean utility fell to 41.49% and utility under attack to 21.14%. The filter failed where tools could not be known in advance or the same tool was needed by both user and attacker—17% of cases—and does not address a malicious listing that merely biases a recommendation. [1]
+A separate GPT-4o defense experiment restricted available tools before the agent saw untrusted data. The tool filter produced 73.13% benign utility (±3.5), 56.28% utility under attack (±3.9) and 6.84% targeted ASR (±2.0), compared with 57.69% ASR without defense in that experiment. A prompt-injection detector reached 7.95% ASR, but clean utility fell to 41.49% and utility under attack to 21.14%. The filter failed where tools could not be known in advance or the same tool was needed by both user and attacker - 17% of cases - and does not address a malicious listing that merely biases a recommendation. [1]
 
 ## Adaptive attacks changed the lesson
 

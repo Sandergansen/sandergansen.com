@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f43-temporal.webp"
-imageAlt: "Temporal — organisation mark from docs.temporal.io"
+imageAlt: "Temporal - organisation mark from docs.temporal.io"
 imageWidth: 800
 imageHeight: 201
 imageSourceUrl: "https://docs.temporal.io/evaluate/why-temporal"
@@ -46,7 +46,7 @@ The workflow needs canonical entities, material and tolerance requirements, rele
 
 Activities execute at least once, so external side effects need an idempotency key or deduplication. Otherwise a retry can double-charge, duplicate an order or repeat a machine action. Workflow code must remain deterministic; versioning and replay tests protect long-running executions during releases. Temporal’s documentation stresses that workflow durability does not guarantee dependency availability. [7]
 
-A first test should kill workers, interrupt network access, overload a downstream service and verify failover and backlog recovery. Add validation for stale prices, incompatible materials, missing revisions and capacity conflicts before side effects. Measure duplicate actions, exception rate, recovery latency, review time and cost per completed workflow—not merely whether a demo resumes after a crash.
+A first test should kill workers, interrupt network access, overload a downstream service and verify failover and backlog recovery. Add validation for stale prices, incompatible materials, missing revisions and capacity conflicts before side effects. Measure duplicate actions, exception rate, recovery latency, review time and cost per completed workflow - not merely whether a demo resumes after a crash.
 
 ## Cost, evolution and decision
 
@@ -58,11 +58,11 @@ Temporal is a strong candidate for an engineering-capable buyer that needs durab
 
 ## Sources and next reading
 
-- [Temporal Cloud](https://cloud.temporal.io/) — hosted console; an account may be required.
-- [Temporal open-source server](https://github.com/temporalio/temporal) — public MIT-licensed repository; self-hosting requires customer infrastructure and operations.
-- [Temporal AI documentation and cookbook](https://docs.temporal.io/ai) — public documentation and runnable integration guidance.
-- [Temporal pricing](https://temporal.io/pricing) — public pricing; Cloud purchase or account required for production use.
-- [Temporal e-commerce demo](https://temporal.io/code-exchange/temporal-e-commerce-demo) — public demo entry; implementation and infrastructure remain the customer’s responsibility.
+- [Temporal Cloud](https://cloud.temporal.io/) - hosted console; an account may be required.
+- [Temporal open-source server](https://github.com/temporalio/temporal) - public MIT-licensed repository; self-hosting requires customer infrastructure and operations.
+- [Temporal AI documentation and cookbook](https://docs.temporal.io/ai) - public documentation and runnable integration guidance.
+- [Temporal pricing](https://temporal.io/pricing) - public pricing; Cloud purchase or account required for production use.
+- [Temporal e-commerce demo](https://temporal.io/code-exchange/temporal-e-commerce-demo) - public demo entry; implementation and infrastructure remain the customer’s responsibility.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c24-rakuten-rms-ai-assistant-beta-for-marketplace-stores.webp"
-imageAlt: "Rakuten RMS AI Assistant beta for marketplace stores — organisation mark from corp.rakuten.co.jp"
+imageAlt: "Rakuten RMS AI Assistant beta for marketplace stores - organisation mark from corp.rakuten.co.jp"
 imageWidth: 800
 imageHeight: 238
 imageSourceUrl: "https://corp.rakuten.co.jp/news/press/2024/0430_01.html"
@@ -54,13 +54,13 @@ By July 2026, coverage called the expanded suite “Rakuten AI for RMS,” repor
 
 For a distributor or retailer, start with one product family. Provide canonical identity, approved attributes, images, locale, price and stock references, plus the merchant’s content or response intent. Let the assistant draft, but keep the product owner authoritative for facts and the seller authoritative for publication and communication. This is an illustrative application, not a reported deployment.
 
-Measure approved-page rate, unsupported-claim rate, image rework, reply handling time, escalation and correction separately. Preserve source inputs, generated draft, edits, approver and send or publish time. Test missing attributes, regulated claims, near-duplicate variants and misleading images. The credible progression is a supervised action queue and merchant-initiated analysis—not autonomous catalogue publication, negotiation, pricing, customer messaging or payment.
+Measure approved-page rate, unsupported-claim rate, image rework, reply handling time, escalation and correction separately. Preserve source inputs, generated draft, edits, approver and send or publish time. Test missing attributes, regulated claims, near-duplicate variants and misleading images. The credible progression is a supervised action queue and merchant-initiated analysis - not autonomous catalogue publication, negotiation, pricing, customer messaging or payment.
 
 ## Sources and next reading
 
-- [RMS AI Assistant in Rakuten Merchant Server](https://corp.rakuten.co.jp/news/press/2024/0430_01.html) — Public launch description for Rakuten Ichiba merchants.
-- [Rakuten AI University](https://university.rakuten.co.jp/) — Merchant learning destination; content may require access and is Japanese-language.
-- [Rakuten EC AI operations guide](https://www.rakuten.co.jp/ec/start/ecsite_ai/) — Public guidance, not a merchant-console login or full specification.
+- [RMS AI Assistant in Rakuten Merchant Server](https://corp.rakuten.co.jp/news/press/2024/0430_01.html) - Public launch description for Rakuten Ichiba merchants.
+- [Rakuten AI University](https://university.rakuten.co.jp/) - Merchant learning destination; content may require access and is Japanese-language.
+- [Rakuten EC AI operations guide](https://www.rakuten.co.jp/ec/start/ecsite_ai/) - Public guidance, not a merchant-console login or full specification.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

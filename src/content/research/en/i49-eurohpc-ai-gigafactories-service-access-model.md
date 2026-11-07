@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i49-eurohpc-ai-gigafactories-service-access-model.webp"
-imageAlt: "EuroHPC AI Gigafactories service-access model — organisation mark from www.eurohpc-ju.europa.eu"
+imageAlt: "EuroHPC AI Gigafactories service-access model - organisation mark from www.eurohpc-ju.europa.eu"
 imageWidth: 800
 imageHeight: 240
 imageSourceUrl: "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en"
@@ -42,7 +42,7 @@ This is a public-anchor/off-take model rather than a published pay-per-use catal
 
 ## Sovereignty does not clean the data
 
-The tender goes beyond EU hosting. The coordinator must be an EU-incorporated, effectively EU-controlled entity, and core operations—including orchestration, data handling, maintenance, disaster recovery, logs and telemetry—must be performed and processed in the EU under EU Member State jurisdiction. [4]
+The tender goes beyond EU hosting. The coordinator must be an EU-incorporated, effectively EU-controlled entity, and core operations - including orchestration, data handling, maintenance, disaster recovery, logs and telemetry - must be performed and processed in the EU under EU Member State jurisdiction. [4]
 
 That does not make every downstream service sovereign. International anchor customers may retain autonomy over value-added services, so a buyer must check jurisdiction, privileged support, model weights, backups, subprocessors and data egress for each layer and contract. Nor do the documents promise ERP, product-lifecycle-management, computer-aided-design, configure-price-quote, certification or logistics integration. Sovereign compute cannot prevent an obsolete drawing or stale price from reaching a recommendation without an authorised engineering or commercial review.
 
@@ -56,9 +56,9 @@ The practical conclusion is disciplined optimism: monitor awards and later opera
 
 ## Sources and next reading
 
-[AIGF tender notice and submission route](https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en) — infrastructure-provider application, not an end-user sign-up.
+[AIGF tender notice and submission route](https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en) - infrastructure-provider application, not an end-user sign-up.
 
-[EuroHPC AI Factories and Antennas](https://www.eurohpc-ju.europa.eu/ai-factories_en) — adjacent SME/start-up support programme, not an AIGF access portal.
+[EuroHPC AI Factories and Antennas](https://www.eurohpc-ju.europa.eu/ai-factories_en) - adjacent SME/start-up support programme, not an AIGF access portal.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

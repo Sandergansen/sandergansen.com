@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i46-eu-digital-product-passport-official-implementation.webp"
-imageAlt: "EU Digital Product Passport official implementation — organisation icon from single-market-economy.ec.europa.eu"
+imageAlt: "EU Digital Product Passport official implementation - organisation icon from single-market-economy.ec.europa.eu"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
@@ -42,7 +42,7 @@ The first major mandatory deadline is 18 February 2027 for certain large batteri
 
 Sources reviewed through 27 October 2026 report no quantified realised result for quote cycle time, request-for-quotation conversion, repair success, recycling yield, avoided non-compliance, revenue or cost savings. They also do not establish full production availability of the public search-and-compare portal. Free Registry infrastructure does not quantify integration, hosting or internal compliance costs.
 
-## What a manufacturer can—and cannot—use it for
+## What a manufacturer can - and cannot - use it for
 
 Illustratively, a machine shop could use a DPP-linked record as a governed pointer to an approved drawing revision, material and substance information, inspection or certification evidence, repair instructions and lifecycle events, where the applicable delegated act and operator systems expose those fields. A shared identifier could help a supplier, repairer, recycler, customs officer and buyer refer to the same product or batch.
 
@@ -52,7 +52,7 @@ That is an evidence layer, not a production-ready RFQ. The base DPP does not dis
 
 For an illustrative industrial workflow, choose one product family and map its identifier, model-batch-item granularity, source and revision, material grade, certificates, lifecycle events and access roles. Keep public, buyer, repairer, recycler, notified-body, market-surveillance and customs views distinct. Record provenance and update authority; authorising a service provider does not transfer accountability.
 
-Replay repair or enquiry cases containing stale revisions, missing fields, conflicting units and restricted documents. Measure authoritative-record retrieval, wrong-revision rate, review time, unsupported assumptions and downstream errors. Treat semantic interoperability as a way to connect governed facts—not as a reason to let an assistant infer capacity, price or approval.
+Replay repair or enquiry cases containing stale revisions, missing fields, conflicting units and restricted documents. Measure authoritative-record retrieval, wrong-revision rate, review time, unsupported assumptions and downstream errors. Treat semantic interoperability as a way to connect governed facts - not as a reason to let an assistant infer capacity, price or approval.
 
 ## Sources and next reading
 

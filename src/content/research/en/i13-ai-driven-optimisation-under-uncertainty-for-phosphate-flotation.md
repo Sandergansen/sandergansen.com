@@ -1,6 +1,6 @@
 ---
 title: "Stanford’s phosphate-flotation study: uncertainty-aware optimisation is not plant control"
-summary: "A Stanford Mineral-X research case shows how a partially observable decision process can choose when to measure and when to act in a synthetic flotation model. Its useful lesson is about evidence and experiment design—not verified mine revenue or autonomous plant control."
+summary: "A Stanford Mineral-X research case shows how a partially observable decision process can choose when to measure and when to act in a synthetic flotation model. Its useful lesson is about evidence and experiment design - not verified mine revenue or autonomous plant control."
 date: "2026-11-04"
 tags: ["Manufacturing", "AI evaluation", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i13-ai-driven-optimisation-under-uncertainty-for-phosphate-flotation.webp"
-imageAlt: "AI-driven optimisation under uncertainty for phosphate flotation — organisation mark from mineralx.stanford.edu"
+imageAlt: "AI-driven optimisation under uncertainty for phosphate flotation - organisation mark from mineralx.stanford.edu"
 imageWidth: 1080
 imageHeight: 240
 imageSourceUrl: "https://mineralx.stanford.edu/ai-driven-optimization-under-uncertainty-mineral-processing-case-study-phosphate-flotation"
@@ -42,7 +42,7 @@ The result is conditional rather than a universal win. MPC was stronger when the
 
 ## The practical lesson is a validation gate
 
-For an illustrative mineral processor, this method could help prioritise bench-scale experiments or provide human-reviewed decision support. The required inputs would include versioned assay and process records, mineralogical and feedstock characteristics, valid operating bounds, measurement cost and a case-specific reward. A process owner—not the model—would remain authoritative for safety, environmental, equipment and operating decisions. PID or MPC should remain an explicit comparator.
+For an illustrative mineral processor, this method could help prioritise bench-scale experiments or provide human-reviewed decision support. The required inputs would include versioned assay and process records, mineralogical and feedstock characteristics, valid operating bounds, measurement cost and a case-specific reward. A process owner - not the model - would remain authoritative for safety, environmental, equipment and operating decisions. PID or MPC should remain an explicit comparator.
 
 Before any plant-control claim, the model would need validation on plant records, hard constraints, infeasibility handling and offline replay against the incumbent policy, then shadow mode with no control authority. Only after fail-safe rollback, operator approval and a pre-registered trial should teams assess grade, recovery, throughput, reagent, water and energy use, waste, downtime, safety and economics. None of these plant stages is reported; bench-scale experiment design is the nearer-term application and industrial flotation future work. [1] [2] [4]
 
@@ -57,5 +57,5 @@ The study therefore offers a disciplined hypothesis: information gathering may m
 [1]: https://mineralx.stanford.edu/ai-driven-optimization-under-uncertainty-mineral-processing-case-study-phosphate-flotation "AI-Driven Optimization under Uncertainty for Mineral Processing: A Case Study of Phosphate Flotation" (Stanford Mineral-X official case page; available by 27 October 2026).
 [2]: https://doi.org/10.46690/serc.2025.02.07 "AI-driven optimization under uncertainty for mineral processing operations" (Xu, Eskanlou, Arief, Yin and Caers, Sustainable Earth Resources Communications, 2025, 1(2):100–112; open article; accessed 27 October 2026). Open preprint: https://arxiv.org/abs/2512.01977.
 [3]: https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-phosphate.pdf "Phosphate Rock" (U.S. Geological Survey, Mineral Commodity Summaries 2024; data principally for 2023; accessed 27 October 2026).
-[4]: https://events.stanford.edu/event/sustainable-systems-seminar-lunch-series-ai-driven-optimization-under-uncertainty-for-mineral-processing "Sustainable Systems Seminar Lunch Series — AI-Driven Optimization under Uncertainty for Mineral Processing" (Stanford event record, 6 May 2025; accessed 27 October 2026).
+[4]: https://events.stanford.edu/event/sustainable-systems-seminar-lunch-series-ai-driven-optimization-under-uncertainty-for-mineral-processing "Sustainable Systems Seminar Lunch Series - AI-Driven Optimization under Uncertainty for Mineral Processing" (Stanford event record, 6 May 2025; accessed 27 October 2026).
 [5]: https://mineralx.stanford.edu/mining-and-mineral-processing-under-uncertainty "Mining and Mineral Processing Under Uncertainty" (Stanford Mineral-X project context; available by 27 October 2026).

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f02-atira.webp"
-imageAlt: "Atira — organisation mark from atira.ai"
+imageAlt: "Atira - organisation mark from atira.ai"
 imageWidth: 1200
 imageHeight: 479
 imageSourceUrl: "https://atira.ai/customers"
@@ -50,7 +50,7 @@ Atira is commercially available through a demo-led enterprise route, but public 
 
 This is an illustrative application, not a reported deployment. Select a representative historical RFQ set with released drawings, revisions, standards, approved configurations, price lists, capacity constraints, supplier responses and final bid outcomes. Require every extracted requirement to retain its source, revision and responsible owner. Test multilingual documents, mixed units, stale prices, incompatible materials, missing standards and impossible delivery windows.
 
-Measure critical-clause recall, wrong-revision and wrong-configuration rates, clarification loops, expert review minutes, rework and quote-cycle time—not speed alone. Keep CRM or ERP writeback behind approval gates and duplicate-action checks. Engineering should approve feasibility and configuration; quality should own standards and certification assertions; commercial owners should approve price, terms and signature. Before production, request the data-processing, retention, residency, model-training, audit-log, export, deletion and exit terms.
+Measure critical-clause recall, wrong-revision and wrong-configuration rates, clarification loops, expert review minutes, rework and quote-cycle time - not speed alone. Keep CRM or ERP writeback behind approval gates and duplicate-action checks. Engineering should approve feasibility and configuration; quality should own standards and certification assertions; commercial owners should approve price, terms and signature. Before production, request the data-processing, retention, residency, model-training, audit-log, export, deletion and exit terms.
 
 ## Sources and next reading
 

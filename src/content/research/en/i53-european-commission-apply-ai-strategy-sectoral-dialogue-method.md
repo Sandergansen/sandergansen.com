@@ -1,6 +1,6 @@
 ---
 title: "Apply AI's sector dialogue: an evidence gate before industrial deployment"
-summary: "The European Commission's first Apply AI sectoral dialogue shows how sector evidence, adoption barriers and governance can shape an AI pilot—without pretending that a workshop is a vendor test or a commercial result."
+summary: "The European Commission's first Apply AI sectoral dialogue shows how sector evidence, adoption barriers and governance can shape an AI pilot - without pretending that a workshop is a vendor test or a commercial result."
 date: "2026-11-04"
 tags: ["Manufacturing", "Agriculture", "AI evaluation", "Procurement"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i53-european-commission-apply-ai-strategy-sectoral-dialogue-method.webp"
-imageAlt: "European Commission Apply AI Strategy sectoral-dialogue method — organisation mark from commission.europa.eu"
+imageAlt: "European Commission Apply AI Strategy sectoral-dialogue method - organisation mark from commission.europa.eu"
 imageWidth: 800
 imageHeight: 393
 imageSourceUrl: "https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en"
@@ -30,19 +30,19 @@ The first structured sectoral dialogue under Apply AI was a Commission workshop 
 
 The method comes from the October 2025 Apply AI Strategy, informed by 17 technical structured dialogues and two high-level political dialogues. Its wider design uses the Apply AI Alliance as a forum for providers, users, academics, civil society and policymakers, while an AI Observatory is intended to develop indicators and monitor AI developments, impacts and trends. Its value is institutional: connecting sector evidence with policy, skills, standards, funding and implementation. [2] [3]
 
-## What agriculture established—and did not
+## What agriculture established - and did not
 
 Participants treated measurable value at farm level and affordability as adoption conditions. They also emphasised trustworthy, secure and easy-to-use applications, with AI supporting rather than replacing farmers' decisions. Reported barriers included limited digital infrastructure, uncertain return on investment, insufficient interoperability and difficulty integrating tools into Farm Management Information Systems, including connections between platforms and public-subsidy systems. High-quality data, user-centred design and explainability were success factors. [1]
 
 The Commission named pitches involving olive-oil monitoring, machinery people and obstacle detection, and early grapevine prediction. It also said many developments remained pre-market and hard to quantify. No common benchmark, sample-level accuracy, payback period, cost per user, deployment denominator, failure rate, quote-to-order result or realised revenue outcome is reported for these examples. The workshop report and presentations were described as forthcoming at the research cutoff. [1]
 
-The broader adoption context is informative but limited. The Joint Research Centre reports AI use among firms in Apply AI strategic sectors rising from 7% in 2021 to 18% in 2025, compared with 8% to 20% across the whole EU economy. Agri-food was among the lowest-uptake sectors, with use concentrated in accessible tasks such as marketing and sales. The JRC associates tailored AI integrated into production workflows with higher value-added outcomes, but this is observational sector analysis—not a causal trial, dialogue result or proof of a supplier's return on investment. [4]
+The broader adoption context is informative but limited. The Joint Research Centre reports AI use among firms in Apply AI strategic sectors rising from 7% in 2021 to 18% in 2025, compared with 8% to 20% across the whole EU economy. Agri-food was among the lowest-uptake sectors, with use concentrated in accessible tasks such as marketing and sales. The JRC associates tailored AI integrated into production workflows with higher value-added outcomes, but this is observational sector analysis - not a causal trial, dialogue result or proof of a supplier's return on investment. [4]
 
 ## An illustrative industrial evidence gate
 
 For a manufacturer evaluating a supplier-discovery, request-for-quotation or configure-price-quote pilot, the dialogue can become a checklist. This is an illustrative application, not a reported deployment. Define one bounded workflow: a customer request and archived project records enter through named integrations; the system retrieves and constrains evidence; an engineer or commercial authority reviews it; and the next action is a clarification, indicative quote, approved offer, order or rejection.
 
-For custom work without stock-keeping units, test drawing revision, permissions, units, materials, tolerances, compatibility, available equipment and current capacity. Require explicit assumptions for lead time, price, currency, tax and cross-border terms. Keep source and revision attached to each answer. A wrong revision can create an invalid capability match, impossible price or lead time, and a quality or delivery failure. Measure authoritative-record retrieval, wrong-match rate, review time, clarification rate and downstream commercial or production outcome against a baseline—not fluency.
+For custom work without stock-keeping units, test drawing revision, permissions, units, materials, tolerances, compatibility, available equipment and current capacity. Require explicit assumptions for lead time, price, currency, tax and cross-border terms. Keep source and revision attached to each answer. A wrong revision can create an invalid capability match, impossible price or lead time, and a quality or delivery failure. Measure authoritative-record retrieval, wrong-match rate, review time, clarification rate and downstream commercial or production outcome against a baseline - not fluency.
 
 ## Governance is part of the result
 

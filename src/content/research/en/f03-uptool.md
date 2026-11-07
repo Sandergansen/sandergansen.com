@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f03-uptool.webp"
-imageAlt: "Uptool — organisation icon from uptool.com"
+imageAlt: "Uptool - organisation icon from uptool.com"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://uptool.com/"
@@ -40,7 +40,7 @@ The founder separately reported average quote time falling from about 15 minutes
 
 ## An illustrative shop application
 
-This is an illustrative application, not a reported deployment. A fabrication shop could use Uptool to collect incoming RFQs, identify the latest drawing and revision, extract quantities and materials, and prepare a draft using its approved rate cards. The estimator would then confirm tolerances, tooling, machine capability, setup and runtime, capacity, lead time, markup and customer-facing terms before sending anything. The useful handoff is buyer RFQ to reviewed quote to accepted order or traveller—not an automatic promise that the selected process is feasible.
+This is an illustrative application, not a reported deployment. A fabrication shop could use Uptool to collect incoming RFQs, identify the latest drawing and revision, extract quantities and materials, and prepare a draft using its approved rate cards. The estimator would then confirm tolerances, tooling, machine capability, setup and runtime, capacity, lead time, markup and customer-facing terms before sending anything. The useful handoff is buyer RFQ to reviewed quote to accepted order or traveller - not an automatic promise that the selected process is feasible.
 
 A practical test would replay 30–50 closed RFQs across CNC, sheet metal, assembly, revisions and short runs. Compare extraction accuracy, estimator minutes, turnaround time, missed RFQs, revision errors, margin variance and quote-to-purchase-order conversion with the old process. Keep drafts non-binding until a named estimator approves capability, process, lead time, price and the message to the customer.
 
@@ -52,14 +52,14 @@ Uptool claims AWS GovCloud hosting, annual SOC 2 audits, ITAR-aligned controls a
 
 ## Decision and next step
 
-Uptool is a credible commercial RFQ workflow, not an autonomous quoting authority or ERP. Its distinctive value is organising email and technical files while leaving consequential shop and commercial decisions with a human. The company says predictive pricing based on geometry and prior quotes was planned but not yet rolled out at interview time. A closed-RFQ replay, explicit approval gates and verified security and export terms are the appropriate next step—not treating a headline time saving as a guaranteed result. [4]
+Uptool is a credible commercial RFQ workflow, not an autonomous quoting authority or ERP. Its distinctive value is organising email and technical files while leaving consequential shop and commercial decisions with a human. The company says predictive pricing based on geometry and prior quotes was planned but not yet rolled out at interview time. A closed-RFQ replay, explicit approval gates and verified security and export terms are the appropriate next step - not treating a headline time saving as a guaranteed result. [4]
 
 ## Sources and next reading
 
-- [Official product overview](https://uptool.com/product) — hosted workflow, integrations and security claims.
-- [Official demo/customer page](https://uptool.com/demo) — public demo route and named testimonials.
-- [Official homepage](https://uptool.com/) — positioning and headline claims.
-- [Independent workflow interview](https://xometry.pro/en/articles/ai-interviews-uptool/) — workflow, human controls, file formats and pricing.
+- [Official product overview](https://uptool.com/product) - hosted workflow, integrations and security claims.
+- [Official demo/customer page](https://uptool.com/demo) - public demo route and named testimonials.
+- [Official homepage](https://uptool.com/) - positioning and headline claims.
+- [Independent workflow interview](https://xometry.pro/en/articles/ai-interviews-uptool/) - workflow, human controls, file formats and pricing.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

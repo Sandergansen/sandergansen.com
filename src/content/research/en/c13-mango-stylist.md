@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c13-mango-stylist.webp"
-imageAlt: "Mango Stylist — organisation mark from mangofashiongroup.com"
+imageAlt: "Mango Stylist - organisation mark from mangofashiongroup.com"
 imageWidth: 800
 imageHeight: 133
 imageSourceUrl: "https://mangofashiongroup.com/en/w/mango-lanza-mango-stylist-su-nuevo-asistente-de-moda-que-utiliza-ia-2"
@@ -28,7 +28,7 @@ A shopper may know the occasion, style or mood they want without knowing which p
 
 On 2 July 2025, Mango announced Mango Stylist for its Woman line in Spain, Portugal, the United Kingdom, France, Italy, Germany, Austria, Turkey and the United States. Users could describe context and tastes in chat and receive product recommendations, trend exploration, garment combinations and complete looks through Mango’s e-commerce chat and Instagram account. [1] FashionUnited and Digital Commerce 360 independently corroborated the nine-market scope and chatbot-style web and Instagram experience. [2] [4]
 
-Mango said Stylist was built across IT, Data, Digital Product, Styling, Design, Visual Merchandising and Customer Service, and integrated with Iris, its existing after-sales virtual assistant. The intended journey therefore ran from inspiration and discovery before purchase through order-status questions after purchase. Iris was reported as serving more than 60 countries and 20+ languages, with agent-assisted online chat, but those are Iris operating-context claims—not proof of Stylist coverage, human review or an escalation guarantee. [2]
+Mango said Stylist was built across IT, Data, Digital Product, Styling, Design, Visual Merchandising and Customer Service, and integrated with Iris, its existing after-sales virtual assistant. The intended journey therefore ran from inspiration and discovery before purchase through order-status questions after purchase. Iris was reported as serving more than 60 countries and 20+ languages, with agent-assisted online chat, but those are Iris operating-context claims - not proof of Stylist coverage, human review or an escalation guarantee. [2]
 
 The public evidence does not establish basket changes, checkout, payment selection, returns, order changes, binding fit advice or autonomous purchase. Digital Commerce 360 describes the website experience and intended Iris linkage without reporting transaction authority. [4] Modaes described occasion-based looks and accessories, but its “more than a dozen countries” claim conflicts with Mango’s precise nine-market launch list. The named nine markets are the defensible launch scope. [3]
 
@@ -56,9 +56,9 @@ A meaningful next disclosure would show whether grounded recommendations improve
 
 ## Sources and next reading
 
-- [Mango Shop — United States](https://shop.mango.com/us/en) — Official e-commerce surface named as a chat channel; it is not a direct Stylist deep link. A read-only visit on 23 October 2026 encountered a Vercel security checkpoint, so no live chat, account, cart or purchase action was tested.
-- [Mango official Instagram](https://www.instagram.com/mango/) — The other interaction surface named by Mango; no direct Stylist conversation URL or current regional availability indicator was supplied, and no message or account action was attempted.
-- [Mango Stylist official launch announcement](https://mangofashiongroup.com/en/w/mango-lanza-mango-stylist-su-nuevo-asistente-de-moda-que-utiliza-ia-2) — Authoritative launch specification, not an executable assistant or measured performance report.
+- [Mango Shop - United States](https://shop.mango.com/us/en) - Official e-commerce surface named as a chat channel; it is not a direct Stylist deep link. A read-only visit on 23 October 2026 encountered a Vercel security checkpoint, so no live chat, account, cart or purchase action was tested.
+- [Mango official Instagram](https://www.instagram.com/mango/) - The other interaction surface named by Mango; no direct Stylist conversation URL or current regional availability indicator was supplied, and no message or account action was attempted.
+- [Mango Stylist official launch announcement](https://mangofashiongroup.com/en/w/mango-lanza-mango-stylist-su-nuevo-asistente-de-moda-que-utiliza-ia-2) - Authoritative launch specification, not an executable assistant or measured performance report.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

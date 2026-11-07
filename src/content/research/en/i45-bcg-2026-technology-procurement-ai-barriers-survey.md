@@ -1,6 +1,6 @@
 ---
 title: "BCG's procurement study: barriers come before autonomous buying"
-summary: "BCG's 2026 technology-procurement study places trust, security, integration and accountability ahead of autonomous execution. For bespoke manufacturers, it is a case for governed assistance and measurable review—not proof of custom-quoting results."
+summary: "BCG's 2026 technology-procurement study places trust, security, integration and accountability ahead of autonomous execution. For bespoke manufacturers, it is a case for governed assistance and measurable review - not proof of custom-quoting results."
 date: "2026-11-04"
 tags: ["Manufacturing", "Procurement", "Agentic commerce", "Security"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i45-bcg-2026-technology-procurement-ai-barriers-survey.webp"
-imageAlt: "BCG 2026 technology procurement AI barriers survey — organisation mark from BCG"
+imageAlt: "BCG 2026 technology procurement AI barriers survey - organisation mark from BCG"
 imageWidth: 800
 imageHeight: 344
 imageSourceUrl: "https://www.bcg.com/publications/2026/scaling-agentic-ai-in-tech-procurement"
@@ -26,7 +26,7 @@ A procurement assistant can find a supplier or assemble a request for quotation 
 
 ## What BCG studied
 
-BCG's 21 July 2026 article describes a survey of more than 200 chief information officers, procurement leaders and specialised technology-procurement buyers across North America, Europe and Asia-Pacific, supplemented by interviews with procurement and technology leaders, vendors and global system integrators. The six use cases were vendor discovery, request-for-proposal generation, contract analysis, spending analysis, risk monitoring and supplier-performance management. BCG reports internal value—productivity, cycle time, manual effort and compliance—appearing before external supplier and commercial value, with production deployments reporting stronger outcomes than pilots. These are survey and interview findings, not a controlled experiment or a manufacturing sample. [1]
+BCG's 21 July 2026 article describes a survey of more than 200 chief information officers, procurement leaders and specialised technology-procurement buyers across North America, Europe and Asia-Pacific, supplemented by interviews with procurement and technology leaders, vendors and global system integrators. The six use cases were vendor discovery, request-for-proposal generation, contract analysis, spending analysis, risk monitoring and supplier-performance management. BCG reports internal value - productivity, cycle time, manual effort and compliance - appearing before external supplier and commercial value, with production deployments reporting stronger outcomes than pilots. These are survey and interview findings, not a controlled experiment or a manufacturing sample. [1]
 
 ## The barrier is governance as much as technology
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f24-makersite.webp"
-imageAlt: "Makersite — organisation icon from makersite.io"
+imageAlt: "Makersite - organisation icon from makersite.io"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://makersite.io/"

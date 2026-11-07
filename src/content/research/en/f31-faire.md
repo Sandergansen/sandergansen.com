@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f31-faire.webp"
-imageAlt: "Faire — organisation mark from www.faire.com"
+imageAlt: "Faire - organisation mark from www.faire.com"
 imageWidth: 800
 imageHeight: 100
 imageSourceUrl: "https://www.faire.com/how-faire-works"
@@ -24,7 +24,7 @@ imageDarkBackground: false
 
 A buyer may know the category it needs without knowing which brand or supplier can fulfil it. Faire addresses that discovery problem with a two-sided wholesale marketplace: brands upload catalogues and set terms; approved buyers search, order, pay and manage returns. Faire supports standardized catalog buying, not bespoke engineering quotation or approval.
 
-## What Faire does—and where it stops
+## What Faire does - and where it stops
 
 Faire, founded in 2017, lets brands apply, publish products and manage orders while retailers create free accounts, search listings and, when eligible, use Net 60 terms. Faire provides transaction and payment infrastructure and offers free returns for 60 days on a retailer’s first order from each brand. Coverage includes the United States, Canada, the United Kingdom, Europe, Australia and New Zealand; eligibility, tax, shipping and category rules vary by market. [1] [4] [13]
 
@@ -54,17 +54,17 @@ For an illustrative industrial workshop, Faire could be tested for standardized 
 
 ## Sources and next reading
 
-[Faire marketplace](https://www.faire.com/) — public marketplace landing page; account required to transact.
+[Faire marketplace](https://www.faire.com/) - public marketplace landing page; account required to transact.
 
-[How Faire Works](https://www.faire.com/how-faire-works) — public workflow and commercial overview.
+[How Faire Works](https://www.faire.com/how-faire-works) - public workflow and commercial overview.
 
-[Faire Developers](https://developers.faire.com/) — public developer documentation; account required to build or test brand integrations.
+[Faire Developers](https://developers.faire.com/) - public developer documentation; account required to build or test brand integrations.
 
-[Software integrations](https://www.faire.com/support/articles/360037964391) — public integration catalogue and API guidance.
+[Software integrations](https://www.faire.com/support/articles/360037964391) - public integration catalogue and API guidance.
 
-[Retailer POS integrations](https://www.faire.com/support/articles/360037248712) — public documentation; connected account and supported POS required.
+[Retailer POS integrations](https://www.faire.com/support/articles/360037248712) - public documentation; connected account and supported POS required.
 
-[Brand pricing](https://www.faire.com/support/articles/360015893392) — public North American commission and payout schedule.
+[Brand pricing](https://www.faire.com/support/articles/360015893392) - public North American commission and payout schedule.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 
@@ -83,5 +83,5 @@ For an illustrative industrial workshop, Faire could be tested for standardized 
 [11]: https://developers.faire.com/ "Faire Developers"
 [12]: https://www.faire.com/support/articles/360037248712 "Can I connect my Faire account to my Point of Sale system?"
 [13]: https://www.faire.com/news/2025-08-06-faire-expands-platform-to-35-countries-worldwide "Faire Expands Platform to 35 Countries Worldwide"
-[14]: https://www.cnbc.com/make-it/2026/03/19/faire-ceo-growing-too-fast-nearly-sank-company-how-we-fixed-it.html "Faire CEO: Growing too fast nearly sank company—how we fixed it"
+[14]: https://www.cnbc.com/make-it/2026/03/19/faire-ceo-growing-too-fast-nearly-sank-company-how-we-fixed-it.html "Faire CEO: Growing too fast nearly sank company - how we fixed it"
 [15]: https://www.faire.com/news/2025-11-17-a-milestone-for-faire "A Milestone for Faire, Our Retailers and Brands"

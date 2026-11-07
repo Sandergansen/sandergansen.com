@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f13-lio.webp"
-imageAlt: "Lio — organisation icon from www.lio.ai"
+imageAlt: "Lio - organisation icon from www.lio.ai"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.lio.ai/"
@@ -52,11 +52,11 @@ Pricing is not public and fees, usage, users, data volume, agents, integrations 
 
 ## Sources and next reading
 
-- [Lio product/company site](https://www.lio.ai/) — public overview; enterprise demo/contact required for deployment.
-- [Lio customer stories](https://www.lio.ai/customers) — public testimonials; detailed evidence may be sparse or gated.
-- [Lio security](https://www.lio.ai/security) — public control summary; detailed documentation is available to enterprise customers on request.
-- [Lio integration-layer description](https://www.lio.ai/newsroom/enterprise-systems-aren-t-the-bottleneck-manual-execution-is) — public architecture claims; no unrestricted connector matrix or API documentation found.
-- [Lio Terms of Service](https://www.lio.ai/legal/terms-of-service) — public legal terms; commercial fees and limits are in order forms.
+- [Lio product/company site](https://www.lio.ai/) - public overview; enterprise demo/contact required for deployment.
+- [Lio customer stories](https://www.lio.ai/customers) - public testimonials; detailed evidence may be sparse or gated.
+- [Lio security](https://www.lio.ai/security) - public control summary; detailed documentation is available to enterprise customers on request.
+- [Lio integration-layer description](https://www.lio.ai/newsroom/enterprise-systems-aren-t-the-bottleneck-manual-execution-is) - public architecture claims; no unrestricted connector matrix or API documentation found.
+- [Lio Terms of Service](https://www.lio.ai/legal/terms-of-service) - public legal terms; commercial fees and limits are in order forms.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

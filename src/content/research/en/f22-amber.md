@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f22-amber.webp"
-imageAlt: "Amber — organisation mark from amber.de"
+imageAlt: "Amber - organisation mark from amber.de"
 imageWidth: 800
 imageHeight: 178
 imageSourceUrl: "https://amber.de/en/product/"
@@ -50,7 +50,7 @@ Replay representative enquiries containing stale revisions, near-duplicates, mis
 
 ## References
 
-[1]: https://amber.de/en/product/ "One platform for everything your company knows — search, assistant, agents"
+[1]: https://amber.de/en/product/ "One platform for everything your company knows - search, assistant, agents"
 [2]: https://amber.de/en/series-a/ "amber Completes Series A Funding Round"
 [3]: https://amber.de/en/db-mindbox/ "AI in Customer Service - DB Regio Case Study"
 [4]: https://tech.eu/2025/03/24/german-ai-search-firm-ambersearch-secures-eur21m-seed-investment/ "German AI-search firm amberSearch secures €2.1M Seed investment"
@@ -62,10 +62,10 @@ Replay representative enquiries containing stale revisions, near-duplicates, mis
 
 ## Sources and next reading
 
-- [Amber product overview](https://amber.de/en/product/) — public product information; customer data requires an authenticated tenant and configured connectors.
-- [Amber free trial / platform](https://app.amber.de/?direct_to_platform=true&lang=en) — public sign-up entry; company email and account required; treat as a controlled trial, not open data access.
-- [Amber personalized demo](https://amber.de/en/demo/) — public demo request; form or contact interaction required.
-- [Amber pricing](https://amber.de/en/prices/) — public pricing page; full enterprise implementation and connector terms may require sales engagement.
-- [DB mindbox case](https://amber.de/en/db-mindbox/) — public case description; no customer tenant or production-data access.
+- [Amber product overview](https://amber.de/en/product/) - public product information; customer data requires an authenticated tenant and configured connectors.
+- [Amber free trial / platform](https://app.amber.de/?direct_to_platform=true&lang=en) - public sign-up entry; company email and account required; treat as a controlled trial, not open data access.
+- [Amber personalized demo](https://amber.de/en/demo/) - public demo request; form or contact interaction required.
+- [Amber pricing](https://amber.de/en/prices/) - public pricing page; full enterprise implementation and connector terms may require sales engagement.
+- [DB mindbox case](https://amber.de/en/db-mindbox/) - public case description; no customer tenant or production-data access.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)

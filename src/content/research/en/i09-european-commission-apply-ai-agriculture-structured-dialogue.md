@@ -1,6 +1,6 @@
 ---
 title: "Apply AI agriculture: interoperability comes before farm-scale impact"
-summary: "The European Commission’s agriculture dialogue brought roughly 180 experts together to identify where trustworthy AI could help—and why data, infrastructure, integration and farmer authority must be solved before deployment claims are credible."
+summary: "The European Commission’s agriculture dialogue brought roughly 180 experts together to identify where trustworthy AI could help - and why data, infrastructure, integration and farmer authority must be solved before deployment claims are credible."
 date: "2026-11-04"
 tags: ["Agriculture", "AI evaluation", "Infrastructure", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i09-european-commission-apply-ai-agriculture-structured-dialogue.webp"
-imageAlt: "European Commission Apply AI agriculture structured dialogue — organisation icon from digital-strategy.ec.europa.eu"
+imageAlt: "European Commission Apply AI agriculture structured dialogue - organisation icon from digital-strategy.ec.europa.eu"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://digital-strategy.ec.europa.eu/en/library/first-structured-sectoral-dialogue-under-apply-ai-agriculture-leads-way"
@@ -52,13 +52,13 @@ No public quantitative evaluation by 27 October 2026 establishes that the dialog
 
 ## Sources and next reading
 
-[Commission dialogue](https://digital-strategy.ec.europa.eu/en/library/first-structured-sectoral-dialogue-under-apply-ai-agriculture-leads-way) — public official event account, barriers and use cases; not an operational application.
+[Commission dialogue](https://digital-strategy.ec.europa.eu/en/library/first-structured-sectoral-dialogue-under-apply-ai-agriculture-leads-way) - public official event account, barriers and use cases; not an operational application.
 
-[OECD AI in agriculture](https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_3ac96d41-en/full-report/ai-in-agriculture_c9ac6d24.html) — public independent assessment; not a deployable product.
+[OECD AI in agriculture](https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_3ac96d41-en/full-report/ai-in-agriculture_c9ac6d24.html) - public independent assessment; not a deployable product.
 
-[AgriDataValue CORDIS record](https://cordis.europa.eu/project/id/101086461) — public project description and intended pilot scope; commercial access is not established.
+[AgriDataValue CORDIS record](https://cordis.europa.eu/project/id/101086461) - public project description and intended pilot scope; commercial access is not established.
 
-[Kiwitron agriculture solutions](https://kiwitron.com/en/application-areas/efficiency-and-safety-solutions-for-agriculture-equipment/) — public vendor capability page; pricing and customer results are not established.
+[Kiwitron agriculture solutions](https://kiwitron.com/en/application-areas/efficiency-and-safety-solutions-for-agriculture-equipment/) - public vendor capability page; pricing and customer results are not established.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

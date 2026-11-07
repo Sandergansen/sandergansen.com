@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f09-vention.webp"
-imageAlt: "Vention — organisation mark from vention.io"
+imageAlt: "Vention - organisation mark from vention.io"
 imageWidth: 800
 imageHeight: 87
 imageSourceUrl: "https://vention.io/about"
@@ -36,7 +36,7 @@ MachineBuilder supports common computer-aided-design imports, including SolidWor
 
 Before release, a customer still needs to check robot and gripper compatibility, payload, guarding, electrical standards, controller and firmware versions, external programmable-logic-controller integration, cycle time and maintenance ownership. Vention’s safety material places site risk assessment with the customer. The seventh axis is not collaborative, and the documented `stopAllMotion` function is not a safety-rated emergency stop. AI path planning or “no operator intervention” language cannot replace safety-rated circuits, lockout procedures and production acceptance tests. [3] [11] [12]
 
-## What the reported outcomes say—and do not say
+## What the reported outcomes say - and do not say
 
 Vention’s customer stories report a 25% productivity increase, one operator per shift reallocated, a 15-week speed-to-market and a projected 20-month return on investment for Moin Robotics’ labeling automation. For 3D Infotech’s Universal Metrology Automation cell, the provider reports 70% less inspection time and 300% more capacity. An unnamed high-volume manufacturer is reported to have achieved 1,300 continuous cycles per shift and a 50% operational-cost reduction using Rapid Operator AI. These are provider-authored figures; baselines, observation periods, causal methods and independent verification are not fully disclosed, and the Moin return is explicitly projected rather than realised. [8]
 
@@ -60,15 +60,15 @@ A buyer should require immutable revisions, compatibility and unit checks, quote
 
 ## References
 
-[1]: https://vention.io/about "About — Vention"
-[2]: https://vention.io/machine-builder "MachineBuilder — Vention"
-[3]: https://vention.io/resources/faqs "Frequently Asked Questions — Vention"
+[1]: https://vention.io/about "About - Vention"
+[2]: https://vention.io/machine-builder "MachineBuilder - Vention"
+[3]: https://vention.io/resources/faqs "Frequently Asked Questions - Vention"
 [4]: https://www.prnewswire.com/news-releases/vention-raises-38m-cad-to-scale-its-cloud-based-manufacturing-automation-platform-301068002.html "Vention Raises $38M CAD to Scale Its Cloud-Based Manufacturing Automation Platform"
 [5]: https://www.prnewswire.com/news-releases/vention-closes-a-95m-usud-series-c-financing-301542579.html "Vention Closes a $95M USD Series C Financing"
 [6]: https://vention.com/blogs/industry/vention-funding-announcement-2026-1048 "Vention Raises $110M to Scale Physical AI and Bridge the Automation Gap"
 [7]: https://betakit.com/montreal-industrial-ai-scaleup-vention-raises-110-million-usd-series-d/ "Montréal industrial AI scaleup Vention raises $110-million USD Series D"
-[8]: https://vention.io/customer-stories "Customer Stories — Vention"
+[8]: https://vention.io/customer-stories "Customer Stories - Vention"
 [9]: https://vention.io/blogs/automation-programming-and-simulation/vention-developer-toolkit-1005 "Introducing the Vention Developer Toolkit: From Code to Production"
-[10]: https://vention.io/rapid-operator-ai "Rapid Operator AI — Vention"
+[10]: https://vention.io/rapid-operator-ai "Rapid Operator AI - Vention"
 [11]: https://docs.vention.io/docs/application-programming-interface-python "Application Programming Interface: Python v4.6"
 [12]: https://docs.vention.io/docs/robot-safety-module-datasheet "Robot Safety Module Datasheet"

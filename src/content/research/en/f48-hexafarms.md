@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f48-hexafarms.webp"
-imageAlt: "hexafarms — organisation mark from hexafarms.com"
+imageAlt: "hexafarms - organisation mark from hexafarms.com"
 imageWidth: 1200
 imageHeight: 154
 imageSourceUrl: "https://hexafarms.com/"

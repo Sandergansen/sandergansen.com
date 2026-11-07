@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c23-rakuten-ai-in-rakuten-ichiba-app.webp"
-imageAlt: "Rakuten AI in Rakuten Ichiba app — organisation mark from global.rakuten.com"
+imageAlt: "Rakuten AI in Rakuten Ichiba app - organisation mark from global.rakuten.com"
 imageWidth: 800
 imageHeight: 238
 imageSourceUrl: "https://global.rakuten.com/corp/news/press/2026/0105_02.html"
@@ -40,9 +40,9 @@ A separate merchant testimony should not be attached to the buyer concierge. Pet
 
 Rakuten’s merchant guidance emphasises colour, material, size and model number, but also target user, use scenario, customer voices and clear benefits. Those fields make a conversational constraint more retrievable. The public record does not disclose a standard schema, validation rules, ranking weights, web-source provenance, freshness policy or a seller override for an individual recommendation. Rakuten’s general AI terms require users to check accuracy and fitness, disclaim completeness and recency, restrict the service to Japan-based access and say necessary information may be shared with OpenAI; the terms are undated and not version-mapped to this embedded interface. [4] [9]
 
-For an illustrative distributor or retailer, this suggests starting with one product family and governed records for canonical identity, attributes, intended use, price, availability, reviews, evidence source and revision. Let the assistant clarify constraints and compare approved offers. Keep inventory, price, delivery, compatibility and any fit or safety decision with their authoritative owners. Test wrong-item rate, clarification rate, source-linked claim accuracy, conversion, cancellations and returns—not average order value alone. Only a separately evidenced approval step should ever add cart, commit an order or pay.
+For an illustrative distributor or retailer, this suggests starting with one product family and governed records for canonical identity, attributes, intended use, price, availability, reviews, evidence source and revision. Let the assistant clarify constraints and compare approved offers. Keep inventory, price, delivery, compatibility and any fit or safety decision with their authoritative owners. Test wrong-item rate, clarification rate, source-linked claim accuracy, conversion, cancellations and returns - not average order value alone. Only a separately evidenced approval step should ever add cart, commit an order or pay.
 
-## What the case does—and does not—establish
+## What the case does - and does not - establish
 
 The appropriate classification is AI assistance with conversational and retrieval agency. Rakuten’s separate Travel announcement explicitly described an end-to-end booking feature after user verification; no equivalent transaction claim was made for Ichiba. The shared Rakuten AI brand cannot transfer authority from one product to another. Technical details such as model, ranking stack, web-source selection, inventory refresh, hallucination rate and test protocol remain undisclosed. Rakuten’s September survey of 637 Japanese Rakuten Gakuwari users measures general generative-AI attitudes, not concierge adoption or impact. [2] [10]
 
@@ -50,9 +50,9 @@ The transferable lesson is narrower and more useful than “agentic commerce”:
 
 ## Sources and next reading
 
-- [Rakuten Ichiba iOS app entry listed for AI concierge](https://r10.to/hNtemb) — Public link only; access and feature eligibility may vary by Japan location, device, login state and rollout.
-- [Rakuten Ichiba Android app entry listed for AI concierge](https://r10.to/hgi6c9) — Public link only; no account was created or used in the research.
-- [Rakuten Ichiba marketplace home page](https://www.rakuten.co.jp/) — Rakuten identifies this as a possible smartphone and PC entry point; it does not establish checkout authority.
+- [Rakuten Ichiba iOS app entry listed for AI concierge](https://r10.to/hNtemb) - Public link only; access and feature eligibility may vary by Japan location, device, login state and rollout.
+- [Rakuten Ichiba Android app entry listed for AI concierge](https://r10.to/hgi6c9) - Public link only; no account was created or used in the research.
+- [Rakuten Ichiba marketplace home page](https://www.rakuten.co.jp/) - Rakuten identifies this as a possible smartphone and PC entry point; it does not establish checkout authority.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

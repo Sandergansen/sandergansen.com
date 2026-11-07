@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c03-stark-suomi-integrated-forecasting-and-replenishment.webp"
-imageAlt: "STARK Suomi integrated forecasting and replenishment — organisation mark from www.relexsolutions.com"
+imageAlt: "STARK Suomi integrated forecasting and replenishment - organisation mark from www.relexsolutions.com"
 imageWidth: 800
 imageHeight: 246
 imageSourceUrl: "https://www.relexsolutions.com/news/stark-suomi-selects-relex-solutions-to-provide-integrated-forecasting-and-replenishment-solution/"
@@ -44,7 +44,7 @@ The STARK announcement does not say how approval worked. RELEX’s generic docum
 
 No assigned source evidences RFQ creation, bid comparison, commercial-term negotiation, supplier acceptance, payment initiation or an autonomous purchasing mandate in Finland. Later generative or agentic RELEX features should not be retrofitted into a November 2022 selection.
 
-## What the public record does—and does not—show
+## What the public record does - and does not - show
 
 The case-specific operational observation is the announced intended network scope. No public measured STARK Suomi outcome was located: there is no disclosed forecast-accuracy result, service level or fill rate, stockout rate, inventory or cash reduction, delivery result, waste, planner-time saving, order-automation rate, revenue, cost, denominator, period or counterfactual. No Finland go-live, enabled-module list, technical architecture, KPI baseline or service period was found through the 23 October 2026 cutoff. This is a public-evidence gap, not evidence of failure or non-deployment.
 

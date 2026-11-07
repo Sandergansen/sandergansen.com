@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f41-palona-ai.webp"
-imageAlt: "Palona AI — organisation mark from palona.ai"
+imageAlt: "Palona AI - organisation mark from palona.ai"
 imageWidth: 800
 imageHeight: 30
 imageSourceUrl: "https://palona.ai/about"

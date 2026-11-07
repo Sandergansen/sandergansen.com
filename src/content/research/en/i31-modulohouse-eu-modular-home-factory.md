@@ -1,6 +1,6 @@
 ---
 title: "ModuloHouse: a catalogue quote is not a turnkey delivery guarantee"
-summary: "The Romanian modular-home producer shows how bounded model selection, site dependencies and written human approval shape cross-border residential quotes—and where public evidence stops short of proving energy or delivery performance."
+summary: "The Romanian modular-home producer shows how bounded model selection, site dependencies and written human approval shape cross-border residential quotes - and where public evidence stops short of proving energy or delivery performance."
 date: "2026-11-04"
 tags: ["Manufacturing", "B2B commerce", "Product information", "Logistics"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i31-modulohouse-eu-modular-home-factory.webp"
-imageAlt: "ModuloHouse EU modular-home factory — organisation mark from modulohouse.eu"
+imageAlt: "ModuloHouse EU modular-home factory - organisation mark from modulohouse.eu"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://modulohouse.eu/terms-and-conditions"
@@ -44,7 +44,7 @@ The published envelope uses a timber frame, OSB3 bracing, rock wool and a standi
 
 Finished turnkey modules may require an oversize route, crane access and a level, cured foundation built to the producer’s drawing. The buyer provides truck and crane access, permits and utilities; an unready site can create storage, second-transport and crane costs. Semi-finished panels are palletised and described as needing a forklift, while the customer supplies exterior-finish scaffolding. “Delivered across Europe” means a project quote and assembly offer, not an unconditional logistics guarantee. [1] [2] [3] [5]
 
-The company publishes claimed on-site assembly times of 5–10 working days for turnkey homes and 10–30 working days for semi-finished homes. Both exclude dependencies and are not independently measured. Its portfolio lists 34 projects—16 in France, 15 in Romania, one each in Germany, Ireland and Switzerland. One page labels a 77 m², two-bedroom turnkey Modulo 77 in Peris, Romania, “Delivered 2026.” These first-party claims are not a denominator for delivery success; no production lead-time distribution, on-time rate, defect rate, energy bills, contract values or independent acceptance evidence is reported. [2] [3] [4] [10] [11] [12]
+The company publishes claimed on-site assembly times of 5–10 working days for turnkey homes and 10–30 working days for semi-finished homes. Both exclude dependencies and are not independently measured. Its portfolio lists 34 projects - 16 in France, 15 in Romania, one each in Germany, Ireland and Switzerland. One page labels a 77 m², two-bedroom turnkey Modulo 77 in Peris, Romania, “Delivered 2026.” These first-party claims are not a denominator for delivery success; no production lead-time distribution, on-time rate, defect rate, energy bills, contract values or independent acceptance evidence is reported. [2] [3] [4] [10] [11] [12]
 
 ## An illustrative control for manufacturers
 
@@ -58,15 +58,15 @@ Test near-duplicate models, changed finishes, unit errors, stale thermal documen
 
 ## References
 
-[1]: https://modulohouse.eu/terms-and-conditions "Terms and Conditions — Modulo House"
-[2]: https://modulohouse.eu/residential-houses/turnkey-residential-houses "Turnkey Modular Houses in Europe — 11 Residential Models"
-[3]: https://modulohouse.eu/residential-houses/semi-finished-residential-houses "Semi-finished Modular Houses in Europe — 6 NZEB Models"
-[4]: https://modulohouse.eu/residential-houses/turnkey-residential-houses/modulo-77 "Modulo 77 — Turnkey Residential House"
-[5]: https://spassio.com/manufacturer/modulo-house/ "Modulo House — Spassio manufacturer directory"
-[6]: https://modulohouse.eu/residential-houses/semi-finished-residential-houses/modulo-107-a "Modulo 107 A — Standard plan"
-[7]: https://modulohouse.eu/technology "Technology — Modulo House"
-[8]: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/nearly-zero-energy-and-zero-emission-buildings_en "Nearly-zero energy and zero-emission buildings — European Commission"
+[1]: https://modulohouse.eu/terms-and-conditions "Terms and Conditions - Modulo House"
+[2]: https://modulohouse.eu/residential-houses/turnkey-residential-houses "Turnkey Modular Houses in Europe - 11 Residential Models"
+[3]: https://modulohouse.eu/residential-houses/semi-finished-residential-houses "Semi-finished Modular Houses in Europe - 6 NZEB Models"
+[4]: https://modulohouse.eu/residential-houses/turnkey-residential-houses/modulo-77 "Modulo 77 - Turnkey Residential House"
+[5]: https://spassio.com/manufacturer/modulo-house/ "Modulo House - Spassio manufacturer directory"
+[6]: https://modulohouse.eu/residential-houses/semi-finished-residential-houses/modulo-107-a "Modulo 107 A - Standard plan"
+[7]: https://modulohouse.eu/technology "Technology - Modulo House"
+[8]: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/nearly-zero-energy-and-zero-emission-buildings_en "Nearly-zero energy and zero-emission buildings - European Commission"
 [9]: https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2010:153:0013:0035:en:PDF "Directive 2010/31/EU of the European Parliament and of the Council"
-[10]: https://modulohouse.eu/portfolio/residential-houses "Residential Houses — Modulo House portfolio"
-[11]: https://modulohouse.eu/portfolio/modulo-79-sibiu "Modulo 79 — Sibiu"
+[10]: https://modulohouse.eu/portfolio/residential-houses "Residential Houses - Modulo House portfolio"
+[11]: https://modulohouse.eu/portfolio/modulo-79-sibiu "Modulo 79 - Sibiu"
 [12]: https://modulohouse.eu/portfolio/modulo-77-peris "Modulo 77 Peris"

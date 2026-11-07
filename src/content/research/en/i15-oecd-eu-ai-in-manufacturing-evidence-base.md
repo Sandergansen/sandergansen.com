@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i15-oecd-eu-ai-in-manufacturing-evidence-base.webp"
-imageAlt: "OECD EU AI-in-manufacturing evidence base — organisation mark from ec.europa.eu"
+imageAlt: "OECD EU AI-in-manufacturing evidence base - organisation mark from ec.europa.eu"
 imageWidth: 800
 imageHeight: 108
 imageSourceUrl: "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises"
@@ -34,11 +34,11 @@ Among manufacturing enterprises already using AI, 26% reported process optimisat
 
 For a continuous mineral or fuel operation, the strongest application is a bounded workflow rather than autonomous control. Historian, supervisory-control, laboratory, maintenance, enterprise-resource-planning and logistics data can feed anomaly detection, fault diagnosis, remaining-useful-life estimates or constrained scheduling. An operator or process engineer then reviews the recommendation before changing a set-point, booking an inspection, ordering a part or scheduling a shutdown.
 
-The same pattern applies to transport. Demand, inventory, telematics, traffic, fuel prices, route availability and delivery windows can inform dispatch, multi-stop routing or modal coordination. The mobility evidence identifies route and schedule optimisation and fuel or energy optimisation as relevant mechanisms, but also points to real-time data, legacy integration, fragmented actors and interoperability as barriers. Its freight shares—67.8% maritime, 24.9% road, 5.5% rail, 1.6% inland waterways and 0.2% air by EU tonne-kilometres in 2022—are context, not AI outcomes. [4]
+The same pattern applies to transport. Demand, inventory, telematics, traffic, fuel prices, route availability and delivery windows can inform dispatch, multi-stop routing or modal coordination. The mobility evidence identifies route and schedule optimisation and fuel or energy optimisation as relevant mechanisms, but also points to real-time data, legacy integration, fragmented actors and interoperability as barriers. Its freight shares - 67.8% maritime, 24.9% road, 5.5% rail, 1.6% inland waterways and 0.2% air by EU tonne-kilometres in 2022 - are context, not AI outcomes. [4]
 
 For sustainability, route objectives can include fuel and greenhouse-gas measures, and supplier ranking can include carbon data, certificates and compliance history. The OECD’s Elio.Earth example describes extracting emissions and transport information from documents and operational datasets. That is a provider/interview example of capability, not an audited reduction in fuel, energy or carbon.
 
-## What has been reported—and what has not
+## What has been reported - and what has not
 
 The chapter records heterogeneous provider or interview claims. Sensorminds reported a 50% improvement in detection rates versus manual inspection in fabric printing. Another machinery and AI provider reported clients with up to 40% operational-efficiency improvement from monitoring and defect detection. A German, Austrian and Swiss survey of 247 industrial enterprises estimated up to 10.7% potential profitability uplift from consistent generative AI use, while 0.74% of that potential had been realised when cited. None is an independently verified mineral or fuel result; the samples, baselines, periods and denominators are not disclosed. [1]
 

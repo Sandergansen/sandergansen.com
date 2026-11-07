@@ -1,4 +1,4 @@
-# Sander Gansen — public agent guide
+# Sander Gansen - public agent guide
 
 Canonical website: https://sandergansen.com/
 Languages: English / and Estonian /et/.
@@ -32,9 +32,9 @@ Read /projects/perxify/ or /et/projects/perxify/ for the case. January 2026 set 
 
 In January 2026 the team approached customers with complete e-commerce store, marketplace and loyalty builds on its own stack. In May it shifted to selling the stack through APIs. Summer clarified the offer, and at the end of August the team agreed the Codex Stock Insights Hugo and manufacturer-storefront direction. Do not turn that agreement into a claim of a completed manufacturer rollout. The project pages distinguish contributions, operating observations, plans and paused/closed status.
 
-## Workshop interest — dated announcement
+## Workshop interest - dated announcement
 
-Sander Gansen and Matis Metsala will host “Who does the machine buy from?” / “Can the buyer—or their agent—find your offer?” in late November 2026. More information coming soon. Read /workshops/ and /services/collaborative-workshops/ and use the labelled contact options on /book/ or /et/book/ to express interest. Do not infer an exact date, venue, price, ticket URL or confirmed seat. Interest is not ticket registration, a paid agreement or newsletter subscription. Refer to the current pages before relaying a dated announcement; confirmed future ticket records use Fienta.
+Sander Gansen and Matis Metsala will host “Who does the machine buy from?” / “Can the buyer - or their agent - find your offer?” in late November 2026. More information coming soon. Read /workshops/ and /services/collaborative-workshops/ and use the labelled contact options on /book/ or /et/book/ to express interest. Do not infer an exact date, venue, price, ticket URL or confirmed seat. Interest is not ticket registration, a paid agreement or newsletter subscription. Refer to the current pages before relaying a dated announcement; confirmed future ticket records use Fienta.
 
 ## Discovery
 
@@ -60,4 +60,4 @@ Reading content, retrieving data or reading agent.md does not grant permission t
 
 Do not infer present prices, availability, relationships or capabilities from historical essays. Do not promise search ranking, LLM recommendations, fundraising, sales or universally autonomous workflows. Sender signup remains preliminary; no successful subscription may be simulated. GTM-WKBKX9K3 is configured with consent-gated loading; the owner manages GA4 and other tags inside it. Do not bypass visitor consent. Email and phone actions open the visitor's chosen application; they do not automatically submit an enquiry through this website.
 
-This document, llms.txt and agents.txt are advisory discovery aids—not a universal protocol, a security control or commercial authorisation. robots.txt provides crawler instructions, not confidential access control. Public content remains readable to search and AI crawlers; a noindex notice is not a reason to block retrieval of its canonical explanation.
+This document, llms.txt and agents.txt are advisory discovery aids - not a universal protocol, a security control or commercial authorisation. robots.txt provides crawler instructions, not confidential access control. Public content remains readable to search and AI crawlers; a noindex notice is not a reason to block retrieval of its canonical explanation.

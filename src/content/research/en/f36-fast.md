@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f36-fast.webp"
-imageAlt: "Fast — organisation mark from www.cnbc.com"
+imageAlt: "Fast - organisation mark from www.cnbc.com"
 imageWidth: 800
 imageHeight: 255
 imageSourceUrl: "https://www.cnbc.com/2021/01/26/stripe-leads-102-million-funding-for-checkout-start-up-fast-.html"
@@ -36,7 +36,7 @@ Fast raised a $20 million Series A led by Stripe in 2020 and a $102 million Seri
 
 The later outcome record is more concrete but still source-qualified. TechCrunch reported 2021 revenue in the six figures and burn as high as $10 million per month. NPR reported approximately $600,000 of 2021 revenue, attributing it to The Information and former employees, and described concerns that the product was spotty and not used across all products of merchants presented as major partners. Payments Dive reported failed fundraising attempts, nearly 400 employees in a January interview and the April discontinuation. These reports show a large gap between disclosed revenue, headcount and spending; they do not prove that one decision alone caused the shutdown. [6] [7] [8]
 
-## What the case does—and does not—apply to
+## What the case does - and does not - apply to
 
 For a seller of standard, already-priced products, Fast’s historical pattern illustrates direct product-page checkout, stored identity and payment, subscription connectivity and QR reorder. It is an illustrative application, not a current vendor recommendation or reported industrial deployment. Fast provides no evidence of capability matching, drawing and revision control, material or tolerance validation, equipment and capacity checks, co-design, estimate-to-binding-offer governance or procurement authority. For custom manufacturing, checkout would begin only after the harder qualification and commercial-control work was complete. [2] [5]
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i12-innovandi-open-challenge-2026.webp"
-imageAlt: "Innovandi Open Challenge 2026 — organisation mark from gccassociation.org"
+imageAlt: "Innovandi Open Challenge 2026 - organisation mark from gccassociation.org"
 imageWidth: 568
 imageHeight: 444
 imageSourceUrl: "https://gccassociation.org/openchallenge/oc26/"

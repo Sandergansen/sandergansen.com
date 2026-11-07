@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i17-novarc-enterprise-welding-intelligence.webp"
-imageAlt: "Novarc Enterprise Welding Intelligence — organisation mark from www.novarctech.com"
+imageAlt: "Novarc Enterprise Welding Intelligence - organisation mark from www.novarctech.com"
 imageWidth: 800
 imageHeight: 150
 imageSourceUrl: "https://www.novarctech.com/technologies/novhub/"

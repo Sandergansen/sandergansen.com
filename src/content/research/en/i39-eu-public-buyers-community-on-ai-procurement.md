@@ -1,6 +1,6 @@
 ---
 title: "EU AI procurement clauses: a governance baseline, not a production result"
-summary: "The European Commission’s public-buyer community offers high-risk and light model clauses for trustworthy AI procurement. The practical lesson is how to turn vague assurances into evidence, authority and audit terms—while recognising what the template does not establish."
+summary: "The European Commission’s public-buyer community offers high-risk and light model clauses for trustworthy AI procurement. The practical lesson is how to turn vague assurances into evidence, authority and audit terms - while recognising what the template does not establish."
 date: "2026-11-04"
 tags: ["Procurement", "Manufacturing", "AI evaluation", "Security"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i39-eu-public-buyers-community-on-ai-procurement.webp"
-imageAlt: "EU Public Buyers Community on AI procurement — source illustration from public-buyers-community.ec.europa.eu"
+imageAlt: "EU Public Buyers Community on AI procurement - source illustration from public-buyers-community.ec.europa.eu"
 imageWidth: 740
 imageHeight: 498
 imageSourceUrl: "https://public-buyers-community.ec.europa.eu/communities/procurement-ai"
@@ -34,7 +34,7 @@ The high-risk template addresses risk management, data governance, technical doc
 
 A sensible use is to move from an AI use case to an authority gate. The buyer describes intended purpose, classifies the system, identifies data, specifies controls, makes delivery conditional on testing, monitors versions and retains audit rights. The high-risk clause allows an audit once per calendar year or after a substantial modification, subject to the signed agreement’s scope, costs, confidentiality and remedies. [5]
 
-This can support supplier pre-vetting or review of an AI system that searches project records. It does not issue an RFQ, find a supplier, calculate a price, approve an offer, accept an order, manage logistics or invoice. Human oversight means assigned people can understand limitations, monitor operation and intervene—not that a person’s presence transfers commercial authority. [5]
+This can support supplier pre-vetting or review of an AI system that searches project records. It does not issue an RFQ, find a supplier, calculate a price, approve an offer, accept an order, manage logistics or invoice. Human oversight means assigned people can understand limitations, monitor operation and intervene - not that a person’s presence transfers commercial authority. [5]
 
 ## The contract still needs a contract
 
@@ -48,11 +48,11 @@ Consider a manufacturer using an AI assistant to retrieve archived drawings and 
 
 Test stale or permission-incomplete drawings, mixed units, near-duplicate revisions, incompatible grades, outdated capacity, missing freight or tax assumptions and unsupported delivery promises. Measure authoritative-record retrieval, wrong-revision rate, unsupported-claim rate, review time and rework. Keep enterprise, manufacturing-execution and product-lifecycle records authoritative. A cleaner contract does not guarantee a correct recommendation, and human approval is not automatically competent or independent.
 
-## What the evidence does—and does not—show
+## What the evidence does - and does not - show
 
 Regulation (EU) 2024/1689 is binding law; the community clauses are voluntary drafting aids. The Act’s risk, data, documentation, human-oversight, accuracy, robustness and cybersecurity duties, plus deployer monitoring and record-keeping obligations, still apply according to the system and use case. The clauses do not replace the AI Act, the General Data Protection Regulation, public-procurement rules, worker obligations, sector safety law or national remedies. [7]
 
-The recorded outcomes are public availability of three artefacts, later language access, and the template’s stated audit frequency—not adoption, implementation or return on investment. By 27 October 2026, no retained source identified a named industrial deployment, awarded tender, live audit, production incident, termination, dispute resolution or improvement in quote conversion, lead time, quality, safety or revenue. An independent critique says the update made limited changes and left key accuracy and cybersecurity annexes under-specified. [8] The lesson is disciplined preparation and negotiation, not proof of production performance.
+The recorded outcomes are public availability of three artefacts, later language access, and the template’s stated audit frequency - not adoption, implementation or return on investment. By 27 October 2026, no retained source identified a named industrial deployment, awarded tender, live audit, production incident, termination, dispute resolution or improvement in quote conversion, lead time, quality, safety or revenue. An independent critique says the update made limited changes and left key accuracy and cybersecurity annexes under-specified. [8] The lesson is disciplined preparation and negotiation, not proof of production performance.
 
 ## Sources and next reading
 

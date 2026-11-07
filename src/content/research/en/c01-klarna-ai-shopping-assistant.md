@@ -1,6 +1,6 @@
 ---
 title: "Klarna's shopping assistant: useful discovery, unproven checkout authority"
-summary: "Klarna's 2024 shopping assistant put conversational product search and comparison inside its app. The case shows why relevant recommendations still need fresh merchant data—and why a shopping assistant is not evidence of autonomous purchasing."
+summary: "Klarna's 2024 shopping assistant put conversational product search and comparison inside its app. The case shows why relevant recommendations still need fresh merchant data - and why a shopping assistant is not evidence of autonomous purchasing."
 date: "2026-11-04"
 tags: ["Agentic commerce", "Product discovery", "Product information", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c01-klarna-ai-shopping-assistant.webp"
-imageAlt: "Klarna AI shopping assistant — organisation icon from www.klarna.com"
+imageAlt: "Klarna AI shopping assistant - organisation icon from www.klarna.com"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.klarna.com/international/press/klarna-lanserar-nasta-generations-shoppingupplevelse-med-openai-teknik-ai-assistent-med-detaljkunskap-om-6-miljoner-produkter/"
@@ -54,7 +54,7 @@ In May 2026, Klarna announced a distinct Shopping Search app inside ChatGPT. Its
 
 For a distributor or manufacturer, the transferable pattern is an evidence-carrying discovery workflow, not an autonomous buyer. This is illustrative, not a reported Klarna deployment. Start with one product family. Give each item a canonical identifier, variant, approved relationships, source, market, timestamp, availability state and price or quote-validity period. Link reviews and specifications to their source, and distinguish a summary from a live offer.
 
-Test product-match quality, stale-offer rate at click-through, total-price accuracy including delivery, specification provenance, clarification rate and recommendation-to-quote progression. Revalidate stock and price before payment approval. The commercial or technical owner remains authoritative for suitability, terms and the transaction. Klarna's unresolved questions—eligibility, availability, accuracy, conversion, model design and refresh—are fields a serious pilot should measure.
+Test product-match quality, stale-offer rate at click-through, total-price accuracy including delivery, specification provenance, clarification rate and recommendation-to-quote progression. Revalidate stock and price before payment approval. The commercial or technical owner remains authoritative for suitability, terms and the transaction. Klarna's unresolved questions - eligibility, availability, accuracy, conversion, model design and refresh - are fields a serious pilot should measure.
 
 ## Sources and next reading
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f19-pimberly.webp"
-imageAlt: "Pimberly — organisation icon from Pimberly"
+imageAlt: "Pimberly - organisation icon from Pimberly"
 imageWidth: 32
 imageHeight: 32
 imageSourceUrl: "https://pimberly.com/blog/pimberly-h1-2026-business-update/"

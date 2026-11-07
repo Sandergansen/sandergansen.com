@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c20-lazada-ai-lazzie.webp"
-imageAlt: "Lazada AI Lazzie — organisation mark from Lazada official press release"
+imageAlt: "Lazada AI Lazzie - organisation mark from Lazada official press release"
 imageWidth: 540
 imageHeight: 185
 imageSourceUrl: "https://lazada-com.oss-ap-southeast-1.aliyuncs.com/210-press-release.pdf"
@@ -34,9 +34,9 @@ The buyer expresses an intent or product question, receives catalogue-grounded r
 
 That is catalogue grounding, not free-web procurement. The sources show no add-to-cart, checkout, payment-token, order-commitment, merchant-contact or bargaining capability for AI Lazzie. Payment channels and Lazada Wallet are adjacent infrastructure, not evidence of assistant authority; the separate Refund Agent is a different system. [1] [5]
 
-## What the numbers do—and do not—show
+## What the numbers do - and do not - show
 
-A Lazada–Kantar survey of 6,038 e-commerce shoppers aged 18–60 in September 2024 covered Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam. It found that 80% reported using e-commerce AI features at least weekly, 88% said AI recommendations informed purchase decisions, 92% trusted personalised recommendations, 90% trusted AI product summaries and 83% were willing to pay more for an AI-powered experience. These are self-reported attitudes about AI generally—not verified AI Lazzie use, measured accuracy or causal orders. [2]
+A Lazada–Kantar survey of 6,038 e-commerce shoppers aged 18–60 in September 2024 covered Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam. It found that 80% reported using e-commerce AI features at least weekly, 88% said AI recommendations informed purchase decisions, 92% trusted personalised recommendations, 90% trusted AI product summaries and 83% were willing to pay more for an AI-powered experience. These are self-reported attitudes about AI generally - not verified AI Lazzie use, measured accuracy or causal orders. [2]
 
 Lazada reported that its 2025 D9 event produced 53% more engagements, 34% more self-initiated AI Lazzie conversations in Thailand and Malaysia, and 36% more orders attributed to AI Lazzie versus D6. It also associated 32% more proactive 6.6 interactions with a 43% increase in order volume versus a prior mega-sale campaign. No raw counts, attribution rule, control group, traffic adjustment or conversion baseline is published; promotions could explain part of the comparison. [4]
 

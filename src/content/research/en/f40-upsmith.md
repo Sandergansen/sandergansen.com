@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f40-upsmith.webp"
-imageAlt: "UpSmith — organisation mark from www.upsmith.com"
+imageAlt: "UpSmith - organisation mark from www.upsmith.com"
 imageWidth: 800
 imageHeight: 200
 imageSourceUrl: "https://www.upsmith.com/"
@@ -46,7 +46,7 @@ This makes UpSmith relevant to repeat-service sales, maintenance memberships, re
 
 For an illustrative HVAC or electrical service operation, start with a fixed cohort of missed calls, unsold estimates, lapsed memberships and dormant customers. Define eligible records, freeze relevant status and price fields, and hold out comparable records where possible. Require human approval for high-value bookings, unusual requests and commitments that change price or scope.
 
-Measure contacted, delivered, replied, booked, completed, cancelled, collected and incremental gross-margin outcomes—not only conversations or booked pipeline. Preserve permission-scoped access, deduplication, suppression lists, immutable logs, escalation rules and reconciliation to completed jobs. Public pricing for seats, usage, SMS or voice, setup, integration and support was not found, so implementation and migration effort remain part of the decision. [2]
+Measure contacted, delivered, replied, booked, completed, cancelled, collected and incremental gross-margin outcomes - not only conversations or booked pipeline. Preserve permission-scoped access, deduplication, suppression lists, immutable logs, escalation rules and reconciliation to completed jobs. Public pricing for seats, usage, SMS or voice, setup, integration and support was not found, so implementation and migration effort remain part of the decision. [2]
 
 ## Sources and next reading
 
@@ -62,10 +62,10 @@ Measure contacted, delivered, replied, booked, completed, cancelled, collected a
 
 ## References
 
-[1]: https://www.upsmith.com/ "UpSmith — The AI profit engine for home services"
-[2]: https://askjenny.upsmith.com/ "Ask Jenny — UpSmith"
+[1]: https://www.upsmith.com/ "UpSmith - The AI profit engine for home services"
+[2]: https://askjenny.upsmith.com/ "Ask Jenny - UpSmith"
 [3]: https://www.upsmith.com/series-a "$10 million to help trades companies grow"
 [4]: https://www.newswire.com/news/upsmith-raises-10-million-series-a-to-power-the-people-who-power-22870667 "UpSmith Raises $10 Million Series A to Power the People Who Power America"
 [5]: https://dallasinnovates.com/upsmith-a-dallas-startup-led-by-former-elevate-leader-raises-3-3m-to-combat-the-skilled-worker-shortage/ "UpSmith, a Dallas Startup Led by Former Elevate Leader, Raises $3.3M to Combat the Skilled Worker Shortage"
-[6]: https://marketplace.servicetitan.com/partner/upsmith "UpSmith — ServiceTitan Marketplace"
+[6]: https://marketplace.servicetitan.com/partner/upsmith "UpSmith - ServiceTitan Marketplace"
 [7]: https://finance.yahoo.com/technology/ai/articles/upsmith-raises-10-million-series-130000278.html "UpSmith Raises $10 Million Series A to Power the People Who Power America"

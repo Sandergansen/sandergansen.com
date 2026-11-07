@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f29-the-prompting-company.webp"
-imageAlt: "The Prompting Company — organisation mark from promptingcompany.com"
+imageAlt: "The Prompting Company - organisation mark from promptingcompany.com"
 imageWidth: 256
 imageHeight: 118
 imageSourceUrl: "https://promptingcompany.com/"
@@ -58,17 +58,17 @@ No retained evidence establishes a conversion, qualified-lead, adoption, revenue
 
 ## Sources and next reading
 
-- [Official product and pricing](https://promptingcompany.com/) — public overview and prices.
-- [Customer stories](https://promptingcompany.com/customer-stories) — public story index and agent-experience FAQ.
-- [NVIDIA case](https://promptingcompany.com/customer-stories/how-nvidia-improved-its-visibility-and-accuracy-in-ai-answers) — provider-authored case study.
-- [Hyperbrowser case](https://promptingcompany.com/customer-stories/how-hyperbrowser-became-a-default-answer-for-ai-era-browser-automation) — provider-authored case study.
-- [Y Combinator company profile](https://www.ycombinator.com/companies/the-prompting-company) — public company profile.
+- [Official product and pricing](https://promptingcompany.com/) - public overview and prices.
+- [Customer stories](https://promptingcompany.com/customer-stories) - public story index and agent-experience FAQ.
+- [NVIDIA case](https://promptingcompany.com/customer-stories/how-nvidia-improved-its-visibility-and-accuracy-in-ai-answers) - provider-authored case study.
+- [Hyperbrowser case](https://promptingcompany.com/customer-stories/how-hyperbrowser-became-a-default-answer-for-ai-era-browser-automation) - provider-authored case study.
+- [Y Combinator company profile](https://www.ycombinator.com/companies/the-prompting-company) - public company profile.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 
 ## References
 
-[1]: https://www.ycombinator.com/companies/the-prompting-company "The Prompting Company — Y Combinator company profile"
+[1]: https://www.ycombinator.com/companies/the-prompting-company "The Prompting Company - Y Combinator company profile"
 [2]: https://promptingcompany.com/ "The Prompting Company official homepage and pricing"
 [4]: https://promptingcompany.com/customer-stories "The Prompting Company customer stories and agent-experience FAQ"
 [5]: https://promptingcompany.com/customer-stories/how-nvidia-improved-its-visibility-and-accuracy-in-ai-answers "How NVIDIA improved its visibility and accuracy in AI answers"

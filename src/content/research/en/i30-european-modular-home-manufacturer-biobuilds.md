@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i30-european-modular-home-manufacturer-biobuilds.webp"
-imageAlt: "European modular-home manufacturer BioBuilds — organisation icon from www.biobuilds.com"
+imageAlt: "European modular-home manufacturer BioBuilds - organisation icon from www.biobuilds.com"
 imageWidth: 32
 imageHeight: 32
 imageSourceUrl: "https://www.biobuilds.com/terms-and-conditions"
@@ -34,11 +34,11 @@ The public product master is not fully consistent. The Terms enumerate Sanctuary
 
 ## From configuration to contract and site review
 
-The documented route is configure a model and options, identify the buyer and destination, receive a personalised offer, approve drawings and finishes, sign a contract, obtain local approval and prepare the site, then arrange delivery and assembly. BioBuilds supplies plans, structural calculations, a Passivhaus system certificate and a wall environmental product declaration for the local architect or planner. The buyer and local professionals remain responsible for the building permit, financing, foundations, utilities, crane and access. The signed contract—not the public configurator—controls scope, price and schedule. [1] [2] [8] [9]
+The documented route is configure a model and options, identify the buyer and destination, receive a personalised offer, approve drawings and finishes, sign a contract, obtain local approval and prepare the site, then arrange delivery and assembly. BioBuilds supplies plans, structural calculations, a Passivhaus system certificate and a wall environmental product declaration for the local architect or planner. The buyer and local professionals remain responsible for the building permit, financing, foundations, utilities, crane and access. The signed contract - not the public configurator - controls scope, price and schedule. [1] [2] [8] [9]
 
 This division matters for a custom request. BioBuilds says combinations beyond its core models become custom projects, but the retained evidence does not show a public price-and-approval path for novel geometry, unusual spans, nonstandard materials or complex occupancy. Site feasibility depends on zoning, access, soil, utility capacity, truck routes, overhead obstructions and crane position. The plot checklist says a soil report is needed before relying on ground screws; counts range from 12 for Wanderlust to up to 24 plus six support beams for Sanctuary, while difficult ground may require another foundation. [6]
 
-## What the reported numbers do—and do not—show
+## What the reported numbers do - and do not - show
 
 BioBuilds’ latest timeline says standard-model factory production takes about three weeks after factory scheduling, followed by roughly 1–5 business days of transport and about three days of installation. Its factory page gives a more granular 10-day manufacture and 2–5-day transport description. Neither is an independently measured distribution or an order-to-move-in guarantee; permits, foundations, utilities and site readiness sit outside those figures. [7] [10]
 

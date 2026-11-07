@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i19-arena2036-digital-twin-manufacturing-experiments.webp"
-imageAlt: "ARENA2036 digital-twin manufacturing experiments — organisation mark from arena2036.de"
+imageAlt: "ARENA2036 digital-twin manufacturing experiments - organisation mark from arena2036.de"
 imageWidth: 1200
 imageHeight: 165
 imageSourceUrl: "https://arena2036.de/en/ai-matters/"

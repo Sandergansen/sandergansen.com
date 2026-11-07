@@ -15,7 +15,7 @@ function validPage(value: string) {
 }
 export async function generateMetadata({ params }: Props) {
   const page = validPage((await params).page)
-  return pageMetadata('en', writingPagePath(page), `Writing on Commerce, AI & Leadership — Page ${page}`, `Page ${page} of Sander Gansen’s essays on commerce, AI, leadership and experience. Browse the library or explore press, interviews and published opinions.`)
+  return pageMetadata('en', writingPagePath(page), `Writing on Commerce, AI & Leadership - Page ${page}`, `Page ${page} of Sander Gansen’s essays on commerce, AI, leadership and experience. Browse the library or explore press, interviews and published opinions.`)
 }
 export default async function Page({ params }: Props) {
   return <WritingPage locale="en" page={validPage((await params).page)} />

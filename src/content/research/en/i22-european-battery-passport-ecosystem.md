@@ -1,6 +1,6 @@
 ---
 title: "Europe's Battery Passport: compliance evidence before the RFQ"
-summary: "The EU Battery Passport creates a machine-readable identity and evidence layer ahead of the 18 February 2027 mandate. The retained case shows what it can support for sourcing, service and recycling—and what still belongs in ERP, engineering and human approval."
+summary: "The EU Battery Passport creates a machine-readable identity and evidence layer ahead of the 18 February 2027 mandate. The retained case shows what it can support for sourcing, service and recycling - and what still belongs in ERP, engineering and human approval."
 date: "2026-11-04"
 tags: ["Digital product passports", "Product information", "Procurement", "Manufacturing"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i22-european-battery-passport-ecosystem.webp"
-imageAlt: "European Battery Passport ecosystem — organisation mark from thebatterypass.eu"
+imageAlt: "European Battery Passport ecosystem - organisation mark from thebatterypass.eu"
 imageWidth: 800
 imageHeight: 221
 imageSourceUrl: "https://thebatterypass.eu/battery-pass/materials/"
@@ -52,7 +52,7 @@ That separation matters. A passport does not prove current equipment capability,
 
 ## The practical conclusion
 
-The strongest near-term use is deterministic retrieval and validation for compliant sourcing, service triage, residual-value assessment, second-life and recycling workflows. The unresolved access act and the quality of each producer’s source data are bigger implementation risks than the QR code itself. Treat the Battery Passport as machine-readable identity and evidence—not as a complete RFQ, marketplace, ERP or maintenance system.
+The strongest near-term use is deterministic retrieval and validation for compliant sourcing, service triage, residual-value assessment, second-life and recycling workflows. The unresolved access act and the quality of each producer’s source data are bigger implementation risks than the QR code itself. Treat the Battery Passport as machine-readable identity and evidence - not as a complete RFQ, marketplace, ERP or maintenance system.
 
 ## Sources and next reading
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i26-fraunhofer-fokus-industrial-communications-ai-test-scope.webp"
-imageAlt: "Fraunhofer FOKUS/industrial communications AI test scope — organisation mark from www.fokus.fraunhofer.de"
+imageAlt: "Fraunhofer FOKUS/industrial communications AI test scope - organisation mark from www.fokus.fraunhofer.de"
 imageWidth: 800
 imageHeight: 223
 imageSourceUrl: "https://www.fokus.fraunhofer.de/en/newsroom/news/interview_agentic_core.html"
@@ -26,7 +26,7 @@ A communications-equipment buyer can have a plausible component and still not kn
 
 ## What FOKUS actually establishes
 
-Fraunhofer FOKUS is a German research and transfer organisation with a technically credible test-facility model. Its xG Playground is described as a multi-vendor environment where a prototype or product can be integrated, calibrated, benchmarked and tested for interoperability. Components such as the radio access network, user-plane function and core can be switched; key performance indicators are monitored, stored and visualised; and evaluation can run across bare metal, virtualised and cloud deployments. The described scope includes a laboratory, data centre, underground parking, roof-mounted metro cells and an outdoor airfield site near Berlin. This is evidence of technical review—not a reported sale or production deployment. [1]
+Fraunhofer FOKUS is a German research and transfer organisation with a technically credible test-facility model. Its xG Playground is described as a multi-vendor environment where a prototype or product can be integrated, calibrated, benchmarked and tested for interoperability. Components such as the radio access network, user-plane function and core can be switched; key performance indicators are monitored, stored and visualised; and evaluation can run across bare metal, virtualised and cloud deployments. The described scope includes a laboratory, data centre, underground parking, roof-mounted metro cells and an outdoor airfield site near Berlin. This is evidence of technical review - not a reported sale or production deployment. [1]
 
 The Open Mobile Network Toolkit (OMNT) records radio and device data including received signal strength indicator, reference signal received quality and power, Global Navigation Satellite System position, cell identity and public land mobile network. It can run iPerf3 bandwidth, latency and jitter tests and Internet Control Message Protocol round-trip tests. Data may remain local or go to InfluxDB 2.x for Grafana or Python processing, with remote device-fleet control. That supports repeatable coverage, latency, throughput and interoperability investigations, but does not determine price, lead time, capacity or demand. [2]
 

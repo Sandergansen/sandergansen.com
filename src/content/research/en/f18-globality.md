@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f18-globality.webp"
-imageAlt: "Globality — organisation icon from Globality"
+imageAlt: "Globality - organisation icon from Globality"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://www.globality.com/"

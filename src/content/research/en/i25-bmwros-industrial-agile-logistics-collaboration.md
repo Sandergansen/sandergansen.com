@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i25-bmwros-industrial-agile-logistics-collaboration.webp"
-imageAlt: "BMW–ROS-Industrial agile logistics collaboration — source illustration from www.press.bmwgroup.com"
+imageAlt: "BMW–ROS-Industrial agile logistics collaboration - source illustration from www.press.bmwgroup.com"
 imageWidth: 600
 imageHeight: 900
 imageSourceUrl: "https://www.press.bmwgroup.com/global/article/detail/T0287775EN/connected-flexible-autonomous:-bmw-group-expands-use-of-innovative-technologies-in-production-logistics?language=en"

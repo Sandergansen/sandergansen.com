@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c15-viesieji-pirkimai-ai-tender-discovery-service.webp"
-imageAlt: "Viešieji Pirkimai AI tender-discovery service — organisation mark from viesiejipirkimai.ai"
+imageAlt: "Viešieji Pirkimai AI tender-discovery service - organisation mark from viesiejipirkimai.ai"
 imageWidth: 500
 imageHeight: 500
 imageSourceUrl: "https://viesiejipirkimai.ai/2026/01/20/prieiga-prie-visu-lietuvos-viesuju-pirkimu-archyvo-tenderglass-integracija-su-eviesiejipirkimai-lt/"
@@ -54,7 +54,7 @@ Polipo’s terms describe subscription billing through Stripe, including possibl
 
 For an illustrative equipment manufacturer, use the service to create a sourced bid-or-no-bid brief. Preserve the official notice URL or identifier, source system, extraction date, procedure state, document version, matched CPV or keyword and the exact passage supporting each answer. A commercial or technical owner should verify scope, qualification criteria, deadline, delivery assumptions and comparable prices in the official record.
 
-Measure missed relevant tenders, irrelevant alerts, source delay, answer corrections and review time against a defined set of official searches. For historic prices, retain lot, quantity, currency and tax basis where available, contract term, amendments, procedure and matched supplier identity. The authorised representative—not the research assistant—owns eligibility, pricing, signature and submission.
+Measure missed relevant tenders, irrelevant alerts, source delay, answer corrections and review time against a defined set of official searches. For historic prices, retain lot, quantity, currency and tax basis where available, contract term, amendments, procedure and matched supplier identity. The authorised representative - not the research assistant - owns eligibility, pricing, signature and submission.
 
 The durable lesson is a constrained procurement-research assistant: better discovery and evidence-backed preparation before a controlled hand-off to the official system. This case supports that front end. It does not support autonomous bidding, negotiation, payment or claims of customer ROI.
 

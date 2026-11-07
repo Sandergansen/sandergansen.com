@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f28-daydream.webp"
-imageAlt: "Daydream — organisation mark from www.withdaydream.com"
+imageAlt: "Daydream - organisation mark from www.withdaydream.com"
 imageWidth: 800
 imageHeight: 303
 imageSourceUrl: "https://www.withdaydream.com/"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A manufacturer can have the right capability and still be absent when a buyer searches for a solution. Engineering language, project evidence and product data may be scattered across pages, documents and datasets, while an AI answer engine repeats whatever it can find. Daydream addresses that discovery problem as a managed service, combining search agents with a dedicated human Growth Lead. The useful lesson is about making authoritative information findable—not handing an agent the authority to quote or sell.
+A manufacturer can have the right capability and still be absent when a buyer searches for a solution. Engineering language, project evidence and product data may be scattered across pages, documents and datasets, while an AI answer engine repeats whatever it can find. Daydream addresses that discovery problem as a managed service, combining search agents with a dedicated human Growth Lead. The useful lesson is about making authoritative information findable - not handing an agent the authority to quote or sell.
 
 ## What Daydream does
 
@@ -34,7 +34,7 @@ The disclosed workflow starts with commercial-intent and audience research, comp
 
 The strongest evidence comes from provider-authored customer stories, so the figures are reported observations rather than independently audited causal results. Twingate’s pages reached close to 40,000 monthly organic visits within seven months of a December 2023 launch and accounted for 55% of total monthly organic visits after more than 1,400 pages. Final Round AI’s reported large-language-model-referred sessions rose from about 100 per month in January 2025 to about 1,000 in May, while Google organic sessions rose from about 11,000 to about 107,000. [7] [8]
 
-Lighthouse reports 1.5 million search impressions and more than 8,400 clicks in the first four months after an October 2025 launch, across 92 pages. It also reports roughly 17% visitor-to-demo booking on location programmatic pages, but gives no exposed denominator, control group or attribution method. These are traffic, impressions, sessions, visibility and conversion observations—not verified revenue, return on investment or proof that Daydream alone caused the changes. [6]
+Lighthouse reports 1.5 million search impressions and more than 8,400 clicks in the first four months after an October 2025 launch, across 92 pages. It also reports roughly 17% visitor-to-demo booking on location programmatic pages, but gives no exposed denominator, control group or attribution method. These are traffic, impressions, sessions, visibility and conversion observations - not verified revenue, return on investment or proof that Daydream alone caused the changes. [6]
 
 ## The industrial boundary
 

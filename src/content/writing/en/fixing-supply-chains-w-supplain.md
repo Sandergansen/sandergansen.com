@@ -13,7 +13,7 @@ image: "/images/writing/supplied/fixing-supply-chains-w-supplain.webp"
 imageAlt: "Fixing supply chains w/ Supplain"
 imageWidth: 1400
 imageHeight: 314
-gallery: [{"src": "/images/writing/supplied/fixing-supply-chains-w-supplain-2.webp", "alt": "Fixing supply chains w/ Supplain — image 2", "width": 1400, "height": 614}]
+gallery: [{"src": "/images/writing/supplied/fixing-supply-chains-w-supplain-2.webp", "alt": "Fixing supply chains w/ Supplain - image 2", "width": 1400, "height": 614}]
 ---
 
 Let’s connect the entire supply chain on a transparent protocol

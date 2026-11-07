@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i34-gazebo-simulator.webp"
-imageAlt: "Gazebo simulator — organisation icon from gazebosim.org"
+imageAlt: "Gazebo simulator - organisation icon from gazebosim.org"
 imageWidth: 54
 imageHeight: 64
 imageSourceUrl: "https://gazebosim.org/libs/sim/"
@@ -34,7 +34,7 @@ Installation is public through Ubuntu, ROS vendor and OSRF packages or source, b
 
 A 2026 peer-reviewed CNC and autonomous mobile robot (AMR) study measured a real cell, modelled equipment in SolidWorks and Blender, converted it to Unified Robot Description Format (URDF) with Phobos, and used Ignition Gazebo 6 for collision, dynamics and sensor emulation. Its ROS 2, Message Queuing Telemetry Transport (MQTT) and Open Platform Communications Unified Architecture (OPC UA) workflow represented tool hand-offs, CNC readiness and interlocks, docking permission, tool-changer commands, three-dimensional verification, acknowledgements and trace logs. [5]
 
-The implementation reported a private-5G median round-trip time of **6–9 ms**, against a stated **10–20 ms control target**. This is a network result in a single-campus, normal-load implementation—not a Gazebo-fidelity or production-throughput result. The authors had not quantitatively compared twin geometry with the physical cell or formally validated simulated RGB-D data against the Ensenso camera; frame loss and operator workload were not systematically reported. It is commissioning evidence, not acceptance-grade proof.
+The implementation reported a private-5G median round-trip time of **6–9 ms**, against a stated **10–20 ms control target**. This is a network result in a single-campus, normal-load implementation - not a Gazebo-fidelity or production-throughput result. The authors had not quantitatively compared twin geometry with the physical cell or formally validated simulated RGB-D data against the Ensenso camera; frame loss and operator workload were not systematically reported. It is commissioning evidence, not acceptance-grade proof.
 
 A separate 2026 Gazebo Classic 11 study generated **54,309 labelled frames and 162,927 RGB images** for dual-UR5 collaborative-workspace classification. Its held-out simulation test achieved **87.1% overall accuracy, 90.0% macro-F1 and 99.3% recall** for the shared/collision-risk zone. [6] These are simulation-derived machine-learning metrics with analytic labels; no physical-robot transfer, safety certification or production outcome was reported. Earlier NIST work documents a Gazebo/ROS-Industrial kitting-lab mechanism for controller verification, while a 2025 review identifies flexibility and ROS integration alongside computational demand, real-time, interoperability, learning-curve and sim-to-real limitations. [7] [8]
 
@@ -52,11 +52,11 @@ The useful next test is physical correlation: quantify geometry error and RGB-D 
 
 ## Sources and next reading
 
-- [Gazebo official site](https://gazebosim.org/) — public project overview.
-- [Gazebo Sim documentation](https://gazebosim.org/libs/sim/) — physics, rendering, sensors, plugins, GUI and transport.
-- [gz-sim source repository](https://github.com/gazebosim/gz-sim) — public source, tests and licence.
-- [ROS/Gazebo installation guide](https://gazebosim.org/docs/latest/ros_installation/) — public compatibility and installation guidance.
-- [Gazebo Fuel assets](https://app.gazebosim.org/fuel/models) — public catalogue; provenance and licensing require separate checks.
+- [Gazebo official site](https://gazebosim.org/) - public project overview.
+- [Gazebo Sim documentation](https://gazebosim.org/libs/sim/) - physics, rendering, sensors, plugins, GUI and transport.
+- [gz-sim source repository](https://github.com/gazebosim/gz-sim) - public source, tests and licence.
+- [ROS/Gazebo installation guide](https://gazebosim.org/docs/latest/ros_installation/) - public compatibility and installation guidance.
+- [Gazebo Fuel assets](https://app.gazebosim.org/fuel/models) - public catalogue; provenance and licensing require separate checks.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i16-cen-cenelec-2026-digital-product-passport-standards-work.webp"
-imageAlt: "CEN-CENELEC 2026 Digital Product Passport standards work — organisation mark from www.cencenelec.eu"
+imageAlt: "CEN-CENELEC 2026 Digital Product Passport standards work - organisation mark from www.cencenelec.eu"
 imageWidth: 800
 imageHeight: 241
 imageSourceUrl: "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-15-dpp/"
@@ -40,7 +40,7 @@ Construction follows a separate path. CEN-CENELEC’s 2026 work programme suppor
 
 The architecture is deliberately hybrid. The Commission registry holds identifier information, while operational product data, persistence and backup can be delegated to third-party providers. Access is governed by legitimate interest and product-group rules, with protections for confidential business information and personal data. ESPR requires customer personal data only with explicit consent and requires a free digital carrier or identifier copy to dealers and marketplaces within **five working days** after request. [1] [2]
 
-## What this can—and cannot—do for custom manufacturing
+## What this can - and cannot - do for custom manufacturing
 
 For a made-to-order beam, frame, container or subassembly without a conventional stock-keeping unit, a persistent item or batch identity could link material grade, dimensions, tests, declarations, certificates and later maintenance evidence. That is a useful foundation for a reviewed bid evidence pack. It need not expose drawings, capacity strategy or commercial price logic to every reader.
 
@@ -52,7 +52,7 @@ The failure chain is also practical: a wrong identifier can point to the wrong r
 
 Start with one steel or construction family and test identifier accuracy, revision conflicts, permissions, stale certificates, cross-border fields and backup recovery. Measure source-linked retrieval and reviewer correction, not just whether a carrier resolves to a page. Include near-duplicate batches, expired documents and conflicting units. Keep the final engineering, quality and commercial decisions with their named owners.
 
-No cited source names a live steel or construction customer implementation that converted a request into an approved quote, accepted offer, order, quality release, invoice or maintenance result. No bid-win, quote-cycle, defect, revenue or aftersales metric was found. CEN-CENELEC’s efficiency and data-exchange statements are intended benefits of the framework, not measured sector outcomes. The useful lesson is enabling compliance and interoperability infrastructure—not an autonomous sales workflow.
+No cited source names a live steel or construction customer implementation that converted a request into an approved quote, accepted offer, order, quality release, invoice or maintenance result. No bid-win, quote-cycle, defect, revenue or aftersales metric was found. CEN-CENELEC’s efficiency and data-exchange statements are intended benefits of the framework, not measured sector outcomes. The useful lesson is enabling compliance and interoperability infrastructure - not an autonomous sales workflow.
 
 ## Sources and next reading
 

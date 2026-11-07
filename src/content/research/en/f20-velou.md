@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f20-velou.webp"
-imageAlt: "Velou — organisation mark from www.velou.com"
+imageAlt: "Velou - organisation mark from www.velou.com"
 imageWidth: 559
 imageHeight: 174
 imageSourceUrl: "https://www.velou.com/"
@@ -26,7 +26,7 @@ A catalogue can contain the right product and still fail the buyer. Descriptions
 
 ## What Velou does to a catalogue
 
-Velou describes a workflow that starts with product text and images, infers missing attributes, normalises tags and categories, adds contextual content and writes results back to commerce systems or search indexes. Its public Shopify example turns a sparse dress record into category, material or finish, neckline, occasion, seasonality, fit guidance, FAQs, image alternative text, related products and an agent-ready export. The stated use is discovery across product pages, Google and ChatGPT—not selecting suppliers, negotiating, placing orders or authorising a binding quote. [2] [3]
+Velou describes a workflow that starts with product text and images, infers missing attributes, normalises tags and categories, adds contextual content and writes results back to commerce systems or search indexes. Its public Shopify example turns a sparse dress record into category, material or finish, neckline, occasion, seasonality, fit guidance, FAQs, image alternative text, related products and an agent-ready export. The stated use is discovery across product pages, Google and ChatGPT - not selecting suppliers, negotiating, placing orders or authorising a binding quote. [2] [3]
 
 The packaged route is Shopify-centric for smaller teams. The App Store listing supports Fashion, Jewelry, Furniture and Home goods, with permissions to view and edit products, listings, collections, Online Store data and custom data or metaobjects. Velou says it supports Online Store 2.0 and headless Hydrogen or custom stacks. Algolia describes offline or batch enrichment pushed through an application programming interface, alongside a near-real-time path. The customer’s commerce, inventory, ranking, checkout and approval systems remain responsible downstream. [4] [8]
 

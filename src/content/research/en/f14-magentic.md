@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f14-magentic.webp"
-imageAlt: "Magentic — organisation icon from www.magentic.com"
+imageAlt: "Magentic - organisation icon from www.magentic.com"
 imageWidth: 400
 imageHeight: 400
 imageSourceUrl: "https://www.magentic.com/"
@@ -54,14 +54,14 @@ Replay representative transactions containing duplicate parts, stale prices, inc
 
 Westly Group describes a $5.5 million seed round in 2025. Magentic announced an $18 million Series A led by Felicis with Sequoia and Westly on 17 September 2026; independent Vestbee coverage cross-checks the round. The retained CSV records 18 September, one day later, but the amount and round reconcile. Funding signals expansion intent, not return on investment. [2] [3] [7]
 
-No public price list, self-serve trial, connector inventory or reproducible commercial demo is disclosed. Security claims—including ISO 27001, SOC 2 alignment, GDPR operation, any-cloud deployment and zero-data-retention arrangements—need certificate scope, data-processing, retention, permissions, subprocessors and audit-log review before procurement. Magentic is worth a controlled discovery test for data-quality repair, contract compliance, invoice matching and supplier routing. It is not yet publicly proven as a complete custom-industrial RFQ/CPQ system.
+No public price list, self-serve trial, connector inventory or reproducible commercial demo is disclosed. Security claims - including ISO 27001, SOC 2 alignment, GDPR operation, any-cloud deployment and zero-data-retention arrangements - need certificate scope, data-processing, retention, permissions, subprocessors and audit-log review before procurement. Magentic is worth a controlled discovery test for data-quality repair, contract compliance, invoice matching and supplier routing. It is not yet publicly proven as a complete custom-industrial RFQ/CPQ system.
 
 ## Sources and next reading
 
-- [Magentic commercial product homepage](https://www.magentic.com/) — public product overview.
-- [Magentic customer references and case studies](https://www.magentic.com/customers) — named and anonymised references.
-- [Magentic procurement agent explainer](https://www.magentic.com/stories/an-introduction-to-ai-agents-in-procurement) — architecture and guardrails.
-- [Magentic MRO case study](https://www.magentic.com/case-four-percent-on-mro-spend) — provider-authored pilot evidence.
+- [Magentic commercial product homepage](https://www.magentic.com/) - public product overview.
+- [Magentic customer references and case studies](https://www.magentic.com/customers) - named and anonymised references.
+- [Magentic procurement agent explainer](https://www.magentic.com/stories/an-introduction-to-ai-agents-in-procurement) - architecture and guardrails.
+- [Magentic MRO case study](https://www.magentic.com/case-four-percent-on-mro-spend) - provider-authored pilot evidence.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

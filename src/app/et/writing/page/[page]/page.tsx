@@ -15,7 +15,7 @@ function validPage(value: string) {
 }
 export async function generateMetadata({ params }: Props) {
   const page = validPage((await params).page)
-  return pageMetadata('et', writingPagePath(page), `Kirjutised kaubandusest, AI-st ja juhtimisest — ${page}`, `Sander Ganseni kirjutiste ${page}. leht: kaubandus, AI, juhtimine ja kogemused. Sirvi lugusid või vaata meediakajastusi, intervjuusid ja arvamuslugusid.`)
+  return pageMetadata('et', writingPagePath(page), `Kirjutised kaubandusest, AI-st ja juhtimisest - ${page}`, `Sander Ganseni kirjutiste ${page}. leht: kaubandus, AI, juhtimine ja kogemused. Sirvi lugusid või vaata meediakajastusi, intervjuusid ja arvamuslugusid.`)
 }
 export default async function Page({ params }: Props) {
   return <WritingPage locale="et" page={validPage((await params).page)} />

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c16-tendera-public-procurement-data-platform.webp"
-imageAlt: "Tendera public-procurement data platform — organisation mark from tendera.app"
+imageAlt: "Tendera public-procurement data platform - organisation mark from tendera.app"
 imageWidth: 800
 imageHeight: 331
 imageSourceUrl: "https://tendera.app/en"
@@ -36,7 +36,7 @@ Filtering, email delivery, deadline calendars and status synchronisation are wor
 
 Latvia’s Procurement Monitoring Bureau says tenders must be submitted through the EPS/EIS e-tendering subsystem, within the deadline and technical requirements. Tender documents, specifications, financial offers and award criteria govern compliance. Tendera’s guide describes authenticated supplier roles and supplier-controlled signing and submission inside EIS. It is therefore evidenced as an upstream aid, not the submitting authority. [4] [6]
 
-## What the numbers do—and do not—show
+## What the numbers do - and do not - show
 
 The product page displays “70% less time scanning” and “4.2× more qualified bids submitted” for construction and renovation. These are vendor marketing claims, not verified customer outcomes: no named bidder, sample, denominator, baseline, period, definition of “qualified”, control group or independent validation is supplied. The displayed €1.8bn construction-procurement total and same-day-feed claim have similar limits. [1]
 

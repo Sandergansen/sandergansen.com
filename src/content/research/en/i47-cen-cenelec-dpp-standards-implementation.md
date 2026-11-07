@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i47-cen-cenelec-dpp-standards-implementation.webp"
-imageAlt: "CEN-CENELEC DPP standards implementation — organisation mark from www.cencenelec.eu"
+imageAlt: "CEN-CENELEC DPP standards implementation - organisation mark from www.cencenelec.eu"
 imageWidth: 800
 imageHeight: 241
 imageSourceUrl: "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-15-dpp/"

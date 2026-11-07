@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c25-mercari-ai-listing-support.webp"
-imageAlt: "Mercari AI Listing Support — organisation mark from about.mercari.com"
+imageAlt: "Mercari AI Listing Support - organisation mark from about.mercari.com"
 imageWidth: 800
 imageHeight: 160
 imageSourceUrl: "https://about.mercari.com/press/news/articles/20240910_aisupport/"
@@ -59,7 +59,7 @@ Measure field-level acceptance and correction rates, unsupported brand or condit
 [1]: https://about.mercari.com/press/news/articles/20240910_aisupport/ "Mercari launches AI Listing Support"
 [2]: https://help.jp.mercari.com/guide/articles/1867/ "AI Listing Support official help"
 [3]: https://openai.com/index/mercari/ "Mercari enhances product listings and better supports sellers with GPT-4o mini"
-[4]: https://careers.mercari.com/en/mercan/articles/49558/ "Listing in as Little as Three Taps—The Development and Vision Behind AI Listing Support"
+[4]: https://careers.mercari.com/en/mercan/articles/49558/ "Listing in as Little as Three Taps - The Development and Vision Behind AI Listing Support"
 [5]: https://careers.mercari.com/mercan/articles/49770/ "Development team on a natural AI listing experience"
 [6]: https://www.itmedia.co.jp/news/article/2409/10/1240910149/ "ITmedia launch coverage of Mercari AI Listing Support"
 [7]: https://about.mercari.com/press/news/articles/20251015_mercarigooddesign/ "Mercari AI Listing Support 2025 Good Design Award announcement"

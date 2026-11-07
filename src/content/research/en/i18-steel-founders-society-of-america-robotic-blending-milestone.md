@@ -1,6 +1,6 @@
 ---
 title: "SFSA's robotic blending milestone: a working cell, not yet a production KPI"
-summary: "The Steel Founders’ Society of America and its ROS-Industrial partners demonstrated perception-driven robotic grinding at Fisher Cast Steel. The case shows what a CAD-free foundry workflow can establish—and what it still cannot prove about quality, throughput or return on investment."
+summary: "The Steel Founders’ Society of America and its ROS-Industrial partners demonstrated perception-driven robotic grinding at Fisher Cast Steel. The case shows what a CAD-free foundry workflow can establish - and what it still cannot prove about quality, throughput or return on investment."
 date: "2026-11-04"
 tags: ["Manufacturing", "Robotics", "AI evaluation"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i18-steel-founders-society-of-america-robotic-blending-milestone.webp"
-imageAlt: "Steel Founders’ Society of America robotic blending milestone — source illustration from rosindustrial.org"
+imageAlt: "Steel Founders’ Society of America robotic blending milestone - source illustration from rosindustrial.org"
 imageWidth: 375
 imageHeight: 227
 imageSourceUrl: "https://rosindustrial.org/news/2024/5/17/robotic-blending-milestone-5-wraps-up-on-the-foundry-shop-floor"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-Foundries often finish irregular castings by removing gates, risers and other pour-related material. The work is physically demanding and difficult to program when parts vary and stable computer-aided-design (CAD) files are unavailable. The question is whether a cell can scan the casting, let an operator identify the work area and generate a usable process path—not merely move a grinder.
+Foundries often finish irregular castings by removing gates, risers and other pour-related material. The work is physically demanding and difficult to program when parts vary and stable computer-aided-design (CAD) files are unavailable. The question is whether a cell can scan the casting, let an operator identify the work area and generate a usable process path - not merely move a grinder.
 
 ## What SFSA and its partners built
 
@@ -46,7 +46,7 @@ Edison Welding Institute describes a broader SFSA foundry-automation programme a
 
 ## An illustrative European pilot
 
-The transferable idea is an operator-authorised scan-and-plan cell for high-mix, CAD-poor castings—not equivalent performance. An illustrative pilot could select one robot, camera, spindle and grinding-media combination, then record part family, alloy, region to remove, target tolerance, inspection method, intervention and recovery rules. The process owner should approve the selected region and finished part; safety and quality owners should approve the cell and acceptance criteria.
+The transferable idea is an operator-authorised scan-and-plan cell for high-mix, CAD-poor castings - not equivalent performance. An illustrative pilot could select one robot, camera, spindle and grinding-media combination, then record part family, alloy, region to remove, target tolerance, inspection method, intervention and recovery rules. The process owner should approve the selected region and finished part; safety and quality owners should approve the cell and acceptance criteria.
 
 Compare the cell with the current manual baseline using a defined casting set. Measure cycle time, labour, tolerance, pass rate, rework, scrap, uptime and consumables, while recording failures and operator interventions. Keep a workable technical path separate from a quotation, purchase order or production release. The US result is a feasibility and integration precedent, not evidence of European production performance or a commercial offer.
 

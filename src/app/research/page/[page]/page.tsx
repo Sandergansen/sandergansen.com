@@ -19,7 +19,7 @@ function validPage(value: string) {
 }
 export async function generateMetadata({ params }: Props) {
   const page = validPage((await params).page)
-  const metadata = pageMetadata('en', researchPagePath(page), `Research — Page ${page}`, `Page ${page} of one source-backed research library: evidence, operational limits and practical business implications.`)
+  const metadata = pageMetadata('en', researchPagePath(page), `Research - Page ${page}`, `Page ${page} of one source-backed research library: evidence, operational limits and practical business implications.`)
   if (page > pageCount()) return { ...metadata, alternates: { canonical: `${siteUrl}${researchPagePath(pageCount())}/` }, robots: { index: false, follow: true } }
   return metadata
 }

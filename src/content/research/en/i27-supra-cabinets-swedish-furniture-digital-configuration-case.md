@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i27-supra-cabinets-swedish-furniture-digital-configuration-case.webp"
-imageAlt: "Supra Cabinets Swedish furniture digital configuration case — organisation mark from www.vividworks.com"
+imageAlt: "Supra Cabinets Swedish furniture digital configuration case - organisation mark from www.vividworks.com"
 imageWidth: 800
 imageHeight: 189
 imageSourceUrl: "https://www.vividworks.com/customer-story/supra-cabinets"
@@ -36,9 +36,9 @@ The public planner describes a straightforward journey: select a product series,
 
 VividWorks additionally claims real-time visualisation, product logic for compatibility, exact measurements, QR-code augmented reality, visual configure-price-quote functionality and one-click WooCommerce add-to-cart. The public planner corroborates module selection, placement, dimensions and PDF compilation. It does not independently establish that every pricing, augmented-reality, quote or cart path is available to an unauthenticated visitor. The provider’s account should therefore be read as vendor/customer-story evidence, not an audited implementation test. [1] [6] [7]
 
-The commercial path visible in the retained evidence is discovery, configuration and visual review, followed by a parts summary and—according to VividWorks—possible quote or cart output. Ordering then proceeds through ordinary ecommerce or an approved reseller’s business-to-business webshop. Supra’s shipping policy describes dispatch from Gävle within 2–7 days after shipment, but does not connect that logistics timing to configuration data. [4] [5]
+The commercial path visible in the retained evidence is discovery, configuration and visual review, followed by a parts summary and - according to VividWorks - possible quote or cart output. Ordering then proceeds through ordinary ecommerce or an approved reseller’s business-to-business webshop. Supra’s shipping policy describes dispatch from Gävle within 2–7 days after shipment, but does not connect that logistics timing to configuration data. [4] [5]
 
-## What was reported—and what was not
+## What was reported - and what was not
 
 The strongest numeric implementation result is a founder statement that first contact with VividWorks to a completed 3D configuration took about 12 weeks, including the summer holiday period. The customer story also says customers now do more of the design work themselves, products sell better with less assistance, and staff can prepare individual suggestions more quickly. These are self-reported observations: no baseline, measurement window, denominator, control group or independent verification is supplied. [1]
 
@@ -54,11 +54,11 @@ The case’s main lesson is not that visual configuration proves an autonomous s
 
 ## Sources and next reading
 
-- [Supra Cabinets official storefront](https://www.supracabinets.com/) — public catalogue, storefront and visible order entry points.
-- [Supra Cabinets 3D planner](https://www.supracabinets.com/3d-planner/) — public planner instructions and PDF-summary workflow.
-- [VividWorks Supra customer story](https://www.vividworks.com/customer-story/supra-cabinets) — provider-hosted customer account and reported implementation outcome.
-- [Supra Cabinets reseller programme](https://www.supracabinets.com/resellers/) — reseller access model and marketing claims.
-- [Garageinredning main reseller](https://garageinredning.se/) — public reseller catalogue and planning context.
+- [Supra Cabinets official storefront](https://www.supracabinets.com/) - public catalogue, storefront and visible order entry points.
+- [Supra Cabinets 3D planner](https://www.supracabinets.com/3d-planner/) - public planner instructions and PDF-summary workflow.
+- [VividWorks Supra customer story](https://www.vividworks.com/customer-story/supra-cabinets) - provider-hosted customer account and reported implementation outcome.
+- [Supra Cabinets reseller programme](https://www.supracabinets.com/resellers/) - reseller access model and marketing claims.
+- [Garageinredning main reseller](https://garageinredning.se/) - public reseller catalogue and planning context.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

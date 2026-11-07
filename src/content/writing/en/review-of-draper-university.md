@@ -13,7 +13,7 @@ image: "/images/writing/supplied/review-of-draper-university.webp"
 imageAlt: "Review of Draper University"
 imageWidth: 250
 imageHeight: 250
-gallery: [{"src": "/images/writing/supplied/review-of-draper-university-2.webp", "alt": "Review of Draper University — image 2", "width": 250, "height": 188}, {"src": "/images/writing/supplied/review-of-draper-university-3.webp", "alt": "Review of Draper University — image 3", "width": 250, "height": 188}, {"src": "/images/writing/supplied/review-of-draper-university-4.webp", "alt": "Review of Draper University — image 4", "width": 250, "height": 188}, {"src": "/images/writing/supplied/review-of-draper-university-5.webp", "alt": "Review of Draper University — image 5", "width": 188, "height": 250}]
+gallery: [{"src": "/images/writing/supplied/review-of-draper-university-2.webp", "alt": "Review of Draper University - image 2", "width": 250, "height": 188}, {"src": "/images/writing/supplied/review-of-draper-university-3.webp", "alt": "Review of Draper University - image 3", "width": 250, "height": 188}, {"src": "/images/writing/supplied/review-of-draper-university-4.webp", "alt": "Review of Draper University - image 4", "width": 250, "height": 188}, {"src": "/images/writing/supplied/review-of-draper-university-5.webp", "alt": "Review of Draper University - image 5", "width": 188, "height": 250}]
 ---
 
 Review: It is time to look back at the Draper University experience.
@@ -30,7 +30,7 @@ Silicon Valley might be a great place, where people are always open to help you.
 
 Of course, you also have a chance to learn a couple of new things or ways to think. But if you have been reading, learning and building a startup before, there’s a chance you have already come across most of that stuff before. And you might find your potential investor there,but this is NOT the main thing you do. NOT even on the PITCH DAY.
 
-Some of us were disappointed, as they truly believed the investors will come after their (first) pitch and invest $ 100'000 — $ 4'000'000. But they did not. Why? Because it is not that kind of a place. And maybe because most of us did not have any traction, prototype nor a real business to show. That’s something accelerators are for.
+Some of us were disappointed, as they truly believed the investors will come after their (first) pitch and invest $ 100'000 - $ 4'000'000. But they did not. Why? Because it is not that kind of a place. And maybe because most of us did not have any traction, prototype nor a real business to show. That’s something accelerators are for.
 
 Draper University is a place for networking. And you will use those networks to find your investors once you have built a relationship and a real business.
 

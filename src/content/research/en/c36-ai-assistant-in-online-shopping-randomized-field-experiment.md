@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c36-ai-assistant-in-online-shopping-randomized-field-experiment.webp"
-imageAlt: "AI assistant in online shopping randomized field experiment — publisher mark from INFORMS via Amazon Science"
+imageAlt: "AI assistant in online shopping randomized field experiment - publisher mark from INFORMS via Amazon Science"
 imageWidth: 326
 imageHeight: 282
 imageSourceUrl: "https://www.amazon.science/conferences-and-events/informs-2025"
@@ -42,7 +42,7 @@ Among 35,164 consumers who placed an order, the return rate was 0.03511 with ass
 
 A separate online video experiment analysed 150 Chinese public-university participants after removing 18 of 168 completions for an attention-check failure. Those seeing an assistant scenario reported more intelligent information provision (5.755 versus 4.446), more interruption (4.026 versus 2.914), less uncertainty (3.763 versus 4.399), higher purchase intention (5.270 versus 4.547) and higher decision confidence (5.632 versus 4.797). This suggests a trade-off, but participants imagined shopping; it was not a live-customer purchase or return test. [2] [3]
 
-Field effects were more evident for new products—without prior sales, reviews or ratings—and for streamers above the pre-experiment median follower count. Of recorded AI interactions, 74.66% were proactive and 25.34% reactive. The authors explicitly treat these mode comparisons as correlational because consumers’ choices were endogenous, not as proof that proactive prompting caused the outcome. [2]
+Field effects were more evident for new products - without prior sales, reviews or ratings - and for streamers above the pre-experiment median follower count. Of recorded AI interactions, 74.66% were proactive and 25.34% reactive. The authors explicitly treat these mode comparisons as correlational because consumers’ choices were endogenous, not as proof that proactive prompting caused the outcome. [2]
 
 ## A bounded application for commerce teams
 

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c28-project-vend-office-shop-experiment.webp"
-imageAlt: "Project Vend office-shop experiment — organisation mark from www.anthropic.com"
+imageAlt: "Project Vend office-shop experiment - organisation mark from www.anthropic.com"
 imageWidth: 800
 imageHeight: 90
 imageSourceUrl: "https://www.anthropic.com/research/project-vend-1"

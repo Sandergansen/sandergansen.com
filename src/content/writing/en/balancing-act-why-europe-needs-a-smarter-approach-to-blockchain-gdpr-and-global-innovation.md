@@ -14,7 +14,7 @@ imageHeight: 719
 gallery: []
 ---
 
-In the race to harness blockchain's transformative potential, three global powers have emerged with distinct approaches: the United States drives innovation with minimal constraints, China strategically adapts technology while maintaining control, and Europe focuses on comprehensive regulation. This dynamic—often summarised as "USA innovates, China replicates, Europe regulates"—has profound implications for the future of blockchain technology and Europe's place in the digital economy.
+In the race to harness blockchain's transformative potential, three global powers have emerged with distinct approaches: the United States drives innovation with minimal constraints, China strategically adapts technology while maintaining control, and Europe focuses on comprehensive regulation. This dynamic - often summarised as "USA innovates, China replicates, Europe regulates" - has profound implications for the future of blockchain technology and Europe's place in the digital economy.
 
 The European Data Protection Board (EDPB) recently released guidelines to align blockchain technology with the General Data Protection Regulation (GDPR), aiming to safeguard personal data in an increasingly digital landscape. While protecting privacy is undoubtedly crucial, these guidelines impose restrictive measures that threaten to undermine the very qualities that make blockchain valuable: open system connectivity and reduced bureaucratic overhead. By favouring permissioned blockchains, imposing traditional data protection roles on decentralised systems, and taking a rigid approach to data minimisation, the EDPB risks hindering Europe's ability to compete globally in blockchain innovation.
 
@@ -26,13 +26,13 @@ The EDPB guidelines emphasise permissioned blockchains, minimal on-chain data st
 
 ## Constraining the Openness of System Connectivity
 
-Public blockchains thrive on their ability to connect systems and participants globally without gatekeepers. This openness enables interoperability, allowing diverse applications—such as cross-border payments, supply chain tracking, and digital identity platforms—to integrate seamlessly. However, the EDPB's preference for permissioned blockchains, which limit participation to authorised entities, restricts this connectivity.
+Public blockchains thrive on their ability to connect systems and participants globally without gatekeepers. This openness enables interoperability, allowing diverse applications - such as cross-border payments, supply chain tracking, and digital identity platforms - to integrate seamlessly. However, the EDPB's preference for permissioned blockchains, which limit participation to authorised entities, restricts this connectivity.
 
 The guidelines state that "organisations should favour permissioned blockchains" and that they "should only explore different blockchain governance alternatives if well-justified and documented reasons hinder this preference." This prescriptive approach creates silos that hinder the free flow of data and collaboration across systems, stifling the innovation that arises from an open ecosystem. For example, a public blockchain enabling real-time global trade could be forced into a closed, less efficient model, reducing its practical utility and competitive advantage.
 
 ## Eroding Trustlessness and Reintroducing Bureaucracy
 
-A key advantage of public blockchains is their trustless nature, where transactions and processes occur without reliance on cumbersome intermediaries or excessive administration. This efficiency drives applications like smart contracts, which automate agreements with minimal oversight. The EDPB guidelines, however, impose strict roles— such as data controllers and processors—that reintroduce bureaucratic structures.'
+A key advantage of public blockchains is their trustless nature, where transactions and processes occur without reliance on cumbersome intermediaries or excessive administration. This efficiency drives applications like smart contracts, which automate agreements with minimal oversight. The EDPB guidelines, however, impose strict roles -  such as data controllers and processors - that reintroduce bureaucratic structures.'
 
 The guidelines state that "the decentralised governance model used by blockchain leads to a multiplicity of actors and roles involved in the processing. However, neither this fact nor the selection of a particular technical infrastructure can be used as a reason not to comply with the GDPR." While compliance is necessary, assigning traditional GDPR roles in a system designed to operate without centralised control adds complexity and costs, undermining the streamlined operations that public blockchains promise.
 
@@ -40,7 +40,7 @@ The guidelines state that "the decentralised governance model used by blockchain
 
 The EDPB guidelines take a particularly strict stance on data storage, stating that "in general, it is not advisable to store personal data on the blockchain, and it should not be stored in the content of transactions." This approach fails to recognise the advances in privacy-enhancing technologies that can enable GDPR-compliant data handling on public blockchains.
 
-Furthermore, the guidelines acknowledge the immutability challenge—"storing personal data in a directly identifying form on a blockchain has several implications. First of all, once stored on a blockchain, the data will stay on the blockchain with no practical possibility of deletion or modification in most cases"—but offer limited flexibility in addressing it, primarily suggesting off-chain storage or encryption, which can reduce blockchain's utility.
+Furthermore, the guidelines acknowledge the immutability challenge - "storing personal data in a directly identifying form on a blockchain has several implications. First of all, once stored on a blockchain, the data will stay on the blockchain with no practical possibility of deletion or modification in most cases" - but offer limited flexibility in addressing it, primarily suggesting off-chain storage or encryption, which can reduce blockchain's utility.
 
 ## Economic Risks for Europe
 
@@ -50,7 +50,7 @@ As noted in recent research, "Today, only 3 per cent of global AI unicorns come 
 
 The Cautionary Tale of Tradelens: Permissioned Systems Aren't a Panacea
 
-The EDPB's preference for permissioned blockchains assumes that such systems offer a superior solution for GDPR compliance. However, the failure of Tradelens—a high-profile permissioned blockchain initiative by shipping giant Maersk and technology leader IBM —offers a cautionary tale that challenges this assumption.
+The EDPB's preference for permissioned blockchains assumes that such systems offer a superior solution for GDPR compliance. However, the failure of Tradelens - a high-profile permissioned blockchain initiative by shipping giant Maersk and technology leader IBM  - offers a cautionary tale that challenges this assumption.
 
 Launched in 2018, Tradelens was designed to revolutionise global shipping by creating a blockchain-based platform for supply chain management. Despite significant investment and backing from industry leaders, Maersk and IBM announced in November 2022 that they would discontinue the platform after failing to reach "commercial viability necessary to continue work and meet financial expectations."
 
@@ -70,7 +70,7 @@ As noted in an analysis of Tradelens' failure, "wariness of interacting with Tra
 
 The Tradelens case demonstrates that simply mandating permissioned blockchains, as the EDPB guidelines effectively do, does not guarantee success or widespread adoption. In fact, it may introduce new problems:
 
-- Trust Paradox: Permissioned blockchains require participants to trust the controlling entities—precisely what blockchain technology was designed to eliminate. The EDPB guidelines, by favouring permissioned systems, reintroduce this trust requirement.
+- Trust Paradox: Permissioned blockchains require participants to trust the controlling entities - precisely what blockchain technology was designed to eliminate. The EDPB guidelines, by favouring permissioned systems, reintroduce this trust requirement.
 - Economic Viability Challenges: As Tradelens showed, permissioned blockchains can struggle to achieve commercial viability, even with significant backing. By pushing European organisations toward this model, the EDPB may be setting them up for similar failures.
 - Limited Network Effects: Permissioned blockchains inherently limit participation, reducing the network effects that drive value in blockchain ecosystems. This limitation could prevent European blockchain initiatives from reaching critical mass.
 - Innovation Constraints: The controlled nature of permissioned blockchains can stifle the innovation that flourishes in open systems. By restricting European blockchain development to permissioned models, the EDPB risks limiting the region's innovative potential.
@@ -93,7 +93,7 @@ China: Strategic Control with Technological Advancement
 
 China has taken a dual-track approach: strictly controlling cryptocurrency trading and mining while heavily investing in blockchain technology and developing a central bank digital currency (CBDC). As one analysis notes, "Despite the regulatory restrictions, China's blockchain sector remains robust and influential. The government is clearly focused on managing the technology's development rather than stifling it entirely."
 
-This strategy allows China to harness blockchain's technological benefits while maintaining state control over financial flows and data—a balance that has enabled significant advancement in areas like supply chain management, digital identity, and government services.
+This strategy allows China to harness blockchain's technological benefits while maintaining state control over financial flows and data - a balance that has enabled significant advancement in areas like supply chain management, digital identity, and government services.
 
 Europe: Regulation-First Approach
 
@@ -214,4 +214,4 @@ The cautionary tale of Tradelens highlights the practical limitations and potent
 
 Europe stands at a critical juncture. It can continue down the path of regulation-first, potentially stifling its burgeoning blockchain ecosystem and ceding leadership to other regions. Or, it can adopt a smarter, more balanced approach. By embracing privacy-enhancing technologies like zero-knowledge proofs, implementing adaptive and technology-neutral regulatory frameworks such as sandboxes and outcome-based goals, promoting international coordination, and investing in research and education, Europe can harmonise GDPR compliance with blockchain's transformative potential.
 
-This balanced strategy would not only safeguard citizens' privacy but also position Europe as a hub for innovative, interconnected, and efficient blockchain systems. It would allow the continent to leverage blockchain's strengths—openness, efficiency, and trustlessness—to drive economic growth, create high-value jobs, and maintain its relevance in the rapidly evolving digital age. A forward-looking, innovation-friendly approach is crucial for Europe to not just regulate the future of blockchain, but to actively shape and lead it.
+This balanced strategy would not only safeguard citizens' privacy but also position Europe as a hub for innovative, interconnected, and efficient blockchain systems. It would allow the continent to leverage blockchain's strengths - openness, efficiency, and trustlessness - to drive economic growth, create high-value jobs, and maintain its relevance in the rapidly evolving digital age. A forward-looking, innovation-friendly approach is crucial for Europe to not just regulate the future of blockchain, but to actively shape and lead it.

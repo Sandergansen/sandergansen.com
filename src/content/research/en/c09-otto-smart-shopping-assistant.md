@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c09-otto-smart-shopping-assistant.webp"
-imageAlt: "OTTO Smart Shopping assistant — organisation icon from www.otto.de"
+imageAlt: "OTTO Smart Shopping assistant - organisation icon from www.otto.de"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.otto.de/unternehmen/de/presse/smart-shopping-otto-startet-neue-ki-assistenten"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A shopper can know the need—an allergy-suitable vacuum or a washing machine for a one-person household with a dog—without knowing which catalogue filters express it. OTTO launched a Gemini-based conversational advisor in its German consumer app on 5 March 2026, with text and Voice Chat, narrowing questions and product recommendations. The feature was rolled out in stages as a beta; independent German trade coverage confirmed progressive enablement rather than a completed universal release. [1] [4] [5]
+A shopper can know the need - an allergy-suitable vacuum or a washing machine for a one-person household with a dog - without knowing which catalogue filters express it. OTTO launched a Gemini-based conversational advisor in its German consumer app on 5 March 2026, with text and Voice Chat, narrowing questions and product recommendations. The feature was rolled out in stages as a beta; independent German trade coverage confirmed progressive enablement rather than a completed universal release. [1] [4] [5]
 
 ## What the beta actually does
 
@@ -52,9 +52,9 @@ Replay real queries against conventional search and the conversational flow. Mea
 
 ## Sources and next reading
 
-- [OTTO Smart Shopping announcement](https://www.otto.de/unternehmen/de/presse/smart-shopping-otto-startet-neue-ki-assistenten) — official launch and phased-beta description.
-- [OTTO consumer app on Google Play](https://play.google.com/store/apps/details?id=de.cellular.ottohybrid&hl=en_US) — public app route; listing does not establish Smart Shopping eligibility.
-- [Google Cloud OTTO voice-shopping case](https://cloud.google.com/customers/otto-voice-shopping-ai) — supplier case on implementation and voice beta; not an end-user access link.
+- [OTTO Smart Shopping announcement](https://www.otto.de/unternehmen/de/presse/smart-shopping-otto-startet-neue-ki-assistenten) - official launch and phased-beta description.
+- [OTTO consumer app on Google Play](https://play.google.com/store/apps/details?id=de.cellular.ottohybrid&hl=en_US) - public app route; listing does not establish Smart Shopping eligibility.
+- [Google Cloud OTTO voice-shopping case](https://cloud.google.com/customers/otto-voice-shopping-ai) - supplier case on implementation and voice beta; not an end-user access link.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

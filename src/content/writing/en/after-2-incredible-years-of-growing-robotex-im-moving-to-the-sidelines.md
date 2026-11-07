@@ -13,7 +13,7 @@ image: "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-
 imageAlt: "After 2 incredible years of growing Robotex, I’m moving to the sidelines"
 imageWidth: 1080
 imageHeight: 720
-gallery: [{"src": "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines-2.webp", "alt": "After 2 incredible years of growing Robotex, I’m moving to the sidelines — image 2", "width": 1400, "height": 788}, {"src": "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines-3.webp", "alt": "After 2 incredible years of growing Robotex, I’m moving to the sidelines — image 3", "width": 1100, "height": 621}, {"src": "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines-4.webp", "alt": "After 2 incredible years of growing Robotex, I’m moving to the sidelines — image 4", "width": 1100, "height": 733}]
+gallery: [{"src": "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines-2.webp", "alt": "After 2 incredible years of growing Robotex, I’m moving to the sidelines - image 2", "width": 1400, "height": 788}, {"src": "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines-3.webp", "alt": "After 2 incredible years of growing Robotex, I’m moving to the sidelines - image 3", "width": 1100, "height": 621}, {"src": "/images/writing/supplied/after-2-incredible-years-of-growing-robotex-im-moving-to-the-sidelines-4.webp", "alt": "After 2 incredible years of growing Robotex, I’m moving to the sidelines - image 4", "width": 1100, "height": 733}]
 ---
 
 It’s time to take an advisory role at Robotex and focus more on automation and other types of emerging technologies.

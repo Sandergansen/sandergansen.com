@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f25-profound.webp"
-imageAlt: "Profound — organisation icon from www.tryprofound.com"
+imageAlt: "Profound - organisation icon from www.tryprofound.com"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://www.tryprofound.com/"

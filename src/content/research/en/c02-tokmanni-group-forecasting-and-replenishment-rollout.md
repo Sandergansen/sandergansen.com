@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c02-tokmanni-group-forecasting-and-replenishment-rollout.webp"
-imageAlt: "Tokmanni Group forecasting and replenishment rollout — organisation mark from www.relexsolutions.com"
+imageAlt: "Tokmanni Group forecasting and replenishment rollout - organisation mark from www.relexsolutions.com"
 imageWidth: 800
 imageHeight: 246
 imageSourceUrl: "https://www.relexsolutions.com/news/tokmanni-group-optimizes-their-supply-chain-with-relex-solutions/"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A retailer expanding across countries needs more than a sales forecast. It must decide what each location should receive, when to replenish it and how much stock to hold without creating avoidable stockouts or excess inventory. Tokmanni Group’s announced forecasting and replenishment programme is useful because it puts machine assistance inside that planning loop—but does not show a machine choosing suppliers or paying them.
+A retailer expanding across countries needs more than a sales forecast. It must decide what each location should receive, when to replenish it and how much stock to hold without creating avoidable stockouts or excess inventory. Tokmanni Group’s announced forecasting and replenishment programme is useful because it puts machine assistance inside that planning loop - but does not show a machine choosing suppliers or paying them.
 
 ## The announced Nordic rollout
 
@@ -42,7 +42,7 @@ The distinctions matter. A forecast estimates expected customer purchases; a dem
 
 A Maersk case study describes a separate Tokmanni supply-chain implementation from 2020 that centralised purchase-order and shipment information, exposed vendor and carrier status, tracked progress and estimated arrival times, generated daily milestone reports and interfaced with Tokmanni IT. Maersk reports 97% of shipments loaded as booked in 2021, purchase orders doubling within a year and container utilisation improving by more than 50% after consolidation. A Tokmanni forwarding manager described shipment volume doubling in two years without increased full-time headcount. [6]
 
-These are vendor-published transport and visibility claims, not RELEX outcomes, and no assigned source establishes a Maersk-to-RELEX connection. They nevertheless show why product-location identity, inventory state, open orders, delivery estimates, lead times, pack and batch constraints, capacity and supplier restrictions are operational inputs—not optional catalogue enrichment.
+These are vendor-published transport and visibility claims, not RELEX outcomes, and no assigned source establishes a Maersk-to-RELEX connection. They nevertheless show why product-location identity, inventory state, open orders, delivery estimates, lead times, pack and batch constraints, capacity and supplier restrictions are operational inputs - not optional catalogue enrichment.
 
 ## An illustrative controlled application
 

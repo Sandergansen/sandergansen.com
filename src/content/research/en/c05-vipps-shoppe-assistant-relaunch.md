@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c05-vipps-shoppe-assistant-relaunch.webp"
-imageAlt: "Vipps Shoppe assistant relaunch — organisation mark from help.vippsmobilepay.com"
+imageAlt: "Vipps Shoppe assistant relaunch - organisation mark from help.vippsmobilepay.com"
 imageWidth: 800
 imageHeight: 80
 imageSourceUrl: "https://help.vippsmobilepay.com/en-NO/articles/who-can-use-shopping-assistant"
@@ -60,9 +60,9 @@ Test one governed product family with real buyer queries, near-duplicates and am
 
 ## Sources and next reading
 
-- [Vipps for iPhone](https://apps.apple.com/no/app/vipps/id984380185) — Official iOS client; Shoppe eligibility remains Norway and age 18-plus, and the link does not prove feature enablement.
-- [Vipps on Google Play](https://play.google.com/store/apps/details?id=no.dnb.vipps&hl=en_US) — Official Android listing; no installation or sign-in was performed, and the listing does not name Shoppe.
-- [Shopping assistant eligibility](https://help.vippsmobilepay.com/en-NO/articles/who-can-use-shopping-assistant) — Official access-scope documentation, not a separate app entry point.
+- [Vipps for iPhone](https://apps.apple.com/no/app/vipps/id984380185) - Official iOS client; Shoppe eligibility remains Norway and age 18-plus, and the link does not prove feature enablement.
+- [Vipps on Google Play](https://play.google.com/store/apps/details?id=no.dnb.vipps&hl=en_US) - Official Android listing; no installation or sign-in was performed, and the listing does not name Shoppe.
+- [Shopping assistant eligibility](https://help.vippsmobilepay.com/en-NO/articles/who-can-use-shopping-assistant) - Official access-scope documentation, not a separate app entry point.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

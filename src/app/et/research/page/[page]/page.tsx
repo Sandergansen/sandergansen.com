@@ -19,7 +19,7 @@ function validPage(value: string) {
 }
 export async function generateMetadata({ params }: Props) {
   const page = validPage((await params).page)
-  const metadata = pageMetadata('et', researchPagePath(page), `Uurimused — ${page}. leht`, `Ühe allikaviidetega uurimuskogu ${page}. leht: tõendusmaterjal, piirangud ja praktilised järeldused ettevõtetele.`)
+  const metadata = pageMetadata('et', researchPagePath(page), `Uurimused - ${page}. leht`, `Ühe allikaviidetega uurimuskogu ${page}. leht: tõendusmaterjal, piirangud ja praktilised järeldused ettevõtetele.`)
   if (page > pageCount()) return { ...metadata, alternates: { canonical: `${siteUrl}/et${researchPagePath(pageCount())}/` }, robots: { index: false, follow: true } }
   return metadata
 }

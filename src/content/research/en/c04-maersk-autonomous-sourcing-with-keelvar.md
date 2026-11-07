@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c04-maersk-autonomous-sourcing-with-keelvar.webp"
-imageAlt: "Maersk autonomous sourcing with Keelvar — organisation mark from www.keelvar.com"
+imageAlt: "Maersk autonomous sourcing with Keelvar - organisation mark from www.keelvar.com"
 imageWidth: 800
 imageHeight: 150
 imageSourceUrl: "https://www.keelvar.com/success-stories/maersk-scales-sourcing-excellence-with-keelvar-sourcing-optimizer-autonomous-sourcing"
@@ -48,7 +48,7 @@ An April 2025 testimonial says rollout began with **50 power users**, reached se
 
 For an illustrative distributor or manufacturer sourcing transport, begin with low-risk requests whose project, supplier eligibility, category, region, template and constraints are complete and machine-readable. Version bid data, scenarios and award recommendations. Let the system route requests, invite suppliers and analyse responses, while named procurement owners retain authority over unusual bids, threshold breaches, missing data, exceptions, awards and commitments.
 
-Test reach separately from impact. Count events, bidders, scenarios and users, but also measure cycle time against a defined baseline, recommendation quality, correction and exception rates, supplier response and downstream contract or rate accuracy. Record the source data, rule version, approver and system acknowledgement at each hand-off. The Maersk case suggests that the bottleneck shifts to master data, contract and rate integration, and exception governance—not simply to the ability to generate another event.
+Test reach separately from impact. Count events, bidders, scenarios and users, but also measure cycle time against a defined baseline, recommendation quality, correction and exception rates, supplier response and downstream contract or rate accuracy. Record the source data, rule version, approver and system acknowledgement at each hand-off. The Maersk case suggests that the bottleneck shifts to master data, contract and rate integration, and exception governance - not simply to the ability to generate another event.
 
 ## Sources and next reading
 

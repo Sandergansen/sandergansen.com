@@ -1,6 +1,6 @@
 ---
 title: "Ankorstore: wholesale discovery works when product data is ready"
-summary: "Ankorstore shows how a Europe-focused B2B marketplace can support repeatable products, retailer discovery and cross-border ordering—while leaving custom engineering, commercial authority and data quality under human control."
+summary: "Ankorstore shows how a Europe-focused B2B marketplace can support repeatable products, retailer discovery and cross-border ordering - while leaving custom engineering, commercial authority and data quality under human control."
 date: "2026-11-04"
 tags: ["B2B commerce", "Product discovery", "Product information", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f32-ankorstore.webp"
-imageAlt: "Ankorstore — organisation mark from blog.ankorstore.com"
+imageAlt: "Ankorstore - organisation mark from blog.ankorstore.com"
 imageWidth: 585
 imageHeight: 97
 imageSourceUrl: "https://blog.ankorstore.com/ankorstore-product-news-january-2026/"
@@ -36,7 +36,7 @@ Ankorstore documents connectors for Shopify, WooCommerce, Odoo and Sellsy, plus 
 
 The 2026 releases add brand dashboards, retailer segmentation, volume discounts, delay and estimated-arrival notices, post-acceptance order edits and AI-assisted multilingual retailer email. An April release added a fresh-products category with more than 3,000 products, controlled-temperature and minimum-shelf-life fields, substitutions and first-order-versus-reorder metrics. These announcements show product direction and workflow capability, not autonomous procurement approval or an industrial configure-price-quote system. [2] [3]
 
-## What the reported outcomes do—and do not—show
+## What the reported outcomes do - and do not - show
 
 The historical scale was substantial: Reuters reported more than 5,000 brands and 50,000 retailers in May 2021; TechCrunch reported 15,000 brands and 200,000 retailers by January 2022. Index Ventures reported sales volume up 950% from 2020 to 2021 and more than one million unique products. The 950% figure is investor/provider reporting without an independently published denominator or audited gross merchandise value. [5] [6]
 
@@ -46,17 +46,17 @@ The evidence also records a March 2023 reorganisation report, with sources estim
 
 ## An illustrative, governed pilot
 
-For a distributor or manufacturer, the practical application is illustrative rather than a reported deployment: choose one repeatable product family—standard accessories, packaged goods, furniture components or consumables—and create a versioned catalogue with immutable SKU and variant identities, units, VAT, price, stock, lead time, translations, country restrictions and revision dates. Compare Shopify or API synchronisation with a controlled CSV process. Measure search-to-product-view, product-view-to-order, first-order-to-reorder, stock errors, cancellations, manual-review rate and staff minutes per accepted order over 30 days.
+For a distributor or manufacturer, the practical application is illustrative rather than a reported deployment: choose one repeatable product family - standard accessories, packaged goods, furniture components or consumables - and create a versioned catalogue with immutable SKU and variant identities, units, VAT, price, stock, lead time, translations, country restrictions and revision dates. Compare Shopify or API synchronisation with a controlled CSV process. Measure search-to-product-view, product-view-to-order, first-order-to-reorder, stock errors, cancellations, manual-review rate and staff minutes per accepted order over 30 days.
 
 Keep custom metalwork, containers, robotics and bespoke fabrication outside the marketplace when the enquiry needs drawings, revisions, material grade, tolerances, tooling, capacity or a binding quotation. Route those cases to a controlled customer-relationship-management and RFQ workflow. A human owner should approve discounts, substitutions, shipment and consequential order acceptance, with permissions, audit logs and reconciliation back to the enterprise system. Discovery is useful preparation; it is not engineering approval or payment authority.
 
 ## Sources and next reading
 
-- [Ankorstore marketplace](https://www.ankorstore.com/) — public catalogue and discovery; account required to transact.
-- [Brand onboarding](https://support.ankorstore.com/articles/7067837753-how-to-onboard-my-brand-on-ankorstore) — public instructions; application review and account required.
-- [API and integrations](https://support.ankorstore.com/articles/6066756597-integrate-your-store-with-plug-and-play-connectors-or-ankorstore-s-api) — public documentation; credentials and engineering work required.
-- [Shopify Sell Wholesale workflow](https://support.ankorstore.com/articles/2944198356-how-the-ankorstore-sell-wholesale-works-in-shopify) — public documentation; Shopify and Ankorstore accounts required.
-- [2026 product releases](https://blog.ankorstore.com/ankorstore-product-news-january-2026/) — public release notes; access depends on account and region.
+- [Ankorstore marketplace](https://www.ankorstore.com/) - public catalogue and discovery; account required to transact.
+- [Brand onboarding](https://support.ankorstore.com/articles/7067837753-how-to-onboard-my-brand-on-ankorstore) - public instructions; application review and account required.
+- [API and integrations](https://support.ankorstore.com/articles/6066756597-integrate-your-store-with-plug-and-play-connectors-or-ankorstore-s-api) - public documentation; credentials and engineering work required.
+- [Shopify Sell Wholesale workflow](https://support.ankorstore.com/articles/2944198356-how-the-ankorstore-sell-wholesale-works-in-shopify) - public documentation; Shopify and Ankorstore accounts required.
+- [2026 product releases](https://blog.ankorstore.com/ankorstore-product-news-january-2026/) - public release notes; access depends on account and region.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

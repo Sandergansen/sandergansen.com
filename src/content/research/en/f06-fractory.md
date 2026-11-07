@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f06-fractory.webp"
-imageAlt: "Fractory — organisation mark from fractory.com"
+imageAlt: "Fractory - organisation mark from fractory.com"
 imageWidth: 800
 imageHeight: 167
 imageSourceUrl: "https://fractory.com/"
@@ -24,7 +24,7 @@ imageDarkBackground: false
 
 A buyer needing a custom metal part is not simply searching for a product. They must provide a drawing, find suitable capacity, compare a quote, confirm manufacturability and coordinate production, quality and delivery. Fractory addresses that chain as a managed manufacturing network rather than a factory or a generic supplier directory. The buyer uploads drawings or three-dimensional computer-aided design (CAD) files, selects process, material, quantity and delivery information, and can attach a PDF with tolerances and instructions. [1] [2]
 
-## What Fractory automates—and where it stops
+## What Fractory automates - and where it stops
 
 For supported laser-cut and bent parts, Fractory describes manufacturability checks, design-for-manufacture feedback, indicative or approved online pricing and a displayed lead time. Its FAQ says pricing uses cutting time, material and logistics, and that partner selection considers complexity, size, material and location. There is no minimum order quantity; orders above about £2,000 and parts that fail automated checks move to a sales engineer for manual quotation. The FAQ gives about seven working days for flat laser profiling. [2]
 
@@ -40,7 +40,7 @@ Other public figures need the same care. Invest Estonia reported 400% revenue gr
 
 ## An illustrative controlled pilot
 
-For a manufacturer or distributor sourcing repeat sheet-metal assemblies, an illustrative first pilot would use representative revised CAD and PDF packages from one product family. Keep the released drawing and approved offer in the buyer’s product-lifecycle-management or enterprise-resource-planning system. Require checks for legal entity, units, revision, material, tolerance, certificates, inspection plan and delivery terms before purchase release. A human owner—not an assistant or an indicative quote—remains authoritative for the binding order.
+For a manufacturer or distributor sourcing repeat sheet-metal assemblies, an illustrative first pilot would use representative revised CAD and PDF packages from one product family. Keep the released drawing and approved offer in the buyer’s product-lifecycle-management or enterprise-resource-planning system. Require checks for legal entity, units, revision, material, tolerance, certificates, inspection plan and delivery terms before purchase release. A human owner - not an assistant or an indicative quote - remains authoritative for the binding order.
 
 Measure quote turnaround, manual-escalation rate, revision errors, the variance between indicative and approved prices, delivery performance and rework. Include unusual geometry, stale capacity and duplicate-order scenarios. This tests whether Fractory reduces coordination work without hiding engineering exceptions.
 

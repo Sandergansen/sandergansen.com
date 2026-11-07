@@ -1,6 +1,6 @@
 ---
 title: "Norwegian restaurant robot study: carrying aid, not autonomous hospitality"
-summary: "A peer-reviewed Norwegian deployment study shows where a mapped food-delivery robot can reduce carrying in a restaurant—and why a single table example is not proof of full-shift productivity, ROI or safer work."
+summary: "A peer-reviewed Norwegian deployment study shows where a mapped food-delivery robot can reduce carrying in a restaurant - and why a single table example is not proof of full-shift productivity, ROI or safer work."
 date: "2026-11-04"
 tags: ["Robotics", "Retail", "Agriculture"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i05-norwegian-restaurant-food-delivery-service-robot-deployment-study.webp"
-imageAlt: "Norwegian restaurant food-delivery service-robot deployment study — publisher icon from Frontiers"
+imageAlt: "Norwegian restaurant food-delivery service-robot deployment study - publisher icon from Frontiers"
 imageWidth: 32
 imageHeight: 32
 imageSourceUrl: "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1793138/full"
@@ -22,7 +22,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Based on the retained October 2026 research and source-specific dates.*
 
-A restaurant may need to move heavy plates while still preserving conversation, eye contact and recommendations. That was the operational problem in a peer-reviewed 2026 case study of a wheeled food-delivery robot in a Norwegian “fine family style” restaurant. The pressure came from repetitive carrying, staffing shortages and concern about physical wear—not from a plan to replace hospitality. [1]
+A restaurant may need to move heavy plates while still preserving conversation, eye contact and recommendations. That was the operational problem in a peer-reviewed 2026 case study of a wheeled food-delivery robot in a Norwegian “fine family style” restaurant. The pressure came from repetitive carrying, staffing shortages and concern about physical wear - not from a plan to replace hospitality. [1]
 
 ## What the Norwegian deployment involved
 
@@ -32,7 +32,7 @@ The robot had four flat induction trays, a stated 40 kg load capacity, voice rec
 
 Implementation followed a practical sequence: the supplier assessed obstacles and navigability, manually guided the robot to generate a map, processed that map, marked stops and routes, then ran a live trial over several days. Staff feedback led to adjusted movement patterns, stops and personalised messages, followed by retraining. Human authority remained essential for loading, serving, exceptions and workflow decisions. The robot supported workers; it did not decide how hospitality should be delivered. [1]
 
-## The concrete result—and its boundary
+## The concrete result - and its boundary
 
 The clearest quantitative example concerns one 20-guest table. The robot carried eight plates per trip, each approximately 2.2 kilograms. It made two trips for 16 plates, while the waiter carried the remaining four plates in two trips. Without the robot, the waiter would have made ten round trips. The researchers estimated approximately 320 metres of walking saved and 35.2 kilograms carried by the robot. [1] [2]
 
@@ -48,7 +48,7 @@ The restaurant manager can decide whether the workflow is acceptable, while staf
 
 The restaurant, robot manufacturer, supplier, exact model, deployment date and commercial terms are not disclosed. There is no verified price, lease, subscription, service fee, contract term or return on investment. The public record also provides no maintenance schedule, repair service-level agreement, charging uptime, safety certification, map version-control process, data-retention policy or integration with point-of-sale and kitchen systems. A supplier-hosted summary repeats the study’s figures and describes its own separate US lease model, but does not prove that it supplied the Norwegian restaurant or establish Norwegian commercial terms. [3]
 
-The bounded lesson is practical: a mapped robot can assist internal movement of prepared food, with a waiter still completing service. The study supports trial, workflow adjustment and retraining—not autonomous purchasing, a revenue claim or a general productivity guarantee.
+The bounded lesson is practical: a mapped robot can assist internal movement of prepared food, with a waiter still completing service. The study supports trial, workflow adjustment and retraining - not autonomous purchasing, a revenue claim or a general productivity guarantee.
 
 ## Sources and next reading
 

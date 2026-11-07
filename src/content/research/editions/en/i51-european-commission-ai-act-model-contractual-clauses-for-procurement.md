@@ -13,7 +13,7 @@ updatedOn: "2026-11-05"
 consolidatedSourceIds: ["I39", "I51"]
 author: "Sander Gansen"
 image: "/images/research/i51-european-commission-ai-act-model-contractual-clauses-for-procurement.webp"
-imageAlt: "European Commission AI Act model contractual clauses for procurement — source illustration from public-buyers-community.ec.europa.eu"
+imageAlt: "European Commission AI Act model contractual clauses for procurement - source illustration from public-buyers-community.ec.europa.eu"
 imageWidth: 740
 imageHeight: 498
 imageSourceUrl: "https://public-buyers-community.ec.europa.eu/communities/procurement-ai"
@@ -23,7 +23,7 @@ imageDarkBackground: false
 ---
 *External-source research synthesis, not an OfferSignal client result. Consolidates retained I39 and I51 research from 23 and 27 October 2026; source-specific dates and limitations remain below. This is not legal advice.*
 
-Buying an AI service is not the same as buying conventional software. A buyer needs to establish intended use, data permissions, measurable performance, human oversight and audit rights—not merely collect assurances. The European Commission-supported Model Contractual Clauses for AI (MCC-AI), published through the Public Buyers Community, offer a reusable contractual framework. They are not a supplier-search engine, quoting system or compliance certificate. The community does not itself buy, deploy or operate AI, and the retained evidence establishes no industrial customer result. [1]
+Buying an AI service is not the same as buying conventional software. A buyer needs to establish intended use, data permissions, measurable performance, human oversight and audit rights - not merely collect assurances. The European Commission-supported Model Contractual Clauses for AI (MCC-AI), published through the Public Buyers Community, offer a reusable contractual framework. They are not a supplier-search engine, quoting system or compliance certificate. The community does not itself buy, deploy or operate AI, and the retained evidence establishes no industrial customer result. [1]
 
 ## What the package provides
 
@@ -63,11 +63,11 @@ The retained I51 research records the Commission FAQ as reporting extensions to 
 
 Two critiques remain distinct. A **March 2025** independent critique described limited changes and under-specified accuracy and cybersecurity annexes. An **October 2026** practitioner review reported no 2026 revision and questioned fit with later AI Act changes. Both are secondary analysis, not official Commission findings or independent legal verification. [14] [15]
 
-The demonstrated outputs are public availability of **three English artefacts**, announced language access and the template's proposed audit right—not adoption or production performance. Through **27 October 2026**, the retained research identified no public adoption denominator, named industrial implementation, awarded tender, completed audit, production incident, termination or dispute-resolution result. It found no quantified savings, accuracy lift, cycle-time or lead-time improvement, defect or incident reduction, quote-conversion improvement, quality or safety gain, or revenue outcome attributable to the updated MCC-AI. This is a bounded absence of evidence, not proof that none exists. The useful lesson is disciplined preparation and negotiation, with commercial authority and manufacturing validation still separate.
+The demonstrated outputs are public availability of **three English artefacts**, announced language access and the template's proposed audit right - not adoption or production performance. Through **27 October 2026**, the retained research identified no public adoption denominator, named industrial implementation, awarded tender, completed audit, production incident, termination or dispute-resolution result. It found no quantified savings, accuracy lift, cycle-time or lead-time improvement, defect or incident reduction, quote-conversion improvement, quality or safety gain, or revenue outcome attributable to the updated MCC-AI. This is a bounded absence of evidence, not proof that none exists. The useful lesson is disciplined preparation and negotiation, with commercial authority and manufacturing validation still separate.
 
 ## References
 
-[1]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai "Procurement of AI — Public Buyers Community"
+[1]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai "Procurement of AI - Public Buyers Community"
 [2]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/updated-eu-ai-model-contractual-clauses "Updated EU AI model contractual clauses"
 [3]: https://public-buyers-community.ec.europa.eu/communities/procurement-ai/news/translations-eu-ai-model-contractual-clauses-now-available-24 "Translations of EU AI model contractual clauses now available in 24 languages"
 [4]: https://ec.europa.eu/newsroom/growth/newsletter-archives/65434 "AI contract clauses now available in all EU languages"
@@ -78,7 +78,7 @@ The demonstrated outputs are public availability of **three English artefacts**,
 [9]: https://cdp.cooley.com/model-contractual-clauses-for-ai-procurement-in-the-eu-key-takeaways-for-ai-companies/ "Model Contractual Clauses for AI Procurement in the EU: Key Takeaways for AI Companies"
 [10]: https://buyingai.open-contracting.org/chapter/15-contract-clauses "Contract clauses"
 [11]: https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Regulation (EU) 2024/1689 (Artificial Intelligence Act)"
-[12]: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727 "Consolidated text of Regulation (EU) 2024/1689 — 27 July 2026"
-[13]: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act "Navigating the AI Act — Questions and answers"
+[12]: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727 "Consolidated text of Regulation (EU) 2024/1689 - 27 July 2026"
+[13]: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act "Navigating the AI Act - Questions and answers"
 [14]: https://www.howtocrackanut.com/blog/2025/3/17/no-meaningful-progress-on-eu-model-clauses-for-ai-procurement "No meaningful progress on EU model clauses for AI procurement"
 [15]: https://cruxdigits.nl/blog/mcc-ai-inkoopvoorwaarden-nederland/ "AI Procurement Clauses: Where the EU Models Fall Short"

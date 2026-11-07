@@ -1,6 +1,6 @@
 ---
 title: "Common European Agricultural Data Space: interoperability before procurement"
-summary: "CEADS is building a federated layer for agricultural data discovery, consent and trust—not a procurement marketplace. Its current evidence shows an integration direction, but not completed purchases, savings or production utility."
+summary: "CEADS is building a federated layer for agricultural data discovery, consent and trust - not a procurement marketplace. Its current evidence shows an integration direction, but not completed purchases, savings or production utility."
 date: "2026-11-04"
 tags: ["Agriculture", "Commercial data", "Procurement", "Infrastructure"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i48-european-commission-common-european-agricultural-data-space.webp"
-imageAlt: "European Commission Common European Agricultural Data Space — organisation icon from digital-strategy.ec.europa.eu"
+imageAlt: "European Commission Common European Agricultural Data Space - organisation icon from digital-strategy.ec.europa.eu"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://digital-strategy.ec.europa.eu/en/library/blueprint-proposal-common-european-agricultural-data-space"

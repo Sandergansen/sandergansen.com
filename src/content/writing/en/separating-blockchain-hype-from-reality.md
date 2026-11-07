@@ -13,7 +13,7 @@ image: "/images/writing/supplied/separating-blockchain-hype-from-reality.webp"
 imageAlt: "Separating blockchain hype from reality"
 imageWidth: 818
 imageHeight: 428
-gallery: [{"src": "/images/writing/supplied/separating-blockchain-hype-from-reality-2.webp", "alt": "Separating blockchain hype from reality — image 2", "width": 818, "height": 428}, {"src": "/images/writing/supplied/separating-blockchain-hype-from-reality-3.webp", "alt": "Separating blockchain hype from reality — image 3", "width": 818, "height": 428}, {"src": "/images/writing/supplied/separating-blockchain-hype-from-reality-4.webp", "alt": "Separating blockchain hype from reality — image 4", "width": 818, "height": 428}]
+gallery: [{"src": "/images/writing/supplied/separating-blockchain-hype-from-reality-2.webp", "alt": "Separating blockchain hype from reality - image 2", "width": 818, "height": 428}, {"src": "/images/writing/supplied/separating-blockchain-hype-from-reality-3.webp", "alt": "Separating blockchain hype from reality - image 3", "width": 818, "height": 428}, {"src": "/images/writing/supplied/separating-blockchain-hype-from-reality-4.webp", "alt": "Separating blockchain hype from reality - image 4", "width": 818, "height": 428}]
 ---
 
 In this article from the Supplain blog, we chat with Web3 entrepreneur and Supplain CEO Sander Gansen to lay out what blockchain is, what it’s suitable for, and whether he can separate the blockchain hype from reality.

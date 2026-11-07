@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f12-mercanis.webp"
-imageAlt: "Mercanis — organisation mark from www.mercanis.com"
+imageAlt: "Mercanis - organisation mark from www.mercanis.com"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://www.mercanis.com/"
@@ -28,7 +28,7 @@ A procurement team can lose days before a buyer ever compares a quote. The reque
 
 Mercanis’s supplier-discovery description says a Discovery Agent searches market databases, trade registries, supplier networks, certification sources and related external data to build candidate lists. A Market Intelligence Agent monitors prices and market conditions. The claimed output is a ranked shortlist with scoring rationale, risk flags and market context. Mercanis also states that buyers retain control of consequential decisions, with qualification criteria, escalation thresholds and exception handling defining the guardrails. [6]
 
-That makes “agentic” useful but bounded: the system can research, evaluate, verify and recommend within a procurement workflow. The retained evidence does not establish unattended supplier award, contract signature or payment authority. For a manufacturer, the strongest fit is therefore before award—discovering capable suppliers, structuring an RFQ, comparing bids, checking compliance and preserving an audit trail.
+That makes “agentic” useful but bounded: the system can research, evaluate, verify and recommend within a procurement workflow. The retained evidence does not establish unattended supplier award, contract signature or payment authority. For a manufacturer, the strongest fit is therefore before award - discovering capable suppliers, structuring an RFQ, comparing bids, checking compliance and preserving an audit trail.
 
 ## What the named cases actually report
 

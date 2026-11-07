@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f44-firecrawl.webp"
-imageAlt: "Firecrawl — organisation mark from docs.firecrawl.dev"
+imageAlt: "Firecrawl - organisation mark from docs.firecrawl.dev"
 imageWidth: 1200
 imageHeight: 279
 imageSourceUrl: "https://docs.firecrawl.dev/introduction"
@@ -44,7 +44,7 @@ A SimpleTiger agency case study of a September 2025 Google Ads launch reports mo
 
 ## An illustrative supplier-evidence pilot
 
-For a manufacturer or distributor, an illustrative application—not a reported Firecrawl deployment—is discovery of approved suppliers in one sector. Define a schema for legal entity, plant, process, equipment, materials, dimensions, tolerances, certifications, project evidence, source URL, page date and revision. Collect raw pages and PDFs beside extracted fields, parse supplier documents and monitor changes. Require two-source corroboration or supplier confirmation for critical claims. A buyer or engineer remains authoritative for feasibility, compatibility, capacity and released revisions; commercial owners approve indicative estimates, binding offers and purchase orders.
+For a manufacturer or distributor, an illustrative application - not a reported Firecrawl deployment - is discovery of approved suppliers in one sector. Define a schema for legal entity, plant, process, equipment, materials, dimensions, tolerances, certifications, project evidence, source URL, page date and revision. Collect raw pages and PDFs beside extracted fields, parse supplier documents and monitor changes. Require two-source corroboration or supplier confirmation for critical claims. A buyer or engineer remains authoritative for feasibility, compatibility, capacity and released revisions; commercial owners approve indicative estimates, binding offers and purchase orders.
 
 Use allowlisted domains, source citations, schema and unit validation, confidence thresholds, prompt-injection isolation, signed webhooks, idempotency keys, role-based approval and a human exception queue. Robots handling is not legal permission to use data. Enterprise pages claim SOC 2 Type II and zero-day retention; Lockdown is described as cache-only with zero retention by default. Verify contractual scope, data residency, retention, publisher permissions and sensitive-drawing treatment before production use. [3] [4] [8]
 
@@ -52,7 +52,7 @@ Use allowlisted domains, source citations, schema and unit validation, confidenc
 
 Public USD pricing effective 4 September 2026 lists 1,000 free credits per month; Hobby at $19 monthly or $16 annually for 5,000 credits; Standard at $83 annually for 100,000; Growth at $333 annually for 500,000; and Scale at $599 annually for 1,000,000. Basic scrape, crawl and map use one credit per page; search uses two credits per ten results; interact uses two per browser minute, with extra charges for advanced formats. The pricing page presents a conflicting Monitor rate, so confirm billing before budgeting. [9]
 
-Hosted use reduces proxy and browser operations but creates usage and vendor-dependency costs. Self-hosting requires infrastructure, scaling, patching, observability, policy controls and attention to the repository’s AGPL-3.0 licence; some SDKs and interface components are MIT-licensed. [10] Start with one sector, one schema, one approved domain set and human review. Measure accepted-record cost, extraction and revision errors, review time, stale claims and exception rate—not just pages crawled or answer quality. No Firecrawl-specific industrial accuracy, RFQ, procurement or total-cost study was found.
+Hosted use reduces proxy and browser operations but creates usage and vendor-dependency costs. Self-hosting requires infrastructure, scaling, patching, observability, policy controls and attention to the repository’s AGPL-3.0 licence; some SDKs and interface components are MIT-licensed. [10] Start with one sector, one schema, one approved domain set and human review. Measure accepted-record cost, extraction and revision errors, review time, stale claims and exception rate - not just pages crawled or answer quality. No Firecrawl-specific industrial accuracy, RFQ, procurement or total-cost study was found.
 
 ## Sources and next reading
 

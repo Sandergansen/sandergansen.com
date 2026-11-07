@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c06-travel-retail-norway-ai-product-management-workflow.webp"
-imageAlt: "Travel Retail Norway AI product-management workflow — organisation mark from www.pearlgroup.no"
+imageAlt: "Travel Retail Norway AI product-management workflow - organisation mark from www.pearlgroup.no"
 imageWidth: 800
 imageHeight: 204
 imageSourceUrl: "https://www.pearlgroup.no/insights/customer-cases/ecommerce/travel-retail-norway-launches-more-products-with-ai-and-pearl"
@@ -32,7 +32,7 @@ That sequence is important. The evidence describes a catalogue-workflow improvem
 
 SAP’s generic product-description documentation says its capability can use Commerce Cloud attributes, existing descriptions and user instructions, in single or bulk mode, and publish back to Commerce Cloud. That explains the general product pattern, but does not prove that TRN used every input or mode. In the named case, manager approval remains explicit. [4]
 
-## What was reported—and what remains unmeasured
+## What was reported - and what remains unmeasured
 
 SAP reports “+50%” operational efficiency, defined only as reducing manual product-description generation. It also reports four weeks from project start to successful go-live and says TRN scaled its assortment without increasing headcount. Pearl uses compatible qualitative language: more products launched with the existing team, a faster product-to-published flow and more time for assortment and category decisions. Mona Helberget, TRN’s Web Manager, is quoted in the supplier and platform materials. [1] [3]
 
@@ -50,9 +50,9 @@ This is an illustrative application, not a reported TRN result. The documented T
 
 ## Sources and next reading
 
-[Travel Retail Norway case by Pearl](https://www.pearlgroup.no/insights/customer-cases/ecommerce/travel-retail-norway-launches-more-products-with-ai-and-pearl) — supplier description of the availability filter, enrichment workflow and named customer quote.
+[Travel Retail Norway case by Pearl](https://www.pearlgroup.no/insights/customer-cases/ecommerce/travel-retail-norway-launches-more-products-with-ai-and-pearl) - supplier description of the availability filter, enrichment workflow and named customer quote.
 
-[SAP customer-story PDF](https://www.sap.com/docs/download/2026/08/265ea81d-637f-0010-bca6-c68f7e60039b.pdf) — public case sheet with the four-week go-live and +50% claim; it exposes no live environment or measurement workbook.
+[SAP customer-story PDF](https://www.sap.com/docs/download/2026/08/265ea81d-637f-0010-bca6-c68f7e60039b.pdf) - public case sheet with the four-week go-live and +50% claim; it exposes no live environment or measurement workbook.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

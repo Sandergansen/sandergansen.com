@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c12-b-q-marketplace-visibility-optimization-with-upp-ai.webp"
-imageAlt: "B&Q marketplace visibility optimization with Upp.ai — source illustration from upp.ai"
+imageAlt: "B&Q marketplace visibility optimization with Upp.ai - source illustration from upp.ai"
 imageWidth: 1200
 imageHeight: 630
 imageSourceUrl: "https://upp.ai/customers/bq"
@@ -56,7 +56,7 @@ The commercial owner should remain authoritative for product truth, exclusions, 
 
 ## References
 
-[1]: https://upp.ai/customers/bq "B&Q Case Study — 40% Product Visibility Lift"
+[1]: https://upp.ai/customers/bq "B&Q Case Study - 40% Product Visibility Lift"
 [2]: https://ecommerce-forum.co.uk/briefing/case-study-how-bq-implemented-upp-ai-to-maximise-customer-experience/ "How B&Q implemented Upp.ai to maximise customer experience"
 [3]: https://brc.org.uk/news-and-events/news/associate-insight/2025/inside-bq-s-shift-to-ai-driven-paid-media/ "Inside B&Q’s shift to AI-driven paid media"
 [4]: https://business.google.com/uk/think/ai-excellence/creative-strategy-performance-max-b-and-q/ "How B&Q optimised its creative strategy for Performance Max"

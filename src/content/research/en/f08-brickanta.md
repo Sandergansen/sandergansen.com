@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f08-brickanta.webp"
-imageAlt: "Brickanta — organisation icon from brickanta.com"
+imageAlt: "Brickanta - organisation icon from brickanta.com"
 imageWidth: 900
 imageHeight: 900
 imageSourceUrl: "https://brickanta.com/blog/brickanta-seed-announcement"
@@ -30,7 +30,7 @@ Brickanta is a Stockholm construction-technology company founded in 2025 and lau
 
 An October 2026 release describes a concrete operating model. A user connects a SharePoint or Dropbox folder; Brickanta starts reading and initiating workflows before a team member opens the project. It classifies the project, combines interacting clauses, checks whether public-procurement rules apply and shows the documents and rules behind each finding. Outdated or cancelled material is excluded. A human can save, edit, dismiss or set aside findings, while the record tracks requirements, revisions, deadlines, decisions, approver and reasons for declining a bid. Consequential actions are presented to the user and can be adjusted or undone. [7]
 
-## What the reported results do—and do not—show
+## What the reported results do - and do not - show
 
 Brickanta’s January 2026 seed announcement says category-specific RFP bundles can be generated in as little as 15 minutes, compared with days previously. It also reports hundreds of users across 11 countries and four continents. These are provider-reported process and adoption claims: no sample, baseline method, active-user definition, retention or independent audit is disclosed. Independent coverage corroborates the $8 million seed round and Northzone as lead investor, but funding is not evidence of accuracy or return on investment. [2] [3] [4]
 

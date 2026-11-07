@@ -7,7 +7,7 @@ kind: "research"
 bodyLanguage: "en"
 historical: false
 image: "/images/research/industrial-ai-validation.webp"
-imageAlt: "BUMET: a no-go test can be the right industrial result — organisation mark from ai-matters.eu"
+imageAlt: "BUMET: a no-go test can be the right industrial result - organisation mark from ai-matters.eu"
 imageWidth: 360
 imageHeight: 206
 imageSourceUrl: "https://ai-matters.eu/ai-bin-picking-manufacturing-bumet/"

@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i06-kiwitron-agricultural-ai-use-cases.webp"
-imageAlt: "Kiwitron agricultural AI use cases — organisation mark from kiwitron.com"
+imageAlt: "Kiwitron agricultural AI use cases - organisation mark from kiwitron.com"
 imageWidth: 512
 imageHeight: 96
 imageSourceUrl: "https://kiwitron.com/en/application-areas/efficiency-and-safety-solutions-for-agriculture-equipment/"
@@ -38,7 +38,7 @@ FieldBee’s partner account describes a camera-only vineyard and orchard naviga
 
 This is safety assistance and navigation support, not evidence of an autonomous tractor or autonomous commercial action. The Commission frames agricultural AI as support for farmers’ decisions rather than replacement of the farmer. [1]
 
-## What is measured—and what is not
+## What is measured - and what is not
 
 No named farm, vineyard, orchard, agricultural fleet or independent farm trial appears in the retained sources through 27 October 2026. There are no published agriculture figures for production hours, machine count, detection error, intervention count, near-miss baseline, uptime, yield, labour or cost. The public record therefore does not establish reduced agricultural accidents, higher revenue, lower input waste, improved yield or safe implement control.
 
@@ -54,7 +54,7 @@ The operator or safety owner remains authoritative. Test detection distance, lat
 
 ## Commercial lesson
 
-Kiwitron is best understood on the available evidence as a B2B machinery or original-equipment-manufacturer integration candidate: machine-mounted sensing with configurable object classes, operator warning and possible slowdown, potentially combined with navigation and UWB partners. Its public agriculture material does not demonstrate a farm-information-management, enterprise-resource-planning, quotation or order workflow, nor does it disclose agriculture pricing, service levels or deployment terms. The useful next step is a bounded, instrumented farm test—not a claim that a showcase or industrial result proves production readiness.
+Kiwitron is best understood on the available evidence as a B2B machinery or original-equipment-manufacturer integration candidate: machine-mounted sensing with configurable object classes, operator warning and possible slowdown, potentially combined with navigation and UWB partners. Its public agriculture material does not demonstrate a farm-information-management, enterprise-resource-planning, quotation or order workflow, nor does it disclose agriculture pricing, service levels or deployment terms. The useful next step is a bounded, instrumented farm test - not a claim that a showcase or industrial result proves production readiness.
 
 ## Sources and next reading
 

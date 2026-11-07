@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/c19-1688-integration-with-accio-procurement-and-merchant-assistant.webp"
-imageAlt: "1688 integration with Accio procurement and merchant assistant — source illustration from www.accio.com"
+imageAlt: "1688 integration with Accio procurement and merchant assistant - source illustration from www.accio.com"
 imageWidth: 800
 imageHeight: 800
 imageSourceUrl: "https://www.accio.com/work/doc?slug=help-accio-sourcing-toolkit"
@@ -34,11 +34,11 @@ For manufacturers, the assistant reportedly connects to the merchant back office
 
 ## Agentic work still has an authority boundary
 
-Accio’s Sourcing Toolkit documentation describes more than search assistance. With its official Alibaba.com connector—not a disclosed 1688 application programming interface—it says a user can set price, lead-time and specification requirements and have an agent match suppliers, compare them, conduct bulk outreach, communicate continuously, negotiate and potentially place orders. Examples include obtaining price, minimum order quantity and ship date, or requesting a target all-in price and a free-on-board price reduction. This is documented capability, not an observed 1688 transaction. [3] [4]
+Accio’s Sourcing Toolkit documentation describes more than search assistance. With its official Alibaba.com connector - not a disclosed 1688 application programming interface - it says a user can set price, lead-time and specification requirements and have an agent match suppliers, compare them, conduct bulk outreach, communicate continuously, negotiate and potentially place orders. Examples include obtaining price, minimum order quantity and ship date, or requesting a target all-in price and a free-on-board price reduction. This is documented capability, not an observed 1688 transaction. [3] [4]
 
 The documentation says users remain in control of key decisions. Its permissions guide describes allow, ask, ask-once and deny policies, with decisions logged; Alibaba International separately says high-stakes financial and file-access actions require explicit approval. “Send enquiry” and “publish listing” therefore should not be treated as invariably autonomous: authority depends on the configured policy and connected account. The public material also does not establish autonomous payment. It claims discovery, communication and final payment can sit in one interface, while the payment rail, price-locking, tax, cancellation and dispute controls are not disclosed. [3] [4] [5]
 
-## What the evidence does—and does not—show
+## What the evidence does - and does not - show
 
 Alibaba International reported more than 10 million global monthly active users for Accio in March and more than 230,000 businesses that had “successfully deployed” Agentic Business Teams one month after public debut in April. These are vendor-defined product or deployment numerators, not 1688 users, completed purchases, savings or return on investment. No eligible-base definition, active-use threshold, task mix, control group or measurement method is provided. [3] [6]
 
@@ -54,10 +54,10 @@ Test discovery, drafting, outreach, negotiation, listing publication, order crea
 
 ## Sources and next reading
 
-- [Accio Work sourcing toolkit documentation](https://www.accio.com/work/doc?slug=help-accio-sourcing-toolkit) — Public Alibaba.com-connected workflow documentation; real use requires Accio Work version 0.22.0 or later and an Alibaba.com account.
-- [Accio Work permissions and security documentation](https://www.accio.com/work/doc?slug=help-permissions) — Public authority and audit-log documentation; a workspace is needed to inspect real policy.
-- [Accio Work official application](https://www.accio.com/) — Official application entry point; regional access and terms were not tested.
-- [1688 official purchasing-assistant extension](https://chajian.1688.com/) — Separate 1688 tool, not evidence of the Accio integration or autonomous buying.
+- [Accio Work sourcing toolkit documentation](https://www.accio.com/work/doc?slug=help-accio-sourcing-toolkit) - Public Alibaba.com-connected workflow documentation; real use requires Accio Work version 0.22.0 or later and an Alibaba.com account.
+- [Accio Work permissions and security documentation](https://www.accio.com/work/doc?slug=help-permissions) - Public authority and audit-log documentation; a workspace is needed to inspect real policy.
+- [Accio Work official application](https://www.accio.com/) - Official application entry point; regional access and terms were not tested.
+- [1688 official purchasing-assistant extension](https://chajian.1688.com/) - Separate 1688 tool, not evidence of the Accio integration or autonomous buying.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

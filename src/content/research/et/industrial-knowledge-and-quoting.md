@@ -7,7 +7,7 @@ kind: "research"
 bodyLanguage: "et"
 historical: false
 image: "/images/research/industrial-knowledge-and-quoting.webp"
-imageAlt: "CADDi and Unytite: finding the drawing is not approving the quote — organisation mark from us.caddi.com"
+imageAlt: "CADDi and Unytite: finding the drawing is not approving the quote - organisation mark from us.caddi.com"
 imageWidth: 800
 imageHeight: 275
 imageSourceUrl: "https://us.caddi.com/resources/news/unytite-r-d-teams-reduce-engineering-and-production-search-time-by-more-than-90-percent-using-caddi-drawer"

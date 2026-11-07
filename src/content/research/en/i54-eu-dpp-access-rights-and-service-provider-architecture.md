@@ -1,6 +1,6 @@
 ---
 title: "EU Digital Product Passport: access rights are a governed data layer, not a commercial workflow"
-summary: "The EU Digital Product Passport Registry is live as an infrastructure foundation. Its practical value depends on product-group permissions, authoritative records and human approval—not on treating registration as proof of compliance, capacity or a quote."
+summary: "The EU Digital Product Passport Registry is live as an infrastructure foundation. Its practical value depends on product-group permissions, authoritative records and human approval - not on treating registration as proof of compliance, capacity or a quote."
 date: "2026-11-04"
 tags: ["Digital product passports", "Infrastructure", "Manufacturing", "Commercial data"]
 kind: "research"
@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i54-eu-dpp-access-rights-and-service-provider-architecture.webp"
-imageAlt: "EU DPP access-rights and service-provider architecture — organisation icon from single-market-economy.ec.europa.eu"
+imageAlt: "EU DPP access-rights and service-provider architecture - organisation icon from single-market-economy.ec.europa.eu"
 imageWidth: 180
 imageHeight: 180
 imageSourceUrl: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
@@ -44,7 +44,7 @@ For imported covered products released for free circulation, customs can check t
 
 This is an illustrative application, not a reported deployment. A workshop without standard stock-keeping units could use a DPP as a permissioned evidence pointer for a model, batch or item: released drawings, material and tolerance records, certificates, repair instructions, provenance and lifecycle state where the sector rules permit those fields and the operator has published them.
 
-The workshop should retain source, revision, effective date, item-versus-batch applicability, units, operator and facility identity, certificate validity, permissions and revocation. A Registry registration should not be used to infer manufacturability, select a capable supplier, check live capacity, create a price, approve an offer, substitute a component or declare customs compliance. Engineering, quality, commercial and customs owners remain authoritative. A useful test would replay representative records containing stale revisions, mismatched model and batch identifiers, wrong commodity codes, expired certificates and changed provider links, then measure retrieval and permission errors—not merely whether a registration succeeded.
+The workshop should retain source, revision, effective date, item-versus-batch applicability, units, operator and facility identity, certificate validity, permissions and revocation. A Registry registration should not be used to infer manufacturability, select a capable supplier, check live capacity, create a price, approve an offer, substitute a component or declare customs compliance. Engineering, quality, commercial and customs owners remain authoritative. A useful test would replay representative records containing stale revisions, mismatched model and batch identifiers, wrong commodity codes, expired certificates and changed provider links, then measure retrieval and permission errors - not merely whether a registration succeeded.
 
 ## What remains unproven
 
@@ -54,9 +54,9 @@ The practical conclusion is narrow but useful: treat the DPP Registry as a decen
 
 ## Sources and next reading
 
-- [Production DPP Registry](https://registry.product-passport.ec.europa.eu) — official production endpoint; enrolment and registration require identity verification and were not represented as tested in the retained research.
-- [DPP Registry acceptance/testing environment](https://registry.acc.product-passport.ec.europa.eu) — separate environment for safe test workflows; it does not affect live data or real processes.
-- [DPP Registry User Guide for Economic Operators](https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf) — public operational guide, not a substitute for the regulation or sector acts.
+- [Production DPP Registry](https://registry.product-passport.ec.europa.eu) - official production endpoint; enrolment and registration require identity verification and were not represented as tested in the retained research.
+- [DPP Registry acceptance/testing environment](https://registry.acc.product-passport.ec.europa.eu) - separate environment for safe test workflows; it does not affect live data or real processes.
+- [DPP Registry User Guide for Economic Operators](https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf) - public operational guide, not a substitute for the regulation or sector acts.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

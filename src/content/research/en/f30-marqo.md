@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f30-marqo.webp"
-imageAlt: "Marqo — organisation mark from www.marqo.ai"
+imageAlt: "Marqo - organisation mark from www.marqo.ai"
 imageWidth: 800
 imageHeight: 178
 imageSourceUrl: "https://www.marqo.ai/"
@@ -56,12 +56,12 @@ The core repository is Apache-2.0 and the InstantSearch client is MIT-licensed; 
 
 ## Sources and next reading
 
-- [Marqo Cloud / API entry point](https://cloud.marqo.ai) — hosted service; signup and API key required.
-- [Marqo documentation](https://docs.marqo.ai/) — public product and integration documentation.
-- [Marqo self-hosted repository](https://github.com/marqo-ai/marqo) — public Apache-2.0 source; operator supplies infrastructure.
-- [Agentic Search implementation guide](https://docs.marqo.ai/home/agentic-search-introduction) — public guide requiring Cloud/API access and an indexed catalogue.
-- [InstantSearch.js client](https://github.com/marqo-ai/marqo-instantsearch-client) — public MIT-licensed adapter.
-- [Customer case studies](https://www.marqo.ai/customer-stories) — public marketing evidence requiring independent validation.
+- [Marqo Cloud / API entry point](https://cloud.marqo.ai) - hosted service; signup and API key required.
+- [Marqo documentation](https://docs.marqo.ai/) - public product and integration documentation.
+- [Marqo self-hosted repository](https://github.com/marqo-ai/marqo) - public Apache-2.0 source; operator supplies infrastructure.
+- [Agentic Search implementation guide](https://docs.marqo.ai/home/agentic-search-introduction) - public guide requiring Cloud/API access and an indexed catalogue.
+- [InstantSearch.js client](https://github.com/marqo-ai/marqo-instantsearch-client) - public MIT-licensed adapter.
+- [Customer case studies](https://www.marqo.ai/customer-stories) - public marketing evidence requiring independent validation.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

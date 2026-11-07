@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i33-ros-2.webp"
-imageAlt: "ROS 2 — source illustration from docs.ros.org"
+imageAlt: "ROS 2 - source illustration from docs.ros.org"
 imageWidth: 150
 imageHeight: 137
 imageSourceUrl: "https://docs.ros.org/en/jazzy/Releases/Release-Lyrical-Luth.html"
@@ -62,8 +62,8 @@ Test unit and coordinate-frame mismatches, stale revisions, incompatible materia
 
 ## References
 
-[1]: https://github.com/ros2/ros2 "ros2/ros2 — Robot Operating System"
-[2]: https://github.com/ros2/ros2/releases "Releases — ros2/ros2"
+[1]: https://github.com/ros2/ros2 "ros2/ros2 - Robot Operating System"
+[2]: https://github.com/ros2/ros2/releases "Releases - ros2/ros2"
 [3]: https://docs.ros.org/en/jazzy/Releases/Release-Lyrical-Luth.html "Lyrical Luth release page"
 [4]: https://docs.ros.org/en/rolling/The-ROS2-Project/Governance.html "Project governance"
 [5]: https://control.ros.org/ "ros2_control documentation"
@@ -74,5 +74,5 @@ Test unit and coordinate-frame mismatches, stale revisions, incompatible materia
 [10]: https://github.com/open-rmf/rmf "Open-RMF platform for multi-fleet robot management"
 [11]: https://rosindustrial.org/ "ROS-Industrial"
 [12]: https://github.com/ros-industrial "ROS-Industrial GitHub organization"
-[13]: https://aliasrobotics.com/case-studies/case-study-red-teaming.php "Red Teaming — ROS-Industrial"
+[13]: https://aliasrobotics.com/case-studies/case-study-red-teaming.php "Red Teaming - ROS-Industrial"
 [14]: https://arxiv.org/html/2502.20507v1 "APIKS: A Modular ROS2 Framework for Rapid Prototyping and Validation of Automated Driving Systems"

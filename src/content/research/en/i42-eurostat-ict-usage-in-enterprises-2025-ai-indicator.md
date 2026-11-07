@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i42-eurostat-ict-usage-in-enterprises-2025-ai-indicator.webp"
-imageAlt: "Eurostat ICT usage in enterprises 2025 AI indicator — organisation mark from ec.europa.eu"
+imageAlt: "Eurostat ICT usage in enterprises 2025 AI indicator - organisation mark from ec.europa.eu"
 imageWidth: 800
 imageHeight: 108
 imageSourceUrl: "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises"
@@ -46,7 +46,7 @@ Eurostat says the 2025 survey covered about 157,000 of approximately 1.53 millio
 
 ## An illustrative workshop test
 
-For an illustrative custom manufacturer, use the benchmark to choose interview and experiment strata—not to claim demand for an autonomous purchasing agent. Test one governed workflow: retrieving the correct drawing or project record, checking revision and units, confirming material and tolerance compatibility, checking equipment capability and current capacity, and preparing an assumption-tagged draft for review. The authorised engineer or commercial owner remains responsible for feasibility, price, terms, quote release and any order.
+For an illustrative custom manufacturer, use the benchmark to choose interview and experiment strata - not to claim demand for an autonomous purchasing agent. Test one governed workflow: retrieving the correct drawing or project record, checking revision and units, confirming material and tolerance compatibility, checking equipment capability and current capacity, and preparing an assumption-tagged draft for review. The authorised engineer or commercial owner remains responsible for feasibility, price, terms, quote release and any order.
 
 Measure record-retrieval precision, wrong-revision rate, constraint completeness, human approval rate, quote cycle time, accepted-offer rate and realised margin. Keep source and version controls, and treat language, value-added tax, Incoterms, duties, sanctions, export controls and certificates as separate operational evidence. Eurostat’s 19.95% EU or 23.40% Estonia prevalence cannot validate any of those decisions.
 
@@ -60,10 +60,10 @@ Measure record-retrieval precision, wrong-revision rate, constraint completeness
 
 [1]: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises "Use of artificial intelligence in enterprises"
 [2]: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2 "20% of EU enterprises use AI technologies"
-[3]: https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm "ICT usage in enterprises (isoc_e) — Eurostat metadata"
+[3]: https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm "ICT usage in enterprises (isoc_e) - Eurostat metadata"
 [4]: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?lang=en%26geo=EE%26time=2025%26size_emp=GE10%26nace_r2=C10-S951_X_K%26indic_is=E_AI_TANY%26unit=PC_ENT "Eurostat API: Artificial intelligence by size class of enterprise, Estonia, 2025"
 [5]: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?lang=en%26geo=EU27_2020%26time=2025%26nace_r2=C10-S951_X_K%26indic_is=E_AI_TANY%26unit=PC_ENT "Eurostat API: Artificial intelligence by size class of enterprise, EU, 2025"
-[6]: https://eur-lex.europa.eu/eli/reg_impl/2024/1883/oj "Commission Implementing Regulation (EU) 2024/1883 of 9 July 2024 — technical specifications for ICT usage and e-commerce, reference year 2025"
+[6]: https://eur-lex.europa.eu/eli/reg_impl/2024/1883/oj "Commission Implementing Regulation (EU) 2024/1883 of 9 July 2024 - technical specifications for ICT usage and e-commerce, reference year 2025"
 [7]: https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table?lang=en "Eurostat AI-by-size dataset (isoc_eb_ai)"
 [8]: https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ain2/default/table?lang=en "Eurostat AI-by-activity dataset (isoc_eb_ain2)"
 [9]: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai "Eurostat dissemination API"

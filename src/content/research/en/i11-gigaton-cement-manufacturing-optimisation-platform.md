@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/i11-gigaton-cement-manufacturing-optimisation-platform.webp"
-imageAlt: "Gigaton cement-manufacturing optimisation platform — organisation mark from www.enterprise.cam.ac.uk"
+imageAlt: "Gigaton cement-manufacturing optimisation platform - organisation mark from www.enterprise.cam.ac.uk"
 imageWidth: 800
 imageHeight: 165
 imageSourceUrl: "https://www.enterprise.cam.ac.uk/news/heidelberg-materials-adopts-carbon-res-ai-and-abb-ability-for-improved-kiln-operations/"
@@ -56,10 +56,10 @@ Gigaton is a B2B enterprise plant-deployment software/service described as cloud
 
 ## Sources and next reading
 
-- [Gigaton/Carbon Re resources](https://carbonre.com/resources/) — public informational index; no self-serve operational access or pricing.
-- [AI-readiness guidance](https://carbonre.com/when-is-a-cement-plant-ready-for-ai-optimisations) — public guidance on plant data, automation and cloud requirements.
-- [Kiln-combustion explanation](https://carbonre.com/how-can-ai-help-kiln-combustion) — public technical explanation; no authenticated control access.
-- [UK Companies House record](https://find-and-update.company-information.service.gov.uk/company/12942593) — public legal-entity record, not product access.
+- [Gigaton/Carbon Re resources](https://carbonre.com/resources/) - public informational index; no self-serve operational access or pricing.
+- [AI-readiness guidance](https://carbonre.com/when-is-a-cement-plant-ready-for-ai-optimisations) - public guidance on plant data, automation and cloud requirements.
+- [Kiln-combustion explanation](https://carbonre.com/how-can-ai-help-kiln-combustion) - public technical explanation; no authenticated control access.
+- [UK Companies House record](https://find-and-update.company-information.service.gov.uk/company/12942593) - public legal-entity record, not product access.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 

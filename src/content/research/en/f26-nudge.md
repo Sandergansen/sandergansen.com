@@ -12,7 +12,7 @@ researchHorizon: "23 and 27 October 2026; source-specific dates retained in arti
 updatedOn: "2026-11-05"
 author: "Sander Gansen"
 image: "/images/research/f26-nudge.webp"
-imageAlt: "Nudge — organisation icon from www.nudgenow.com"
+imageAlt: "Nudge - organisation icon from www.nudgenow.com"
 imageWidth: 32
 imageHeight: 32
 imageSourceUrl: "https://www.nudgenow.com/"
@@ -42,7 +42,7 @@ For non-SKU industrial work, capability, tooling, capacity, tolerances, certific
 
 ## An illustrative pilot for a distributor
 
-An illustrative application—not a reported Nudge deployment—would select one standard product family with frequent buyer confusion. Freeze a prompt set and SKU sample. Retain the model, timestamp, answer, cited URLs, product attributes, price and availability; then compare visibility, qualified referrals, add-to-cart, quote requests and human-accepted orders after correcting high-risk fields.
+An illustrative application - not a reported Nudge deployment - would select one standard product family with frequent buyer confusion. Freeze a prompt set and SKU sample. Retain the model, timestamp, answer, cited URLs, product attributes, price and availability; then compare visibility, qualified referrals, add-to-cart, quote requests and human-accepted orders after correcting high-risk fields.
 
 Keep discovery distinct from a sale. A better mention score does not prove conversion, and a referral does not prove a technically suitable or authorised order. For a custom request for quotation (RFQ), hand off to a human-owned process containing requirements, drawings, revisions, materials, tolerances, capacity and binding-offer approval. Retain prompt and output logs, test stale prices, duplicate actions, poisoned product content and incorrect compatibility, and require rollback for storefront writes.
 
@@ -56,13 +56,13 @@ Nudge is worth a bounded discovery and data-quality pilot for reliable standard 
 
 ## Sources and next reading
 
-[Nudge official platform / demo entry](https://www.nudgenow.com/) — public marketing site and demo/contact path.
+[Nudge official platform / demo entry](https://www.nudgenow.com/) - public marketing site and demo/contact path.
 
-[Nudge AI shopping assistant product page](https://www.nudgenow.com/content/ai-shopping-assistants-ecommerce) — public product/content page.
+[Nudge AI shopping assistant product page](https://www.nudgenow.com/content/ai-shopping-assistants-ecommerce) - public product/content page.
 
-[Nudge catalog optimization guide](https://www.nudgenow.com/blogs/catalog-optimization-for-ai-platforms) — public guide.
+[Nudge catalog optimization guide](https://www.nudgenow.com/blogs/catalog-optimization-for-ai-platforms) - public guide.
 
-[Nudge AI visibility checklist](https://www.nudgenow.com/blogs/ai-visibility-platform-us-checklist) — public guide and evaluation checklist.
+[Nudge AI visibility checklist](https://www.nudgenow.com/blogs/ai-visibility-platform-us-checklist) - public guide and evaluation checklist.
 
 [Explore OfferSignal](/offersignal/) · [Focused Business & AI Workshop](/services/business-ai-workshop/) · [All research](/research/)
 
