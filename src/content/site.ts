@@ -1,19 +1,19 @@
 export type Locale = 'en' | 'et'
 export const siteUrl = 'https://sandergansen.com'
-export const calendlyUrl = 'https://calendly.com/sander-perxify'
+export const calendlyUrl = 'https://calendly.com/sander-gansen/lets-talk'
 export const linkedInUrl = 'https://www.linkedin.com/in/sandergansen/'
 export const emailAddress = 'sander@gansen.co'
 export const phoneNumber = '+372 5621 8861'
 export const socialLinks = [
   { label: 'LinkedIn', href: linkedInUrl },
-  { label: 'Medium', href: 'https://medium.com/@sandergansen' },
   { label: 'X', href: 'https://x.com/sandergansen' },
   { label: 'Instagram', href: 'https://www.instagram.com/sandergansen/' },
+  { label: 'Medium', href: 'https://medium.com/@sandergansen' },
   { label: 'Facebook', href: 'https://www.facebook.com/sandergansen/' },
 ]
 export const navigation = {
-  en: [{ href: '/services', label: 'Work with me' }, { href: '/offersignal', label: 'OfferSignal' }, { href: '/projects', label: 'Selected work' }, { href: '/writing', label: 'Writing' }, { href: '/research', label: 'Research' }, { href: '/workshops', label: 'Workshops' }],
-  et: [{ href: '/services', label: 'Koostöö' }, { href: '/offersignal', label: 'OfferSignal' }, { href: '/projects', label: 'Tehtud töö' }, { href: '/writing', label: 'Kirjutised' }, { href: '/research', label: 'Uurimused' }, { href: '/workshops', label: 'Töötoad' }],
+  en: [{ href: '/services', label: 'Work with me' }, { href: '/offersignal', label: 'OfferSignal' }, { href: '/projects', label: 'Portfolio' }, { href: '/writing', label: 'My Blog' }, { href: '/research', label: 'AI Research' }, { href: '/workshops', label: 'Workshops' }],
+  et: [{ href: '/services', label: 'Koostöö vormid' }, { href: '/offersignal', label: 'OfferSignal' }, { href: '/projects', label: 'Portfoolio' }, { href: '/writing', label: 'Minu Kirjutised' }, { href: '/research', label: 'Uurimused' }, { href: '/workshops', label: 'Töötoad' }],
 }
 export const content = {
   en: {
@@ -37,14 +37,14 @@ export const content = {
     footerLine: 'Selge vastutus. Keegi, kes teeb töö ära.',
     a11y: { skip: 'Liigu sisu juurde', openNavigation: 'Ava menüü', primaryNavigation: 'Peamenüü', mobileNavigation: 'Mobiilimenüü', workAreas: 'Koostööviisid' },
     home: {
-      eyebrow: 'Toote-, äri- ja AI juhtimine', title: 'Üks prioriteet. Päris vastutus.',
+      eyebrow: 'Toote-, AI- ja turundusejuhtimine', title: 'Üks prioriteet. Päris vastutus.',
       intro: 'Töötan tegutsevate ettevõtete juhtidega. Võtan ette ühe konkreetse ülesande, ajutise juhtimisvastutuse kokkulepitud valdkonnas või ettevalmistatud äri- ja AI töötoa. Teen koos sinu tiimiga nii mõttetöö kui ka praktilise töö.',
       primaryCta: 'Räägime sinu prioriteedist', secondaryCta: 'Vaata koostööviise',
       proof: ['Üks konkreetne ülesanne', 'Ajutine juhtimisvastutus', 'Äri- ja AI töötuba'],
     },
     about: { title: 'Ehitaja vaade. Juhi vastutus.', intro: 'Olen Sander Gansen. Töötan koos ettevõtete juhtide ja nende tiimidega toote, äri, turunduse ning rakendusliku AI kallal. Lepime kokku vastutuse, õigused ja vajalikud inimesed ning seejärel panustan otseselt töö tegemisse.' },
     book: { eyebrow: 'Alustame vestlusest', title: 'Mis vajab vastutajat?', intro: 'Võta kaasa ülesanne, juhtimislünk või äriküsimus. 25-minutilise kõne jooksul saame selgeks kasuliku töömahu, vastutuse ja inimesed, keda on vaja.', cta: 'Broneeri 25-minutiline kõne', directTitle: 'Eelistad otse kirjutada?', directBody: 'Lühikesest e-kirjast piisab, et kirjeldada ettevõtet, olukorda ja ees seisvat otsust.' },
-    projects: { eyebrow: 'Valitud töö', title: 'Päriselus ehitatud.', intro: 'Kaubandustaristu, robootika, tehnoloogiaettevõtted, logistika ja kogukonnad. Valik toodetest ja organisatsioonidest, mida olen aidanud ehitada, uuem töö eespool.', back: 'Kogu valitud töö', context: 'Olukord', contribution: 'Tehtud töö', next: 'Mida edasi kaasa võtsin', evidence: 'Projekti taust', sourceNote: 'Projektimärkmed kirjeldavad näidatud perioodi. Need ei ole väited praeguse saadavuse ega tulemusgarantii kohta.' },
+    projects: { eyebrow: 'Valitud töö', title: 'Päriselus ehitatud.', intro: 'Kaubandustaristu, robootika, tehnoloogiaettevõtted, logistika ja kogukonnad. Valik toodetest ja organisatsioonidest, mida olen aidanud ehitada, uuem töö eespool.', back: 'Kogu valitud projektid', context: 'Olukord', contribution: 'Tehtud töö', next: 'Mida edasi kaasa võtsin', evidence: 'Projekti taust', sourceNote: 'Projektimärkmed kirjeldavad näidatud perioodi. Need ei ole väited praeguse saadavuse ega tulemusgarantii kohta.' },
     writing: { eyebrow: 'Kirjutised ja mõtted', title: 'Mõtted tehtud töö taga.', intro: 'Pikemad lood agentkaubandusest, rakenduslikust AI-st, tooteäridest ja nende ehitamise kogemusest. Esseede ja varasemate kirjutiste kogu koos algse kontekstiga.', read: 'Loe lugu', back: 'Kõik kirjutised', external: 'Jätka vestlust', externalIntro: 'Veel kirjutisi ja käimasolevaid arutelusid.' },
   },
 } as const
