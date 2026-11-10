@@ -22,8 +22,8 @@ export function HomeSignal({ locale }: { locale: Locale }) {
           {c.layers.map((stage, index) => <li key={stage.id}><span aria-hidden="true">0{index + 1}</span><Link href={pathFor(locale, `/offersignal#${stage.id}`)}>{stage.shortTitle} <span aria-hidden="true"></span></Link></li>)}
         </ol>
         <p className={styles.signalNote}>{en
-          ? 'We work alongside your team. Use each result and decide whether to continue. All four are recommended; maintenance and further development are agreed separately.'
-          : 'Töötame sinu tiimi kõrval. Kasuta iga etapi tulemust ja otsusta, kas jätkata. Soovitame kõiki nelja; hoolduse ja edasise arenduse lepime eraldi kokku.'}</p>
+          ? 'We work alongside your team. Use each result and decide whether to continue. All four are recommended. Production rollout after pilot acceptance, maintenance after the rollout’s proposed 30-day follow-up and further development are possible by separate agreement.'
+          : 'Töötame sinu tiimi kõrval. Kasuta iga etapi tulemust ja otsusta, kas jätkata. Soovitame kõiki nelja. Juurutus pärast piloodi vastuvõttu, hooldus pärast juurutuse kavandatud 30-päevast järelseiret ja edasiarendus on võimalikud eraldi kokkuleppel.'}</p>
       </div>
     </div>
   </section>

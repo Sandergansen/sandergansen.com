@@ -33,7 +33,7 @@ export function OfferSignalPage({ locale }: { locale: Locale }) {
     '@id': `${url}#service`,
     name: 'OfferSignal',
     url,
-    serviceType: en ? 'Commercial data, initial discovery and content work, and a focused AI buyer pilot' : 'Kommertsandmed, esmane leitavus- ja sisutöö ning piiritletud ostja AI-piloot',
+    serviceType: en ? 'Commercial data diagnostics, reusable data, technical discovery and an external purchasing-agent enquiry pilot' : 'Kommertsandmete diagnostika, korduskasutatav andmekiht, tehniline leitavus ja välise ostuagendi päringupiloot',
     description: c.answer,
     audience: { '@type': 'BusinessAudience', audienceType: c.audience },
     serviceOutput: c.layers.map(layer => ({

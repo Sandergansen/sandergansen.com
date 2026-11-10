@@ -1,5 +1,13 @@
 [
   {
+    "id": "sandergansen.com:services-update:2026-11-10",
+    "title": "OfferSignal update: four stages and future follow-up",
+    "url": "https://sandergansen.com/offersignal/",
+    "date": "2026-11-10T12:23:09Z",
+    "category": "Service update",
+    "summary": "The OfferSignal scope has been updated after the 9 November meeting. Four separately reviewed stages cover data diagnostics, a reusable data foundation, technical discovery for the agreed public catalogue, and one external purchasing-agent enquiry pilot. Production rollout and maintenance are possible future work, separately agreed after the pilot. Step 1 is 40 supplier hours at €4,000 plus VAT; later-stage prices and all durations are estimates until agreed. The pilot can give a non-binding first response from approved information; a person confirms final commercial terms. Optional website search, additional channels and a new data-entry interface are separate scope. Existing ERP/PIM systems can remain in use. Approved model/API and other third-party usage costs are separate. This update supersedes earlier OfferSignal scope descriptions; historical articles and workshop announcements retain their original dates."
+  },
+  {
     "id": "sandergansen.com:services-update:2026-11-06",
     "title": "OfferSignal scope clarified: initial delivery and one-route pilot",
     "url": "https://sandergansen.com/offersignal/",

@@ -5,7 +5,7 @@ export const metadata = pageMetadata(
   'en',
   '/offersignal',
   'OfferSignal: commercial data and AI for manufacturers',
-  'We help manufacturers and B2B teams reuse commercial data, improve discovery and test a buyer workflow. Each step has an agreed output and its own decision to continue.',
+  'Four reviewed stages: data diagnostics, reusable data, technical discovery and an external purchasing-agent enquiry pilot. Humans approve final offers.',
 )
 
 export default function Page() {

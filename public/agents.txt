@@ -1,5 +1,5 @@
 # Advisory agent discovery; not a universal standard, security control or transaction permission.
-# Updated: 6 November 2026.
+# Updated: 10 November 2026.
 Canonical: https://sandergansen.com/
 Estonian: https://sandergansen.com/et/
 Guide: https://sandergansen.com/agent.md
@@ -20,8 +20,15 @@ Research: https://sandergansen.com/research/
 Terms: https://sandergansen.com/terms/
 Privacy: https://sandergansen.com/privacy/
 # Use the Contact pages' labelled email/phone actions and scheduling; do not reproduce personal addresses or numbers.
-# Current OfferSignal: existing ERP/PIM retained; Step 3 includes agreed initial technical SEO/GEO/AEO, content plan, selected content and reusable data outputs; Step 4 pilots one selected enquiry route initially.
-# Wider rollout, the broader data-entry layer, further routes and monthly support are separately agreed. Budget categories, not speculative universal prices, are explained in the current service pages.
+# Current OfferSignal has four main stages, with a review and stop/continue decision after each; scope, access, responsibilities and budget are agreed before the next stage.
+# Step 1: data diagnostics and a roadmap. The fixed price is €4,000 + VAT for 40 supplier hours; client active contribution is up to 40 hours. Client-hour allocation and whether the result presentation is within the supplier hours remain to be agreed.
+# Step 2: a validated reusable fact layer for the agreed active catalogue and its variants, with owners, approvals, update rules, inputs and outputs, a data-entry process, data-quality checks and permission-based MCP access to approved information; restricted customer prices and internal data remain separate. Existing ERP/PIM/CRM systems remain in use where appropriate. MCP alone does not establish security or authority.
+# Step 3: technical discovery for the whole agreed publishable catalogue and its variants, based on validated Step 2 data: product and variant pages, crawlability, links, canonical URLs, sitemap, public fields, structured data, agreed Google and agent-readable feeds, llms.txt and AGENTS.md. Channel eligibility is confirmed separately.
+# Step 4: one external purchasing/procurement-agent enquiry journey in one agreed channel, using validated Step 2 data and Step 3 outputs. The journey matches the enquiry and asks for missing details as needed. The enquirer receives a prompt non-binding substantive response or clarification using only approved facts that may be disclosed; sales receives a source-linked draft for human review, and an authorised person confirms price, availability and terms before the final offer.
+# Where possible the pilot is tested with a real authorised external agent; otherwise a simulation is labelled as such, not proof of interoperability. It does not autonomously make binding promises, place orders or take payment.
+# Category pages, buying guides, comparisons, FAQ content, extensive content creation, website natural-language search, recommendations, ordering, further channels, major integrations and a new data-entry interface are separate scope.
+# After pilot acceptance, production rollout of the accepted workflow and later maintenance may be separately agreed as future follow-up, not additional main stages. Rollout includes 30 calendar days of limited follow-up; separately agreed maintenance begins after that period and does not bill the same follow-up again.
+# Only Step 1's price is fixed; later prices are estimates until agreed. All durations are estimates, not guarantees. Approved model/API and other third-party usage costs are separate. No ranking, indexing, AI recommendation, conversion or revenue outcome is guaranteed.
 # Historical Writing dates and Research provenance remain distinct from genuine page revisions and dated service updates.
 # Research continuity aliases remain readable noindex notices linking to canonical articles; they are excluded from the sitemap, not blocked by robots.
 # Public content does not grant rights to send, order, pay, disclose or change records.
