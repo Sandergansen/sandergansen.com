@@ -21,12 +21,22 @@ export const pressOverviewModified = '2026-11-05'
 
 export const pressItems: readonly PressItem[] = [
   {
+    "title": "Sander Gansen: Hea Eesti toode ei leia ostjat ise üles",
+    "url": "https://www.bestmarketing.ee/arvamused/2026/11/02/sander-gansen-hea-eesti-toode-ei-leia-ostjat-ise-ules",
+    "publisher": "Best Marketing",
+    "domain": "bestmarketing.ee",
+    "date": "08.11.2026",
+    "dateISO": "2026-11-08",
+    "author": "Sander Gansen"
+  },
+  {
     "title": "Sander Gansen: tehisaru võtab töö ära inimestelt, kes on ämbrid lekkiva katuse all",
     "url": "https://arileht.delfi.ee/artikkel/120621369/sander-gansen-tehisaru-votab-too-ara-inimestelt-kes-on-ambrid-lekkiva-katuse-all",
     "publisher": "Delfi Ärileht",
     "domain": "arileht.delfi.ee",
     "date": "30.10.2026",
-    "dateISO": "2026-10-30"
+    "dateISO": "2026-10-30",
+    "author": "Sander Gansen"
   },
   {
     "title": "SANDER GANSEN ⟩ AI tõmbas koondamissae käima. Valitsuses peaks juba punane häiretuli vilkuma",
@@ -34,7 +44,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Postimees",
     "domain": "arvamus.postimees.ee",
     "date": "30.10.2026",
-    "dateISO": "2026-10-30"
+    "dateISO": "2026-10-30",
+    "author": "Sander Gansen"
   },
   {
     "title": "Sander Gansen tehisarust: idusektoris on majanduslik mõju väga otsene",
@@ -42,7 +53,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äripäev",
     "domain": "aripaev.ee",
     "date": "13.05.2026",
-    "dateISO": "2026-05-13"
+    "dateISO": "2026-05-13",
+    "author": "Sander Gansen"
   },
   {
     "title": "Sander Gansen: Eesti ei tule enam maailmas esile, mis vähendab investorite huvi",
@@ -50,7 +62,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äritehnoloogia",
     "domain": "aritehnoloogia.ee",
     "date": "17.05.2025",
-    "dateISO": "2025-05-17"
+    "dateISO": "2025-05-17",
+    "author": "Sander Gansen"
   },
   {
     "title": "Asutaja: Eestis pole ühtegi pre-revenue investorit, inglid on päriselt turult pühitud",
@@ -58,7 +71,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äritehnoloogia",
     "domain": "aritehnoloogia.ee",
     "date": "13.05.2025",
-    "dateISO": "2025-05-13"
+    "dateISO": "2025-05-13",
+    "author": "Sander Gansen"
   },
   {
     "title": "Idusektor: seemnerahastust turul enam pole, riskikapitalist on “risk” kadumas",
@@ -82,7 +96,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äripäev",
     "domain": "aripaev.ee",
     "date": "13.08.2024",
-    "dateISO": "2024-08-13"
+    "dateISO": "2024-08-13",
+    "author": "Sander Gansen"
   },
   {
     "title": "Kuidas virtuaalne ahvipilt tegi ettevõtja Sander Ganseni miljonäriks",
@@ -114,7 +129,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äritehnoloogia",
     "domain": "aritehnoloogia.ee",
     "date": "15.12.2022",
-    "dateISO": "2022-12-15"
+    "dateISO": "2022-12-15",
+    "author": "Sander Gansen"
   },
   {
     "title": "Sander Gansen: tehnoloogiasektoris hakkab pilt jälle muutuma",
@@ -122,7 +138,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äripäev",
     "domain": "aripaev.ee",
     "date": "14.12.2022",
-    "dateISO": "2022-12-14"
+    "dateISO": "2022-12-14",
+    "author": "Sander Gansen"
   },
   {
     "title": "Krüptoekspert paljastab NFT-petuskeemid",
@@ -130,7 +147,8 @@ export const pressItems: readonly PressItem[] = [
     "publisher": "Äritehnoloogia",
     "domain": "aritehnoloogia.ee",
     "date": "29.08.2022",
-    "dateISO": "2022-08-29"
+    "dateISO": "2022-08-29",
+    "author": "Sander Gansen"
   },
   {
     "title": "23.02 Restart: Plokiahel NFT logistika misasi?",
