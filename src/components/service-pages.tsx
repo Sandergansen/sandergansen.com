@@ -7,6 +7,7 @@ import { workshopAvailability } from '@/content/integrations'
 import { ServiceStructuredData } from '@/components/structured-data'
 import { Collaboration } from '@/components/collaboration'
 import { WorkshopInterest } from '@/components/workshop-interest'
+import { workshopProgrammes } from '@/content/workshop-interest'
 
 const pageCopy = {
   en: {
@@ -42,7 +43,11 @@ const pageCopy = {
     optionsNote: 'We choose one of these areas and agree an assignment that fits the time available.',
     mandateNote: 'I can lead a function, a product or the overall business. We agree the breadth, authority and resources so the role fits the stated time allocation.',
     workshopNote: 'We choose one question. I can help assess an existing proposal or explore a new opportunity.',
-    collaborativeNote: '“Who does the machine buy from?” is one example programme. I agree the audience, collaborators and agenda with you for each engagement.',
+    collaborativeNote: 'Each concept is a starting point. I agree the audience, collaborators and agenda with you for each engagement.',
+    conceptsEyebrow: 'Workshop concepts',
+    conceptsTitle: 'Other workshops I can prepare',
+    conceptsIntro: 'Each concept below is a prepared session for a team or a group of companies. I agree the audience, examples and agenda with the organiser. The announced “Who does the machine buy from?” session above is the first of them, and an email about the others expresses interest only: it does not reserve a place or buy a ticket.',
+    conceptsCta: 'Email me to express interest',
     processTitle: 'Working process',
     collaborativeProcessTitle: 'Example workshop agenda',
     deliverablesTitle: 'Completed work and handover',
@@ -96,7 +101,11 @@ const pageCopy = {
     optionsNote: 'Valime ühe neist valdkondadest ja lepime kokku ülesande, mis mahub ettenähtud aja sisse.',
     mandateNote: 'Võin juhtida funktsiooni, toodet või kogu ettevõtet. Lepime kokku ulatuse, otsustusõiguse ja ressursid, et roll sobiks ettenähtud ajamahuga.',
     workshopNote: 'Valime ühe küsimuse. Saan aidata hinnata olemasolevat ettepanekut või uurida uut võimalust.',
-    collaborativeNote: '„Kellelt ostab masin?” on üks kavanäide. Lepin iga koostöö jaoks teiega kokku sihtrühma, koostööpartnerid ja kava.',
+    collaborativeNote: 'Iga kontseptsioon on lähtepunkt. Lepin iga koostöö jaoks teiega kokku sihtrühma, koostööpartnerid ja kava.',
+    conceptsEyebrow: 'Töötubade kontseptsioonid',
+    conceptsTitle: 'Teised töötoad, mida saan ette valmistada',
+    conceptsIntro: 'Iga kontseptsioon allpool on ettevalmistatud sessioon meeskonnale või ettevõtete grupile. Sihtrühma, näited ja kava lepin korraldajaga kokku. Ülal teatatud „Kellelt ostab masin?” on neist esimene ning teiste kohta saadetud e-kiri väljendab ainult huvi: see ei broneeri kohta ega osta piletit.',
+    conceptsCta: 'Kirjuta mulle, kui soovid osaleda',
     processTitle: 'Töökorraldus',
     collaborativeProcessTitle: 'Töötoa kavanäide',
     deliverablesTitle: 'Tehtud töö ja üleandmine',
@@ -258,6 +267,26 @@ export function ServiceDetailPage({ locale, slug }: { locale: Locale; slug: stri
 
       <section className="section">
         {isCollaborative ? <div className="container"><WorkshopInterest locale={locale} /></div> : null}
+        {isCollaborative ? (
+          <div className="container">
+            <div className="section-heading">
+              <p className="eyebrow">{c.conceptsEyebrow}</p>
+              <h2 id="workshop-concepts-title">{c.conceptsTitle}</h2>
+              <p>{c.conceptsIntro}</p>
+            </div>
+            <div className="service-grid" aria-labelledby="workshop-concepts-title">
+              {workshopProgrammes[locale].map((programme) => (
+                <article className="service-card" key={programme.slug}>
+                  <p className="eyebrow">{programme.timing}</p>
+                  <h3>{programme.title}</h3>
+                  <p><strong>{programme.subtitle}</strong></p>
+                  <p>{programme.description}</p>
+                  <Link className="text-link" href={pathFor(locale, '/book')}>{c.conceptsCta}</Link>
+                </article>
+              ))}
+            </div>
+          </div>
+        ) : null}
         <div className="container detail-layout">
           <div className="prose">
             <section className="detail-section" id="situation" aria-labelledby="situation-title">

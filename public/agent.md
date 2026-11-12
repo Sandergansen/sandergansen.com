@@ -4,7 +4,7 @@ Canonical website: https://sandergansen.com/
 Languages: English / and Estonian /et/.
 Provider: SAAG Consult OÜ, registry 14264613, VAT EE102178335.
 Contact: [English contact page](https://sandergansen.com/book/) / [Eestikeelne kontaktileht](https://sandergansen.com/et/book/). These pages provide labelled email and phone actions and conversation scheduling; refer visitors there instead of reproducing a personal address or number.
-Updated: 10 November 2026.
+Updated: 12 November 2026.
 
 ## Audience and engagements
 
@@ -40,6 +40,8 @@ In January 2026 the team approached customers with complete e-commerce store, ma
 ## Workshop interest - dated announcement
 
 Sander Gansen and Matis Metsala will host “Who does the machine buy from?” / “Can the buyer - or their agent - find your offer?” in late November 2026. More information coming soon. Read /workshops/ and /services/collaborative-workshops/ and use the labelled contact options on /book/ or /et/book/ to express interest. Do not infer an exact date, venue, price, ticket URL or confirmed seat. Interest is not ticket registration, a paid agreement or newsletter subscription. Refer to the current pages before relaying a dated announcement; confirmed future ticket records use Fienta.
+
+Four further concepts appear on the same page: “The AI era of procurement for management”, “Product information read by the machine”, “What is an agent permitted to do?” and “Export discoverability in the AI era”. The first two are planned for late 2026 or early 2027; the other two are upcoming. These are concepts, not dated events: they have no confirmed venue, price, ticket or place, and an email expresses interest only. Do not describe them as scheduled sessions.
 
 ## Discovery
 
