@@ -44,9 +44,9 @@ const pageCopy = {
     mandateNote: 'I can lead a function, a product or the overall business. We agree the breadth, authority and resources so the role fits the stated time allocation.',
     workshopNote: 'We choose one question. I can help assess an existing proposal or explore a new opportunity.',
     collaborativeNote: 'Each concept is a starting point. I agree the audience, collaborators and agenda with you for each engagement.',
-    conceptsEyebrow: 'Workshop concepts',
-    conceptsTitle: 'Other workshops I can prepare',
-    conceptsIntro: 'Each concept below is a prepared session for a team or a group of companies. I agree the audience, examples and agenda with the organiser. The announced “Who does the machine buy from?” session above is the first of them, and an email about the others expresses interest only: it does not reserve a place or buy a ticket.',
+    conceptsEyebrow: 'Next sessions',
+    conceptsTitle: 'Prepared workshops, now taking enquiries',
+    conceptsIntro: 'Each of these is already prepared: the format, examples and materials are in place. I am scheduling the next sessions and taking enquiries from companies and organisers. The announced “Who does the machine buy from?” session above is the first, planned for late November; an email about the others expresses interest only and does not reserve a place or buy a ticket.',
     conceptsCta: 'Email me to express interest',
     processTitle: 'Working process',
     collaborativeProcessTitle: 'Example workshop agenda',
@@ -102,9 +102,9 @@ const pageCopy = {
     mandateNote: 'Võin juhtida funktsiooni, toodet või kogu ettevõtet. Lepime kokku ulatuse, otsustusõiguse ja ressursid, et roll sobiks ettenähtud ajamahuga.',
     workshopNote: 'Valime ühe küsimuse. Saan aidata hinnata olemasolevat ettepanekut või uurida uut võimalust.',
     collaborativeNote: 'Iga kontseptsioon on lähtepunkt. Lepin iga koostöö jaoks teiega kokku sihtrühma, koostööpartnerid ja kava.',
-    conceptsEyebrow: 'Töötubade kontseptsioonid',
-    conceptsTitle: 'Teised töötoad, mida saan ette valmistada',
-    conceptsIntro: 'Iga kontseptsioon allpool on ettevalmistatud sessioon meeskonnale või ettevõtete grupile. Sihtrühma, näited ja kava lepin korraldajaga kokku. Ülal teatatud „Kellelt ostab masin?” on neist esimene ning teiste kohta saadetud e-kiri väljendab ainult huvi: see ei broneeri kohta ega osta piletit.',
+    conceptsEyebrow: 'Järgmised sessioonid',
+    conceptsTitle: 'Ettevalmistatud töötoad, nüüd ootan päringuid',
+    conceptsIntro: 'Kõik need töötoad on juba ette valmistatud: formaat, näited ja materjalid on olemas. Panen paika järgmised toimumisajad ja võtan vastu päringuid ettevõtetelt ja korraldajatelt. Ülal teatatud „Kellelt ostab masin?” on neist esimene ja kavandatud novembri lõppu; teiste kohta saadetud e-kiri väljendab ainult huvi ega broneeri kohta ega osta piletit.',
     conceptsCta: 'Kirjuta mulle, kui soovid osaleda',
     processTitle: 'Töökorraldus',
     collaborativeProcessTitle: 'Töötoa kavanäide',
@@ -268,7 +268,7 @@ export function ServiceDetailPage({ locale, slug }: { locale: Locale; slug: stri
       <section className="section">
         {isCollaborative ? <div className="container"><WorkshopInterest locale={locale} /></div> : null}
         {isCollaborative ? (
-          <div className="container">
+          <div className="container" style={{ marginTop: 45, marginBottom: 80 }}>
             <div className="section-heading">
               <p className="eyebrow">{c.conceptsEyebrow}</p>
               <h2 id="workshop-concepts-title">{c.conceptsTitle}</h2>

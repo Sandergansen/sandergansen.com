@@ -72,8 +72,8 @@ export const workshopProgrammes: Record<'en' | 'et', WorkshopProgramme[]> = {
   ],
   et: [
     {
-      slug: 'ai-aegne-hankeprotsess-juhtkonnale',
-      title: 'AI-aegne hankeprotsess juhtkonnale',
+      slug: 'ai-aegne-hankimine-juhtkonnale',
+      title: 'AI-aegne hankimine juhtkonnale',
       subtitle: 'Mis muutub, kui ostmine algab agendi, mitte otsingukasti kaudu?',
       description: 'Sessioon juhtkondadele: kuidas hanked liiguvad portaalide ja e-kirjadevahetuse juurest AI-abiga otsingu, lühinimekirjade ja agentide päringuteni. Vaatame, mida see muudab positsioneerimises, hinnastamises ja müügiprotsessis ning kus vajab teie meeskond reegleid enne, kui esimene agent küsimuse esitab.',
       timing: '2026. a lõpp / 2027. a algus',
