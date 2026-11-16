@@ -17,7 +17,7 @@ const copy = {
   },
   et: {
     skip: 'Otse sisuni', homeLabel: 'Sander Ganseni avaleht', languages: 'Lehe keel',
-    error: 'Viga 404', aside: 'Jõuga on kõik korras. Lingiga mitte.',
+    error: 'Viga 404', aside: 'Väega on kõik korras. Lingiga mitte.',
     title: 'See pole leht, mida otsid.',
     intro: 'Link võib olla aegunud, aadressis võib olla trükiviga või leht on kolinud. Siit saad edasi liikuda.',
     home: 'Tagasi avalehele', writing: 'Vaata minu kirjutisi', talk: 'Räägime',
