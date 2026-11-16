@@ -1,11 +1,17 @@
-import Link from 'next/link'
-import { pageMetadata } from '@/lib/metadata'
+import type { Metadata } from 'next'
+import { NotFoundPage } from '@/components/not-found-page'
 
-export const metadata = {
-  ...pageMetadata('en', '/', 'Page Not Found', 'This page is not available.'),
+const description = 'This page is not available. Find your way back to Sander Gansen’s services, selected work, writing and research.'
+
+export const metadata: Metadata = {
+  title: { absolute: 'Page not found - Sander Gansen' },
+  description,
   robots: { index: false, follow: false },
+  alternates: { canonical: null },
+  openGraph: { type: 'website', title: 'Page not found - Sander Gansen', description },
+  twitter: { card: 'summary_large_image', title: 'Page not found - Sander Gansen', description },
 }
 
 export default function NotFound() {
-  return <main className="article"><p className="article__meta">404</p><h1>That page is not here.</h1><p className="article__summary">Try the home page, the work, or a short conversation.</p><Link className="button button--primary" href="/">Back home</Link></main>
+  return <NotFoundPage />
 }

@@ -10,6 +10,10 @@ bodyLanguage: "en"
 sourceUrl: "https://medium.com/sander-gansen/draper-singularity-etc-estonians-intrude-unusual-universities-af768b358a39"
 sourceLabel: "Medium (English republication)"
 relatedSlugs: ["review-of-draper-university", "estonia-or-silicon-valley-whats-the-difference"]
+image: "/images/writing/supplied/draper-estonians-to-unusual-universities.webp"
+imageAlt: "Sander Gansen sitting in an office."
+imageWidth: 2000
+imageHeight: 1185
 gallery: []
 ---
 
