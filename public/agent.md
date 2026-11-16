@@ -41,7 +41,7 @@ In January 2026 the team approached customers with complete e-commerce store, ma
 
 Sander Gansen and Matis Metsala will host “Who does the machine buy from?” / “Can the buyer - or their agent - find your offer?” in late November 2026. More information coming soon. Read /workshops/ and /services/collaborative-workshops/ and use the labelled contact options on /book/ or /et/book/ to express interest. Do not infer an exact date, venue, price, ticket URL or confirmed seat. Interest is not ticket registration, a paid agreement or newsletter subscription. Refer to the current pages before relaying a dated announcement; confirmed future ticket records use Fienta.
 
-Four further prepared workshops appear on the same page: “The AI era of procurement for management”, “Product information read by the machine”, “What is an agent permitted to do?” and “Export discoverability in the AI era”. The first two are planned for late 2026 or early 2027; the other two are upcoming. They are prepared, but they are not dated events: they have no confirmed venue, price, ticket or place, and an email expresses interest only. Do not describe them as scheduled sessions.
+Four further prepared workshops appear on the same page: “AI era of procurement for management”, “Product information read by the machine”, “What is an agent permitted to do?” and “Export discoverability in the AI era”. The first two are planned for late 2026 or early 2027; the other two are upcoming. They are prepared, but they are not dated events: they have no confirmed venue, price, ticket or place, and an email expresses interest only. Do not describe them as scheduled sessions.
 
 ## Discovery
 

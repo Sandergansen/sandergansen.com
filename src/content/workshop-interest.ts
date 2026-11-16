@@ -43,7 +43,7 @@ export const workshopProgrammes: Record<'en' | 'et', WorkshopProgramme[]> = {
   en: [
     {
       slug: 'ai-era-procurement-for-management',
-      title: 'The AI era of procurement for management',
+      title: 'AI era of procurement for management',
       subtitle: 'What changes when buying starts with an agent, not a search box?',
       description: 'A session for management teams on how procurement is moving from portals and email threads to AI-assisted search, shortlists and agent enquiries. We look at what that changes for positioning, pricing and the sales process, and where your team needs a policy before the first agent asks a question.',
       timing: 'Late 2026 / early 2027',
