@@ -1,11 +1,16 @@
 import type {MetadataRoute} from 'next'
 import {projectsByLocale} from '@/content/projects'
 import {servicesByLocale} from '@/content/services'
-import {getWritingPosts,getEvidencePosts} from '@/lib/writing'
+import {getWritingPosts,getEvidencePosts,type WritingPost} from '@/lib/writing'
 import {pathFor,siteUrl,type Locale} from '@/content/site'
 import {writingPageCount,writingPagePath} from '@/content/writing-pagination'
 import {researchPageCount,researchPagePath} from '@/content/research-pagination'
 export const dynamic='force-static'
+// Match articleMetadata: English-content wrappers without a translation canonicalise to English.
+// Keep the wrapper routes available to readers, but submit only their canonical originals.
+function isCanonicalArticle(locale:Locale,post:WritingPost) {
+ return locale==='en' || Boolean(post.translationSlug) || post.bodyLanguage!=='en'
+}
 export default function sitemap():MetadataRoute.Sitemap {
  const url=(locale:Locale,path:string)=>{const route=pathFor(locale,path);return siteUrl+(route==='/'?'/':route+'/')}
  // Genuine copy revisions, including contact presentation on /book, /privacy and /terms.
@@ -19,8 +24,8 @@ export default function sitemap():MetadataRoute.Sitemap {
   ...servicesByLocale[locale].map(service=>({url:url(locale,`/services/${service.slug}`),lastModified:revisionDate,changeFrequency:'monthly' as const,priority:.9})),
   {url:url(locale,'/writing/press'),lastModified:new Date('2026-11-05'),changeFrequency:'monthly' as const,priority:.65},
   ...Array.from({length:writingPageCount(getWritingPosts(locale).length)-1},(_,i)=>({url:url(locale,writingPagePath(i+2)),changeFrequency:'monthly' as const,priority:.5})),
-  ...getWritingPosts(locale).map(post=>({url:url(locale,`/writing/${post.slug}`),...(post.updatedOn?{lastModified:new Date(post.updatedOn)}:{}),changeFrequency:'yearly' as const,priority:.65})),
-  ...getEvidencePosts(locale).map(post=>({url:url(locale,`/research/${post.slug}`),lastModified:new Date(post.date),changeFrequency:'monthly' as const,priority:.8})),
+  ...getWritingPosts(locale).filter(post=>isCanonicalArticle(locale,post)).map(post=>({url:url(locale,`/writing/${post.slug}`),...(post.updatedOn?{lastModified:new Date(post.updatedOn)}:{}),changeFrequency:'yearly' as const,priority:.65})),
+  ...getEvidencePosts(locale).filter(post=>isCanonicalArticle(locale,post)).map(post=>({url:url(locale,`/research/${post.slug}`),lastModified:new Date(post.date),changeFrequency:'monthly' as const,priority:.8})),
   ...Array.from({length:researchPageCount(getEvidencePosts(locale).length)-1},(_,i)=>({url:url(locale,researchPagePath(i+2)),changeFrequency:'monthly' as const,priority:.5})),
  ])
 }

@@ -17,10 +17,11 @@ export function articleMetadata(locale: Locale,base: string,post: WritingPost): 
   }
   const alternatePaths = post.translationSlug ? locale==='en'?{en:`${base}/${post.slug}`,et:`${base}/${post.translationSlug}`}:{en:`${base}/${post.translationSlug}`,et:`${base}/${post.slug}`} : undefined
   const metadata = pageMetadata(locale,`${base}/${post.slug}`,post.title,post.summary,alternatePaths)
+  const author = post.author || 'Sander Gansen'
   if ((base === '/writing' || base === '/research') && !post.translationSlug && post.bodyLanguage === 'en') {
     const original = absoluteRoute('en', `${base}/${post.slug}`)
     metadata.alternates = { canonical: original, languages: { 'en-GB': original, 'x-default': original } }
     if (metadata.openGraph) metadata.openGraph.url = original
   }
-  return { ...metadata,...((base === '/writing' || base === '/research') ? { authors: [{ name: 'Sander Gansen', url: `${siteUrl}/about/` }] } : {}),openGraph:{...metadata.openGraph,type:'article',publishedTime:post.date,...(post.updatedOn ? { modifiedTime: post.updatedOn } : {}),authors:['Sander Gansen'],tags:post.tags,locale:post.bodyLanguage==='en'?'en_GB':'et_EE',images:post.image?[{url:post.image,alt:post.imageAlt??post.title}]:[{url:'/share-card.png',width:1200,height:630}]},twitter:{...metadata.twitter,card:'summary_large_image',images:[post.image??'/share-card.png']} }
+  return { ...metadata,...((base === '/writing' || base === '/research') ? { authors: [{ name: author, ...(author === 'Sander Gansen' ? { url: `${siteUrl}/about/` } : {}) }] } : {}),openGraph:{...metadata.openGraph,type:'article',publishedTime:post.date,...(post.updatedOn ? { modifiedTime: post.updatedOn } : {}),authors:[author],tags:post.tags,locale:post.bodyLanguage==='en'?'en_GB':'et_EE',images:post.image?[{url:post.image,alt:post.imageAlt??post.title}]:[{url:'/share-card.png',width:1200,height:630}]},twitter:{...metadata.twitter,card:'summary_large_image',images:[post.image??'/share-card.png']} }
 }

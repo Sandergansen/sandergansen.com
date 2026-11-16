@@ -11,18 +11,74 @@
       {
         "source": "**",
         "headers": [
-          { "key": "Cache-Control", "value": "no-cache" },
-          { "key": "X-Content-Type-Options", "value": "nosniff" },
-          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          }
         ]
       },
       {
         "source": "/_next/static/**",
         "headers": [
-          { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
         ]
       }
     ],
-    "predeploy": ["npm run build"]
+    "predeploy": [
+      "npm run build"
+    ],
+    "redirects": [
+      {
+        "source": "/hard-thing-about-hard-things",
+        "destination": "/writing/first-rule-of-entrepreneurship-there-are-no-rules/",
+        "type": 301
+      },
+      {
+        "source": "/hard-thing-about-hard-things/",
+        "destination": "/writing/first-rule-of-entrepreneurship-there-are-no-rules/",
+        "type": 301
+      },
+      {
+        "source": "/review-of-draper-university",
+        "destination": "/writing/review-of-draper-university/",
+        "type": 301
+      },
+      {
+        "source": "/review-of-draper-university/",
+        "destination": "/writing/review-of-draper-university/",
+        "type": 301
+      },
+      {
+        "source": "/estonia-or-silicon-valley",
+        "destination": "/writing/estonia-or-silicon-valley-whats-the-difference/",
+        "type": 301
+      },
+      {
+        "source": "/estonia-or-silicon-valley/",
+        "destination": "/writing/estonia-or-silicon-valley-whats-the-difference/",
+        "type": 301
+      },
+      {
+        "source": "/draper-estonians-to-unusual-universities",
+        "destination": "/writing/draper-estonians-to-unusual-universities/",
+        "type": 301
+      },
+      {
+        "source": "/draper-estonians-to-unusual-universities/",
+        "destination": "/writing/draper-estonians-to-unusual-universities/",
+        "type": 301
+      }
+    ]
   }
 }

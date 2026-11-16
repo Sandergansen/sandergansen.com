@@ -14,6 +14,7 @@ export type WritingPost = {
   tags: string[]; translationSlug?: string; html?: string; toc?: TocItem[]; wordCount: number;
   image?: string; imageAlt?: string; sourceUrl?: string; sourceLabel?: string; historical: boolean;
   updatedOn?: string; imageWidth?: number; imageHeight?: number;
+  author?: string;
   caseId?: string; researchLayer?: string; researchHorizon?: string;
   imageSourceUrl?: string; imageSourceLabel?: string; imageKind?: string; imageDarkBackground?: boolean;
   sourceRecordIds?: string[];
@@ -52,6 +53,7 @@ function parse(file: string, locale: Locale, kind: 'writing' | 'research', langu
     historical: data.historical === true, bodyLanguage: data.bodyLanguage === 'en' || data.bodyLanguage === 'et' ? data.bodyLanguage : language,
     kind: kind === 'research' ? 'research' : 'essay', relatedSlugs: array(data.relatedSlugs),
     updatedOn: data.updatedOn ? normalDate(data.updatedOn) : undefined,
+    author: data.author ? String(data.author) : undefined,
     imageWidth: typeof data.imageWidth === 'number' ? data.imageWidth : undefined,
     imageHeight: typeof data.imageHeight === 'number' ? data.imageHeight : undefined,
     gallery: Array.isArray(data.gallery) ? data.gallery : [],
