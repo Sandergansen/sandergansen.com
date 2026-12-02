@@ -14,7 +14,7 @@ imageHeight: 900
 gallery: []
 ---
 
-[The FinTech Report Estonia 2026](https://financeestonia.eu/wp-content/uploads/2026/12/fintech-report-estonia-2026-1.pdf-1.pdf) was presented at the National Library in Tallinn on December 1st. The headline is growth: turnover rose 63.5% in three years. The number that matters is 248. That is how many companies the sector has, down from 264. Together they describe a sector that is growing at the top and thinning at the base.
+[The FinTech Report Estonia 2026](https://financeestonia.eu/wp-content/uploads/2026/12/fintech-report-estonia-2026-1.pdf-1.pdf) was presented at the National Library in Tallinn on 1 December. The headline is growth: turnover rose 63.5% in three years. The number that matters is 248. That is how many companies the sector has, down from 264. Both numbers are correct. Together they describe a sector that is growing at the top and thinning at the base.
 
 This is not a collapse. It is a narrowing. And the narrowing is not limited to fintech. It is visible in the wider economy, in the licensing queue and in the capital market. Estonia has built a small number of very good companies. It has not built a system that produces the next one.
 
@@ -158,15 +158,13 @@ The report's own conclusion is the most revealing sentence in the document: "Est
 
 That is the ownership map:
 
-| Function | Owner | What it can do |
-|---|---|---|
-| Strategy, tax, budget | Ministry of Finance, minister | Set targets, fund the work, publish a scorecard |
-| Licensing and supervision | Finantsinspektsioon | Process applications, supervise compliance |
-| Industry voice and data | FinanceEstonia | Publish the annual report, convene the sector |
-| FDI marketing | Invest Estonia | Attract foreign companies, after the rules are clear |
-| Legislation and oversight | Riigikogu | Pass laws, ask the minister for results |
+- **Strategy, tax, budget — Ministry of Finance, minister.** Set targets, fund the work, publish a scorecard.
+- **Licensing and supervision — Finantsinspektsioon.** Process applications, supervise compliance.
+- **Industry voice and data — FinanceEstonia.** Publish the annual report, convene the sector.
+- **FDI marketing — Invest Estonia.** Attract foreign companies, after the rules are clear.
+- **Legislation and oversight — Riigikogu.** Pass laws, ask the minister for results.
 
-The table has an owner for every function except one: the strategy itself. The Ministry of Finance owns the programme. The minister owns the programme. The strategy is not there.
+The map has an owner for every function except one: the strategy itself. The Ministry of Finance owns the programme. The minister owns the programme. The strategy is not there.
 
 This is why the "who is responsible?" question is not rhetorical. In a system with no owner, everyone can say the work is ongoing. The ministry can say the strategy is coming. The supervisor can say it is processing applications. The industry can say the sector is strong. None of them is lying. They are all describing their own part of the system. Nobody is describing the whole.
 
