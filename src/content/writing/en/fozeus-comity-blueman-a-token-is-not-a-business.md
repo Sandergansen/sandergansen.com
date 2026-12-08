@@ -2,7 +2,7 @@
 title: "Fozeus, Comity and BlueMan: a token is not a business"
 summary: "Following my Pealtnägija interview: why Fozeus, Comity, ZERO/XRO and BlueMan deserve scrutiny, and why a growing balance is not money earned."
 date: "2026-11-25"
-updatedOn: "2026-11-25"
+updatedOn: "2026-12-08"
 author: "Sander Gansen"
 tags: ["Crypto", "Leadership", "Technology"]
 historical: false
@@ -16,7 +16,7 @@ gallery: []
 
 A growing number in an app is not money earned.
 
-Tonight, 25 November, Estonia’s investigative TV programme [Pealtnägija](https://etv.err.ee/pealtnagija) will air an episode featuring my expert interview on crypto and investment promises. The team came by on 29 October. I was pretty blunt about one particular crowd selling the promise of financial freedom.
+On 25 November 2026, Estonia’s investigative TV programme [Pealtnägija](https://etv.err.ee/pealtnagija) aired an episode featuring my expert interview on crypto and investment promises. The team came by on 29 October. I was pretty blunt about one particular crowd selling the promise of financial freedom.
 
 This is the longer explanation behind that criticism.
 
@@ -40,7 +40,7 @@ Those are business promises. Publishing a token contract is not evidence that th
 
 Fozeus also worked with Comity. In October 2024, Fozeus publicly announced that it was ending that cooperation. [DigiPRO reported the split](https://geeniusdigipro.delfi.ee/artikkel/120471954/fozeuse-kruptopunkt-pooras-omavahel-tulli-meie-vaartused-lubadused-siht-ja-visioon-lahevad-lahku), including Fozeus’s accusations of failed promises and lost trust. Those accusations were one side’s account of the relationship, not an independent finding about everything that happened.
 
-Meanwhile, [Comity’s own website](https://thecomity.com/) describes a business model with “minimal startup risk” and “unlimited income potential”. It talks about growing a network and building a fan and customer base within the ZERO ecosystem.
+On 25 November, [Comity’s website](https://thecomity.com/) described a business model with “minimal startup risk” and “unlimited income potential”. It talked about growing a network and building a fan and customer base within the ZERO ecosystem.
 
 Big claims. Especially when the language moves between community, entrepreneurship and income without showing the reader how those things connect financially.
 
@@ -48,7 +48,7 @@ There is also a criminal investigation in the background.
 
 In March 2026, [Äripäev reported](https://www.aripaev.ee/borsiuudised/2026/03/24/prokuratuur-esitas-laiava-elustiiliga-kruptoarimeestele-kahtlustuse-investeerimiskelmuses) that Martin Mander, Sulev Kohjus and Kustas Kirsipuu had been detained in connection with suspected investment fraud. Mander and Kohjus subsequently spent about four months in pre-trial detention before being released, according to [July reporting](https://digileht.ohtuleht.ee/1162548/fotod-kelmuses-kahtlustatav-arimees-soitis-vanglast-lamborghiniga-minema). The [commercial register](https://ariregister.rik.ee/eng/company/17009821/Comity-Shop-O%C3%9C) documents their connection to Comity Shop OÜ.
 
-By October, [Äripäev was reporting](https://www.aripaev.ee/borsiuudised/2026/10/13/vahi-alt-paasenud-kruptoarimehed-sepitsevad-uut-projekti-vanglas-oli-hea-aeg-maha-votta) that the released Mander and Kohjus were presenting a new crypto project: BlueMan.
+In October, [Äripäev reported](https://www.aripaev.ee/borsiuudised/2026/10/13/vahi-alt-paasenud-kruptoarimehed-sepitsevad-uut-projekti-vanglas-oli-hea-aeg-maha-votta) that, after their release, Mander and Kohjus were presenting the BlueMan NFT collection.
 
 Pre-trial detention is not a conviction. Release is not proof that the investment promises were sound either. Those are separate matters.
 
@@ -56,9 +56,9 @@ Pre-trial detention is not a conviction. Release is not proof that the investmen
 
 ZERO is presented as a social platform. XRO is the digital currency its organisers describe as serving that platform, Matrix Banking and the Comity ecosystem.
 
-As of 25 November, the [official XRO page](https://www.matrixzero.xyz/xro) still says its public launch is scheduled for March 2027. At the same time, it claims XRO is already fully operational within a private community.
+On 25 November, the [official XRO page](https://www.matrixzero.xyz/xro) gave March 2027 as its scheduled public launch date. At the same time, it described XRO as already fully operational within a private community.
 
-The page calls it a “True Economic Revolution”. It also says:
+The page called it a “True Economic Revolution”. It also said:
 
 > “It’s not made for trading, but for real use. Real economy, not short-term hype.”
 
@@ -102,29 +102,29 @@ A transaction can be real while the business story around it is false.
 
 Which brings us to BlueMan.
 
+The BlueMan character comes from [SuccessPictures](https://successpictures.io/), a content project dating back to 2018. Its NFT collection was released in 2026, so the character and the collection have different histories.
+
 The [BlueMan website](https://blueman.io/) presents a collection of 111,111 handmade pieces to be released over 11 years. It describes them as gifts to the existing SuccessPictures community. The [MatrixZERO NFT page](https://www.matrixzero.xyz/nft) declares a collaboration between Success Pictures and ZERO and Comity.
 
-The website invites holders to build with their character. Clothing lines. Children’s books. Merchandise. Gyms. Coffee shops. Digital agencies. Mobile apps.
+The site invites holders to use their characters for products and businesses, including clothing, children’s books, gyms, cafés, digital agencies and apps.
 
-Like, WTF, Alice!?
+Those creative uses are not my objection. The financial claims around ZERO and Comity still need to be substantiated. A collectible collaboration does not do that.
 
-To be precise, it invites holders to create those businesses themselves. It does not say the organisers will build a gym or coffee shop for every holder. Nor would I describe every free NFT as a paid investment.
-
-My concern is the ease with which that broad creative possibility can become part of a much larger financial-freedom story.
+A free collectible or permission to use a character can have value to its recipient. Receiving that gift and paying into an income opportunity are different transactions. Neither the gift nor its creative possibilities establish an investment return.
 
 An NFT is an individually distinguishable token. A collection can exist without having a substantial resale market. A character can be available for creative use without being an asset someone else wants to buy from you.
 
 When I checked [OpenSea’s all-time analytics](https://opensea.io/collection/bluemanip/analytics) on 29 October while preparing for the interview, it showed just two sales. The corresponding blockchain records confirm transactions involving [BlueMan #4 on 5 October](https://etherscan.io/tx/0xfda20f441b2139e43dec0e237bb0b62cf88fb8676422cdaea1a6e22774756b43) and [BlueMan #146 on 8 October](https://etherscan.io/tx/0xe7aff6e62ea926fe519d228ad6c328774535149c488c92a2219cd2bebdaabbe4).
 
-That is a dated observation, not a claim that the collection’s history could not change afterwards.
+That snapshot showed very limited resale activity. It does not measure every form of use or prove that the wider project is inactive. It does matter to anyone buying on the expectation of selling later.
 
-Two sales do not establish a deep market or a reliable exit price. And they do not, by themselves, prove manipulation or that the participants were connected. I would not make that accusation without further evidence.
+Two sales do not establish a deep market or a reliable exit price. The transaction records show transfers, not who controlled the wallets or why the trades happened. They do not, by themselves, establish manipulation or connected participants.
 
-The useful criticism is simpler: the evidence of a market was far smaller than the breadth of the story being told around the collection.
+For anyone considering the NFTs as financial assets, the problem is the lack of evidence for a dependable resale market in that snapshot. Creative potential and community membership cannot substitute for buyers willing to pay.
 
 An asking price is what a seller would like to receive. It is not proof that anyone will pay it. Even a completed sale does not guarantee that another holder can sell another item at the same price.
 
-That difference gets lost surprisingly easily when a marketplace screen is used to suggest that a community already owns valuable assets.
+A marketplace listing can make a collection look valuable without establishing what another holder could actually receive.
 
 ## A dashboard balance is not control over the assets
 
@@ -208,7 +208,7 @@ A platform’s conference can teach people how to use that platform. It does not
 
 For me, the frustrating pattern is capable adults repeatedly packaging another fashionable idea as a route to financial freedom. Crypto. Social finance. IP NFTs. Whatever vocabulary comes next.
 
-Ordinary people then put actual savings behind the story.
+Ordinary people then put actual savings into the financial opportunities being promoted.
 
 Honestly, this isn’t even funny.
 
@@ -238,6 +238,6 @@ Based on the promises and evidence above, I would stay away from financial offer
 
 And I would tell my parents, grandparents and other relatives to do the same. Talk to them before the next enthusiastic acquaintance arrives with an opportunity that is supposedly too good to miss.
 
-I am not even getting into every marketing method and wider promise. The central warning is enough.
+Changing the vocabulary from crypto to social finance or NFTs does not change the evidence an income promise needs.
 
 If someone sells easy financial freedom with guaranteed crypto returns, it is probably bullshit.
